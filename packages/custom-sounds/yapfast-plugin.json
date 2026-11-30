@@ -1,0 +1,95 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.custom-sounds",
+  "name": "Custom Sounds",
+  "version": "1.0.0",
+  "description": "A soft sound pack in place of Yapfast's own sounds: new messages, mentions, joining and leaving calls, muting, deafening, streams and viewers, each synthesised for this pack. /sounds plays any of them. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
+  "authors": [
+    "6gah"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/custom-sounds",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/custom-sounds",
+  "wasm": "plugin.wasm",
+  "limits": {
+    "memory_pages": 48
+  },
+  "activation": {
+    "on": [
+      "command"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "sounds.replace",
+      "audio.play"
+    ]
+  },
+  "assets": {
+    "message": "sounds/message.wav",
+    "mention": "sounds/mention.wav",
+    "join": "sounds/join.wav",
+    "leave": "sounds/leave.wav",
+    "mute": "sounds/mute.wav",
+    "unmute": "sounds/unmute.wav",
+    "deafen": "sounds/deafen.wav",
+    "undeafen": "sounds/undeafen.wav",
+    "stream_start": "sounds/stream_start.wav",
+    "stream_stop": "sounds/stream_stop.wav",
+    "viewer_join": "sounds/viewer_join.wav",
+    "viewer_leave": "sounds/viewer_leave.wav"
+  },
+  "sounds": {
+    "message": "message",
+    "mention": "mention",
+    "join": "join",
+    "leave": "leave",
+    "mute": "mute",
+    "unmute": "unmute",
+    "deafen": "deafen",
+    "undeafen": "undeafen",
+    "stream_start": "stream_start",
+    "stream_stop": "stream_stop",
+    "viewer_join": "viewer_join",
+    "viewer_leave": "viewer_leave"
+  },
+  "commands": [
+    {
+      "name": "sounds",
+      "description": "Play one of the pack's sounds",
+      "options": [
+        {
+          "name": "sound",
+          "type": "choice",
+          "required": true,
+          "description": "Which",
+          "choices": [
+            "message",
+            "mention",
+            "join",
+            "leave",
+            "mute",
+            "unmute",
+            "deafen",
+            "undeafen",
+            "stream_start",
+            "stream_stop",
+            "viewer_join",
+            "viewer_leave"
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "volume",
+      "type": "slider",
+      "label": "Volume",
+      "description": "Volume of the sounds Preview and /sounds play.",
+      "default": 80,
+      "min": 0,
+      "max": 100
+    }
+  ]
+}

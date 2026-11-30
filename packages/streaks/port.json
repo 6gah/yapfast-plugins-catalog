@@ -1,0 +1,31 @@
+{
+  "original": [
+    {
+      "name": "Streaks",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/streaks",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Moowi",
+        "thororen"
+      ]
+    }
+  ],
+  "category": "Social",
+  "tags": [
+    "dms",
+    "friends"
+  ],
+  "icon": {
+    "glyph": "🔥",
+    "colour": "#f97316"
+  },
+  "differs": [
+    "The original keeps streaks on Equicord’s server, which both people sign in to with Discord, so each side sees the same streak. This port needs no account and no server: it counts the days from the messages it can see (it reads the last 100 when you open a DM and watches new ones), so it only knows days it saw, and the other person needs nothing.",
+    "The badge is text after the name (🔥 and the count, its tooltip “N day streak”), in the nearest of Yapfast’s tones to each tier’s colour; the colours can’t be set, and there is no badge in the DM list, which Yapfast draws without plugin badges.",
+    "A group chat counts as a streak when you and anyone else write on the same days.",
+    "A day is a day in UTC plus the hours you set, because a plugin is not told your time zone.",
+    "Added: the smallest streak shown, and whether it shows on every message or only their latest."
+  ],
+  "status": "ported"
+}

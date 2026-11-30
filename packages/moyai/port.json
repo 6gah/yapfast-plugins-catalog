@@ -1,0 +1,32 @@
+{
+  "original": [
+    {
+      "name": "Moyai",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/moyai",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Megu",
+        "Nuckyz"
+      ]
+    }
+  ],
+  "category": "Fun",
+  "tags": [
+    "sounds",
+    "fun"
+  ],
+  "icon": {
+    "glyph": "🗿",
+    "colour": "#7a7f87"
+  },
+  "differs": [
+    "The sound is a new one made for this plugin, not the original's recording.",
+    "Not here: the original also plays it when a moyai voice effect is used, which Yapfast doesn't tell plugins about.",
+    "Added: a pause between sounds (off by default), switches for messages, reactions, your own and bots, and a /moyai command that plays the sound.",
+    "The original's switch for playing while the window isn't focused is here, on by default as there. Its quality choice isn't: there is one sound.",
+    "Its Volume is a 0 to 100 slider instead of 0 to 1.",
+    "Ignore Blocked looks at who sent the message, and for a reaction at who reacted (the original looks at the message's author, which a reaction event doesn't name here)."
+  ],
+  "status": "ported"
+}

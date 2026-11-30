@@ -1,0 +1,21 @@
+# Normalize Message Links: ptb./canary. removed from message links in sends and edits; the rest untouched.
+room: general
+steps:
+  - wait: 800
+  - send: "see https://ptb.discord.com/channels/1500000000000000100/3102/1500000000000000999 and <@1400000000000000001> <#3102> <@&1500000000000000201> <:wave:1500000000000000777> <t:1796004000:R>"
+  - assert: {wire_contains: "https://discord.com/channels/1500000000000000100/3102/1500000000000000999", wire_not_contains: "ptb.", no_fault: true}
+  - assert: {wire_contains: "<@1400000000000000001> <#3102> <@&1500000000000000201> <:wave:1500000000000000777> <t:1796004000:R>", wire_not_contains: "discord:"}
+  - send: "https://canary.discord.com/channels/@me/3102/5"
+  - assert: {wire_contains: "https://discord.com/channels/@me/3102/5", wire_not_contains: "canary."}
+  - send: "old https://discordapp.com/channels/1/2/3"
+  - assert: {wire_contains: "https://discordapp.com/channels/1/2/3"}
+  - setting: {key: old_domain, value: true}
+  - send: "old https://discordapp.com/channels/1/2/3"
+  - assert: {wire_contains: "old https://discord.com/channels/1/2/3"}
+  - edit: {of: own, text: "fixed https://ptb.discord.com/channels/1/2/3"}
+  - assert: {wire_contains: "fixed https://discord.com/channels/1/2/3", wire_not_contains: "ptb."}
+  - setting: {key: edits, value: false}
+  - edit: {of: own, text: "again https://canary.discord.com/channels/1/2/4"}
+  - assert: {wire_contains: "again https://canary.discord.com/channels/1/2/4"}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

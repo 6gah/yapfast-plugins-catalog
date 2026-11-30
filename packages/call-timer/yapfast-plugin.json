@@ -1,0 +1,31 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.call-timer",
+  "name": "Call Timer",
+  "version": "1.0.0",
+  "description": "Shows how long everyone else in your voice call has been there, since you saw them join, over your account. Yapfast's own voice panel already shows how long you have been in the call. A port of Vencord's and Equicord's CallTimer and BetterDiscord's CallTimeCounter and AllCallTimeCounter.",
+  "authors": ["6gah"],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/call-timer",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/call-timer",
+  "wasm": "plugin.wasm",
+  "limits": { "memory_pages": 48 },
+  "activation": { "on": ["startup", "event:voice_state"] },
+  "permissions": { "capabilities": ["voice.read", "people.read"] },
+  "settings": [
+    {
+      "key": "format",
+      "type": "select",
+      "label": "Format",
+      "description": "How a time is written.",
+      "default": "stopwatch",
+      "options": [
+        { "value": "stopwatch", "label": "30d 23:00:42" },
+        { "value": "compact", "label": "30:23:00:42" },
+        { "value": "human", "label": "30d 23h 0m 42s" }
+      ]
+    },
+    { "key": "show_seconds", "type": "bool", "label": "Show seconds", "description": "Off writes the time to the minute and redraws it every few seconds.", "default": true },
+    { "key": "show_without_hover", "type": "bool", "label": "Always show the time", "description": "Off shows a clock beside each name and the time when you point at it.", "default": true }
+  ]
+}

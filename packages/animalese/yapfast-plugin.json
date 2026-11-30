@@ -1,0 +1,106 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.animalese",
+  "name": "Animalese",
+  "version": "1.0.0",
+  "description": "Every message that arrives in the conversation you have open is babbled out in tiny voiced blips, one for each letter, like a game's villagers talking. Choose the voice pitch, the speed, the volume and how long a message may be. Heads up: it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
+  "authors": [
+    "6gah"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/animalese",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/animalese",
+  "wasm": "plugin.wasm",
+  "limits": {
+    "memory_pages": 96
+  },
+  "activation": {
+    "on": [
+      "startup",
+      "event:room_selected",
+      "event:message_create"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "audio.play"
+    ]
+  },
+  "settings": [
+    {
+      "key": "volume",
+      "type": "slider",
+      "label": "Volume",
+      "description": "Volume of the animalese sound",
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "key": "speed",
+      "type": "slider",
+      "label": "Speed",
+      "description": "Speed of the animalese sound. 1 is the usual pace; higher talks faster.",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.25
+    },
+    {
+      "key": "pitch",
+      "type": "slider",
+      "label": "Pitch",
+      "description": "Pitch multiplier. Lower is deeper, higher is squeakier.",
+      "default": 1,
+      "min": 0.75,
+      "max": 1.5,
+      "step": 0.05
+    },
+    {
+      "key": "max_length",
+      "type": "integer",
+      "label": "Message Length Limit",
+      "description": "Maximum length of message to process. Longer messages are skipped, or cut with Cut Long Messages; nothing plays longer than ten seconds.",
+      "default": 50,
+      "min": 5,
+      "max": 300
+    },
+    {
+      "key": "own",
+      "type": "bool",
+      "label": "Process Own Messages",
+      "description": "Enable to yap your own messages too",
+      "default": true
+    },
+    {
+      "key": "quality",
+      "type": "select",
+      "label": "Sound Quality",
+      "description": "Quality of sound to use",
+      "default": "high",
+      "options": [
+        { "value": "high", "label": "High" },
+        { "value": "med", "label": "Medium" },
+        { "value": "low", "label": "Low" },
+        { "value": "lowest", "label": "Lowest" }
+      ]
+    },
+    {
+      "key": "cut_long",
+      "type": "bool",
+      "label": "Cut Long Messages",
+      "description": "Babble the start of a long message instead of skipping it",
+      "default": false
+    },
+    {
+      "key": "bots",
+      "type": "bool",
+      "label": "Process Bots",
+      "description": "Babble bots' messages too",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "original": [
+    {
+      "name": "CustomSounds",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/customSounds",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "ScattrdBlade",
+        "TheKodeToad"
+      ]
+    },
+    {
+      "name": "NotificationSounds",
+      "mod": "BetterDiscord",
+      "url": "https://betterdiscord.app/plugin/NotificationSounds",
+      "license": "see the original",
+      "authors": [
+        "DevilBro"
+      ]
+    }
+  ],
+  "category": "Sounds",
+  "tags": [
+    "sounds"
+  ],
+  "icon": {
+    "glyph": "♬",
+    "colour": "#9333ea"
+  },
+  "differs": [
+    "A fixed pack: Yapfast's sounds.replace maps sound events to the package's own assets in the manifest, so you can't pick your own files or change the mapping in settings. Fork the folder and swap the WAVs to make your own pack.",
+    "Twelve of Yapfast's sound events: message, mention, join, leave, mute, unmute, deafen, undeafen, stream start and stop, viewer join and leave.",
+    "Not here, because the pack is fixed in the manifest and Yapfast offers no way to change a plugin's sounds while it runs: the original's Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
+    "The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does."
+  ],
+  "notes": [
+    "The sounds are synthesised by make_sounds.py in this folder."
+  ],
+  "status": "ported"
+}

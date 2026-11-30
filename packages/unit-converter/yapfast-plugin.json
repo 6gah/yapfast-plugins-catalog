@@ -1,0 +1,33 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.unit-converter",
+  "name": "Unit Converter",
+  "version": "1.0.0",
+  "description": "Converts the lengths, weights, temperatures, volumes and speeds a message mentions between metric and imperial: from a message's menu, with /convert, or as a line under every message that has any. A port of Equicord's UnitConverter.",
+  "authors": ["6gah"],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/unit-converter",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/unit-converter",
+  "wasm": "plugin.wasm",
+  "limits": { "memory_pages": 64 },
+  "activation": { "on": ["startup", "menu", "command", "event:room_selected", "decorate"] },
+  "permissions": { "capabilities": ["messages.read", "servers.read", "storage"] },
+  "menus": [{ "target": "message", "label": "Convert Units", "icon": "refresh", "action": "convert" }],
+  "commands": [
+    { "name": "convert", "description": "Convert the units in some text",
+      "options": [{ "name": "text", "type": "string", "required": true, "description": "For example: 5 km, 20 C, 3 lb" }] }
+  ],
+  "settings": [
+    { "key": "to", "type": "select", "label": "My units", "description": "The units you use and want things converted to. Both ways converts metric and imperial into each other.", "default": "imperial",
+      "options": [{ "value": "imperial", "label": "Imperial" }, { "value": "metric", "label": "Metric" }, { "value": "both", "label": "Both ways" }] },
+    { "key": "auto", "type": "bool", "label": "Show the conversions under messages that have units", "default": false },
+    { "key": "digits", "type": "integer", "label": "Decimal places", "default": 2, "min": 0, "max": 6 },
+    { "key": "length", "type": "bool", "label": "Lengths", "description": "mm, cm, m, km, in, ft, yd, mi", "default": true },
+    { "key": "weight", "type": "bool", "label": "Weights", "description": "g, kg, oz, lb", "default": true },
+    { "key": "temperature", "type": "bool", "label": "Temperatures", "description": "°C, °F, K", "default": true },
+    { "key": "volume", "type": "bool", "label": "Volumes", "description": "ml, l, and US fl oz, cups, pints, gallons", "default": true },
+    { "key": "speed", "type": "bool", "label": "Speeds", "description": "km/h, m/s, mph", "default": true },
+    { "key": "kinds", "type": "string", "label": "Kinds to convert (old)", "default": "length, weight, temperature, volume, speed", "max_length": 100,
+      "when": { "show": [{ "setting": "to", "is": "imperial" }, { "setting": "to", "not": "imperial" }] } }
+  ]
+}

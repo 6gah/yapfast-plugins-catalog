@@ -1,0 +1,67 @@
+{
+  "original": [
+    {
+      "name": "FavoriteAnything",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/favoriteAnything",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Davri",
+        "nin0dev"
+      ]
+    },
+    {
+      "name": "FavoriteMedia",
+      "mod": "BetterDiscord",
+      "url": "https://betterdiscord.app/plugin/FavoriteMedia",
+      "license": "see the original"
+    },
+    {
+      "name": "GifCollections",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/gifCollections",
+      "license": "GPL-3.0-or-later"
+    }
+  ],
+  "category": "Chat",
+  "tags": [
+    "picker",
+    "favourites"
+  ],
+  "icon": {
+    "glyph": "♥",
+    "colour": "#e11d48"
+  },
+  "differs": [
+    "Yapfast already lets you star a GIF in a message or in the GIF picker and keeps it in your Discord favourite GIFs, and it keeps favourite emoji and stickers in the picker, so this port draws no GIF star and no GIF, emoji or sticker favouriting of its own. It adds only what Yapfast lacks: favouriting any message's links, files and text (or the whole message), and sorting favourites into folders. A GIF's link favourited here goes in a folder of this plugin's own, not into your Discord favourite GIFs.",
+    "Folders come from the folder setting or /fav's folder option; Remove mode deletes.",
+    "A favourited file is sent again as a file, from what Yapfast's picture store holds of it; one it no longer holds needs its message opened first. The tab shows buttons, not thumbnails: a plugin's picture cell takes its own assets or web addresses.",
+    "From GifCollections: Remove asks first (Skip deletion confirmation dialogs turns that off), Prevent adding the same favourite twice (on by default, as Favorite Anything never keeps one twice), a Copy link button, folder sorting by name, creation or change, and Import / Export / Reset collections on the settings page. Its item and collection prefixes and the image for an empty collection don't apply: folders are the plugin's own and the tab draws no pictures.",
+    "Not carried over from FavoriteMedia: its per-type tabs (GIFs, images, videos, audio, files) with their buttons, stars, previews, preview volume and caching; Yapfast's picker gives a plugin one tab and no media previews. Favorite Anything's local thumbnails don't apply either.",
+    "No \"Hide favourites already in a folder\" (FavoriteMedia's Hide medias already in a category): every favourite here is in exactly one folder, and the tab shows them by folder, so there is no folder-less view to hide them from."
+  ],
+  "status": "ported",
+  "import": {
+    "names": {
+      "Equicord": [
+        "FavouriteAnything"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "preventDuplicates": "prevent_duplicates",
+        "stopWarnings": "skip_confirm",
+        "collectionsSortType": {
+          "to": "folder_sort",
+          "how": "map",
+          "map": {
+            "1": "name",
+            "2": "created",
+            "3": "modified"
+          }
+        },
+        "collectionsSortOrder": "folder_order"
+      }
+    }
+  }
+}

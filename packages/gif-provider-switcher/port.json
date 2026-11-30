@@ -1,0 +1,41 @@
+{
+  "original": [
+    {
+      "name": "GifProviderSwitcher",
+      "mod": "Vencord",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/gifProviderSwitcher",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Lunascape",
+        "Ven"
+      ]
+    }
+  ],
+  "category": "Chat",
+  "tags": [
+    "gifs",
+    "picker"
+  ],
+  "icon": {
+    "glyph": "GIF",
+    "colour": "#d1457a"
+  },
+  "differs": [
+    "A plugin can't change the provider behind Yapfast's own GIF picker, so this is a GIFs tab of the picker of its own.",
+    "It needs your own API key for Tenor (v2) or Giphy, entered in settings; the original uses its own access.",
+    "Picking a GIF puts its link in your message, or sends it, as you choose; the original sends it at once.",
+    "Previews are small pictures from the provider's hosts, which the manifest lists.",
+    "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
+  ],
+  "notes": [
+    "Your searches and your key go to the provider you choose."
+  ],
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "provider": "provider"
+      }
+    }
+  }
+}

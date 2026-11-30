@@ -1,0 +1,124 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.whitelisted-emojis",
+  "name": "Whitelisted Emojis",
+  "version": "1.0.0",
+  "description": "Adds the ability to disable all message emojis except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Hidden custom emoji can leave their :name: behind. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
+  "authors": [
+    "6gah"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/whitelisted-emojis",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/whitelisted-emojis",
+  "wasm": "plugin.wasm",
+  "limits": {
+    "memory_pages": 64
+  },
+  "activation": {
+    "on": [
+      "startup",
+      "decorate",
+      "menu"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "storage",
+      "servers.read",
+      "files.save",
+      "files.open"
+    ]
+  },
+  "menus": [
+    {
+      "target": "emoji",
+      "label": "Add to or Remove from Whitelist",
+      "icon": "smile",
+      "action": "emoji"
+    },
+    {
+      "target": "server",
+      "label": "Add All Guild Emojis",
+      "icon": "plus",
+      "action": "allow-server"
+    },
+    {
+      "target": "server",
+      "label": "Remove All Guild Emojis",
+      "icon": "trash",
+      "action": "remove-server"
+    }
+  ],
+  "settings": [
+    {
+      "key": "unicode",
+      "type": "bool",
+      "label": "Default Emojis",
+      "description": "Hide default Unicode emojis from messages unless whitelisted.",
+      "default": true
+    },
+    {
+      "key": "custom",
+      "type": "bool",
+      "label": "Server Emojis",
+      "description": "Hide custom server emojis from messages unless whitelisted.",
+      "default": true
+    },
+    {
+      "key": "disable_toasts",
+      "type": "bool",
+      "label": "Disable Toasts",
+      "description": "Don't show toasts when adding or removing emojis.",
+      "default": false
+    },
+    {
+      "key": "by_name",
+      "type": "bool",
+      "label": "Allow a custom emoji by its name",
+      "description": "A whitelisted emoji's name lets same-named emoji from other servers show too, as the original matches by name.",
+      "default": false
+    },
+    {
+      "key": "leave",
+      "type": "select",
+      "label": "A hidden custom emoji leaves",
+      "default": "nothing",
+      "options": [
+        {
+          "value": "nothing",
+          "label": "Nothing"
+        },
+        {
+          "value": "name",
+          "label": "Its :name:"
+        }
+      ]
+    },
+    {
+      "key": "spare_own",
+      "type": "bool",
+      "label": "Leave your own messages alone",
+      "default": false
+    },
+    {
+      "key": "toasts",
+      "type": "bool",
+      "label": "Show Toasts",
+      "description": "Kept for older versions: moved once into Disable Toasts.",
+      "default": true,
+      "when": {
+        "show": [
+          {
+            "setting": "unicode",
+            "is": true
+          },
+          {
+            "setting": "unicode",
+            "is": false
+          }
+        ]
+      }
+    }
+  ]
+}

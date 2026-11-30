@@ -1,0 +1,38 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.steam-workshop-embed",
+  "name": "Steam Workshop Embed",
+  "version": "1.0.0",
+  "description": "Draws a card under a message for each Steam Workshop item it links to: the item's name, picture, description, game, creators, size, dates and rating. It reads each item's public Steam page (steamcommunity.com), once for each item in half an hour, and the pictures come from Steam's picture host. A port of BetterDiscord's Steam Workshop Embed.",
+  "authors": ["6gah"],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/steam-workshop-embed",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/steam-workshop-embed",
+  "wasm": "plugin.wasm",
+  "limits": { "memory_pages": 96 },
+  "activation": { "on": ["startup", "decorate"] },
+  "permissions": {
+    "capabilities": ["messages.read", "messages.filter", "network", "images.web", "open.app"],
+    "network": ["steamcommunity.com", "images.steamusercontent.com"],
+    "schemes": ["steam"]
+  },
+  "settings": [
+    { "key": "most", "type": "integer", "label": "Most items under one message", "description": "The original stops at ten embeds on a message.", "default": 10, "min": 1, "max": 10, "step": 1 },
+    { "key": "own", "type": "bool", "label": "Under your own messages too", "default": true },
+    { "key": "steam_links", "type": "bool", "label": "Also steam:// links", "description": "A link written as <steam://url/CommunityFilePage/123>.", "default": true },
+    { "key": "hide_discord", "type": "bool", "label": "Hide Discord's own preview of the link", "description": "Discord unfurls some of these links itself, so the item can show twice. This hides every link preview of a message that has a card, for you alone.", "default": false },
+    { "key": "picture", "type": "bool", "label": "Show the item's picture", "default": true },
+    { "key": "description", "type": "bool", "label": "Show its description", "default": true },
+    { "key": "description_length", "type": "integer", "label": "Characters of the description", "default": 280, "min": 40, "max": 1000, "step": 20,
+      "when": { "show": { "setting": "description", "is": true } } },
+    { "key": "show_game", "type": "bool", "label": "Name its game", "default": true },
+    { "key": "show_creators", "type": "bool", "label": "Name its creators", "default": true },
+    { "key": "show_size", "type": "bool", "label": "Show its file size", "default": true },
+    { "key": "show_dates", "type": "bool", "label": "Show when it was posted and updated", "default": true },
+    { "key": "show_rating", "type": "bool", "label": "Show its rating", "default": true },
+    { "key": "show_subscribers", "type": "bool", "label": "Show how many subscribers it has", "default": false },
+    { "key": "button_browser", "type": "bool", "label": "An Open on Steam's site button", "description": "Opens the item's page in your browser, after Yapfast asks.", "default": true },
+    { "key": "button_steam", "type": "bool", "label": "An Open in Steam button", "description": "Hands the item to the Steam app through its steam:// address, after Yapfast asks.", "default": false },
+    { "key": "cache_minutes", "type": "integer", "label": "Keep an item's page for (minutes)", "description": "Each item costs one request to Steam, then none until this has passed. The original keeps it 30 minutes.", "default": 30, "min": 1, "max": 1440, "step": 1 }
+  ]
+}

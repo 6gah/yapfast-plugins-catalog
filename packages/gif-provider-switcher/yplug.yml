@@ -1,0 +1,20 @@
+# GIF Provider Switcher: with a key, a search in the picker tab asks the provider (Tenor stubbed) and lists the GIFs;
+# picking one puts its page link in the composer, or sends it at once when set to; no key says so.
+room: general
+net:
+  "https://tenor.googleapis.com/": {status: 200, body: '{"results":[{"content_description":"dancing cat","itemurl":"https://tenor.com/view/dancing-cat-1","media_formats":{"tinygif":{"url":"https://media.tenor.com/a/tinygif.gif"}}},{"content_description":"sad dog","itemurl":"https://tenor.com/view/sad-dog-2","media_formats":{"tinygif":{"url":"https://media.tenor.com/b/tinygif.gif"}}}]}'}
+steps:
+  - press: {slot: picker.tab, button: search}
+  - assert: {slot_contains: {picker.tab: "API key"}}
+  - setting: {key: tenor_key, value: TESTKEY}
+  - setting: {key: count, value: 6}
+  - press: {slot: picker.tab, button: search}
+  - wait: 600
+  - assert: {net_contains: "tenor.googleapis.com/v2/featured?key=TESTKEY", slot_contains: {picker.tab: "dancing cat"}}
+  - press: {slot: picker.tab, button: g0}
+  - assert: {draft_contains: "https://tenor.com/view/dancing-cat-1", wire_not_contains: "discord:"}
+  - setting: {key: when_picked, value: send}
+  - press: {slot: picker.tab, button: g1}
+  - assert: {wire_contains: "https://tenor.com/view/sad-dog-2", wire_not_contains: "discord:"}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

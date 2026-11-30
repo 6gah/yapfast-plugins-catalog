@@ -1,0 +1,17 @@
+# Call Timer: while you are in a call, each OTHER person in it gets a "how long" badge in the sidebar panel;
+# your own time is Yapfast's. Format and seconds are settings; leaving the call clears it.
+room: general
+steps:
+  - event: {kind: voice_state, payload: {room: "$room", server: "$server", watching: "$room", people: [{id: "1400000000000000001", name: Me, own: true}, {id: "$person:Marcus", name: Marcus, own: false}]}}
+  - assert: {slot_contains: {account.panel: "Marcus"}, no_fault: true}
+  - assert: {slot_contains: {account.panel: "00:0"}}
+  - setting: {key: format, value: human}
+  - assert: {slot_contains: {account.panel: "0s"}}
+  - setting: {key: show_seconds, value: false}
+  - assert: {slot_contains: {account.panel: "0h 0m"}}
+  - setting: {key: show_without_hover, value: false}
+  - assert: {slot_contains: {account.panel: "clock"}}
+  - event: {kind: voice_state, payload: {room: null, people: []}}
+  - assert: {no_fault: true, ui_not_contains: "0h 0m"}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

@@ -1,0 +1,41 @@
+{
+  "original": [
+    {
+      "name": "ToggleVideoBind",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/toggleVideoBind",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "mochienya"
+      ],
+      "commit": "8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c"
+    }
+  ],
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "camera",
+    "keybind"
+  ],
+  "icon": {
+    "glyph": "V",
+    "colour": "#0891b2"
+  },
+  "differs": [
+    "Checked: not built in (Yapfast's Keybinds page, docs/keybinds.md and the call dock have keys for mute, deafen and push to talk, none for the camera).",
+    "The original listens for a typed key (a list of key codes) plus Ctrl, Shift and Alt settings on the whole page. Yapfast plugins never see keys: the port offers a Toggle camera action that starts on the original's Ctrl+Shift+X (bound once, the first time the plugin is on) and you change the keys in Settings > Keybinds (listed as Toggle Video Bind: Toggle camera). So the key, Ctrl, Shift and Alt settings are gone. Importing the original's settings keeps nothing for that reason.",
+    "The original flips Discord's video-enabled flag even outside a call. Yapfast has no such flag: the key reads the call (voice.state) and turns the camera on or off in the call you are in (voice.set_camera). Outside a call it does nothing, and by default says so in a toast (a setting turns that off).",
+    "Added: an optional toast saying the camera went on or off (off by default, as the original is silent).",
+    "Uses voice.state (voice.read) and voice.set_camera (voice.control): two requests per key press, nothing otherwise; no polling or timers."
+  ],
+  "notes": [],
+  "status": "ported",
+  "import": {
+    "names": {
+      "Equicord": [
+        "ToggleVideoBind"
+      ]
+    },
+    "settings": {}
+  }
+}

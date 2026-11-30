@@ -1,0 +1,20 @@
+# Unit Converter (fix 76f4e45: the menu row asks messages.get in the open room): the fixture has no units, so the menu
+# row reaches the message and says "No units" (proves the room); /convert converts "5 km, 20 degrees C, 3 lb" with
+# digits=1, both ways, weights switched off (no kg line for the pounds).
+room: general
+steps:
+  - wait: 300
+  - menu: {target: message, of: "text:THE 1V4", row: "Convert Units"}
+  - wait: 400
+  - assert: {ui_contains: "No units to convert", no_fault: true}
+  - setting: {key: auto, value: true}
+  - setting: {key: to, value: both}
+  - setting: {key: digits, value: 1}
+  - setting: {key: weight, value: false}
+  - wait: 300
+  - command: {name: convert, options: {text: "5 km, 20 degrees C, 3 lb"}}
+  - wait: 400
+  - assert: {ui_contains: "3.1 mi", ui_not_contains: "kg"}
+  - assert: {ui_contains: "20°C = 68°F"}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

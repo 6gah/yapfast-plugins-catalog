@@ -1,0 +1,32 @@
+{
+  "original": [
+    {
+      "name": "Animalese",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/animalese",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Mocha",
+        "ryanamay"
+      ]
+    }
+  ],
+  "category": "Sounds",
+  "tags": [
+    "sounds",
+    "messages"
+  ],
+  "icon": {
+    "glyph": "あ",
+    "colour": "#e08a3c"
+  },
+  "differs": [
+    "The nine blips are synthesised for this port by make_sounds.py, not taken from the game the original imitates; letters share blips, so it is a babble rather than a spelling.",
+    "A repeating timer can't be faster than a second, so the babble is made into one sound inside the plugin, each blip bent to your pitch and laid at your speed, and played in one call.",
+    "Nothing plays longer than ten seconds, which is the most Yapfast plays from a plugin.",
+    "Sound Quality keeps every sample of the babble (High), or every second, third or fourth at a lower rate (Medium, Low, Lowest), where the original picks smaller recordings. It plays for messages arriving in the conversation you have open, skipping bots and messages over the length you set, as the original does.",
+    "Added: switches to babble bots, and to babble the start of a long message instead of skipping it. Links are left out of the babble instead of silencing the whole message."
+  ],
+  "notes": [],
+  "status": "ported"
+}

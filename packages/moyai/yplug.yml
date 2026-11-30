@@ -1,0 +1,28 @@
+# Moyai: a moyai in a message or reaction plays the sound (the sandbox shows a "playing a sound" line, which then
+# stays: so the cases that must stay silent run first, the loud ones after).
+room: general
+steps:
+  - wait: 300
+  - event: {kind: message_create, author: Marcus, body: "nothing to hear here"}
+  - assert: {ui_not_contains: "playing a sound"}
+  - setting: {key: messages, value: false}
+  - wait: 1200
+  - event: {kind: message_create, author: Marcus, body: "silent :moyai:"}
+  - assert: {ui_not_contains: "playing a sound"}
+  - setting: {key: messages, value: true}
+  - wait: 1200
+  - setting: {key: reactions, value: false}
+  - wait: 1200
+  - event: {kind: reaction_add, of: last-other, key: ":moyai:", person: Bob}
+  - assert: {ui_not_contains: "playing a sound"}
+  - setting: {key: reactions, value: true}
+  - wait: 1200
+  - setting: {key: open_only, value: true}
+  - wait: 1200
+  - open: announcements
+  - open: general
+  - event: {kind: message_create, author: Marcus, body: "a :moyai: in the open room"}
+  - wait: 300
+  - assert: {ui_contains: "playing a sound", no_fault: true}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

@@ -1,0 +1,27 @@
+{
+  "original": [
+    {
+      "name": "NormalizeMessageLinks",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/normalizeMessageLinks",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "bb010g"
+      ]
+    }
+  ],
+  "category": "Chat",
+  "tags": [
+    "links",
+    "composer"
+  ],
+  "icon": {
+    "glyph": "://",
+    "colour": "#0ea5e9"
+  },
+  "differs": [
+    "The original changes the link that Copy Message Link puts on the clipboard. Yapfast builds that link itself, so this port fixes message links you type or paste into a message instead: any discord.com/channels link on the ptb. or canary. host is sent on discord.com.",
+    "Added: edits, and an optional switch for discordapp.com links."
+  ],
+  "status": "ported"
+}

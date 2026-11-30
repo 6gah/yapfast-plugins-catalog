@@ -1,0 +1,63 @@
+{
+  "original": [
+    {
+      "name": "ReverseImageSearch",
+      "mod": "Vencord",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/reverseImageSearch",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Ven",
+        "Nuckyz"
+      ]
+    },
+    {
+      "name": "ImageUtilities",
+      "mod": "BetterDiscord",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ImageUtilities",
+      "license": "see the original",
+      "authors": [
+        "DevilBro"
+      ]
+    }
+  ],
+  "category": "Media",
+  "tags": [
+    "images",
+    "search",
+    "menus"
+  ],
+  "icon": {
+    "glyph": "⌕",
+    "colour": "#3b82c4"
+  },
+  "differs": [
+    "Vencord's row opens a submenu of engines; a Yapfast menu row can't hold one, so the row opens a small list of the engines that are on (or, as you choose, opens them all or goes straight to one).",
+    "Vencord's seven engines are on from the start; ImageUtilities' Google Images, Baidu, Sogou and KarmaDecay, with trace.moe and ascii2d, can be turned on, and you can add engines of your own.",
+    "The row is on a message's pictures, stickers, a reaction's custom emoji (its menu's Search Emoji), a server's icon and a person's avatar (their menu's Search avatar, at its biggest size). ImageUtilities' group icons and stream previews aren't: Yapfast's menus give no picture for them. ImageUtilities' switches for User Avatars, Server Icons and Custom Emojis are here; Group Icons and Stream Previews aren't, as those places aren't.",
+    "ImageUtilities' other parts (zoom, gallery, resizing, image details) are separate features this port doesn't take on.",
+    "Vencord's submenu shows each engine's site icon (DuckDuckGo's .ico favicons); a plugin's picture can't be an .ico, so each row leads with Yapfast's search icon (All with its globe) instead."
+  ],
+  "notes": [],
+  "status": "ported",
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "places.userAvatars": "user_avatars",
+        "places.guildIcons": "server_icons",
+        "places.emojis": "custom_emojis",
+        "engines.GoogleLens": "google_lens",
+        "engines.Yandex": "yandex",
+        "engines.SauceNAO": "saucenao",
+        "engines.IQDB": "iqdb",
+        "engines.Bing": "bing",
+        "engines.TinEye": "tineye",
+        "engines.ImgOps": "imgops",
+        "engines.Google": "google",
+        "engines.Baidu": "baidu",
+        "engines.Sogou": "sogou",
+        "engines.Reddit": "karmadecay",
+        "engines.WhatAnime": "tracemoe"
+      }
+    }
+  }
+}

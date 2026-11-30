@@ -1,0 +1,34 @@
+{
+  "original": [
+    {
+      "name": "ShowBadgesInChat",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/showBadgesInChat",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Inbestigator",
+        "KrystalSkull"
+      ]
+    },
+    {
+      "name": "ShowBadgesInChat",
+      "mod": "BetterDiscord",
+      "url": "https://betterdiscord.app/plugin/ShowBadgesInChat",
+      "license": "see the original"
+    }
+  ],
+  "category": "Appearance",
+  "tags": [
+    "badges",
+    "roles"
+  ],
+  "icon": {
+    "glyph": "✦",
+    "colour": "#7c3aed"
+  },
+  "differs": [
+    "No badge pictures: the original's whole look is Discord's profile badge pictures after the name, and here they are text badges. Yapfast has no read of Discord's profile badges (Nitro, HypeSquad, early supporter) or the Equicord and Vencord donor and contributor badges, so it shows server badges (OWNER, ADMIN, MOD, BOT and the top role) as text badges after the name, at most three, in a fixed order rather than the original's drag-to-reorder row.",
+    "It knows a member once the member list has shown them, since the list's questions carry their roles, ownership and permissions."
+  ],
+  "status": "ported"
+}

@@ -1,0 +1,43 @@
+{
+  "original": [
+    {
+      "name": "EditUsers",
+      "mod": "BetterDiscord",
+      "url": "https://betterdiscord.app/plugin/EditUsers",
+      "license": "see the original",
+      "authors": [
+        "DevilBro"
+      ]
+    },
+    {
+      "name": "CustomUserColors",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/customUserColors",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "mochienya"
+      ]
+    }
+  ],
+  "category": "Appearance",
+  "tags": [
+    "people",
+    "local"
+  ],
+  "icon": {
+    "glyph": "✎",
+    "colour": "#7c3aed"
+  },
+  "differs": [
+    "Yapfast already lets you give a friend a nickname (person menu, Add or Change friend nickname: place_menus.rs, discord_account.rs), which Discord keeps on your account and Yapfast shows in the DM list and friends list. This port doesn't repeat that: its Name is for what the nickname can't do, renaming anyone (not only friends) on this PC alone, in chat, the member list, mentions, the voice list and the profile. Yapfast has nothing for another person's colour, avatar, banner or pronouns, which are only editable on your own profile, so those are all this port's.",
+    "Name, colour, avatar, banner and pronouns; EditUsers' tag, custom status and per-server nickname rules are not here.",
+    "Yapfast's person menu has no submenus, so Local User Settings is one row, and Reset User is a button in its window (without the original's confirm) rather than a second row.",
+    "Edit from a person's menu, or pick them by name on the plugin's page, where Changed Users lists everyone edited (avatar, name, what changed, Edit and Remove) with Reset all, which asks first, as BetterDiscord's settings. The old typed User ID list moved into it once.",
+    "BetterDiscord's \"Change Users in\" has six places here, not its 23: messages, mentions, member list, voice list, typing strip and profile (the places Yapfast draws a person in), each a switch on the page and all on by default; Direct Messages and Equicord's Dm List have no switch of their own. Color in servers is Equicord's.",
+    "The name colour is Yapfast's colour field (swatch, code and a row of colours) rather than Discord's colour picker; only a whole #rrggbb or #rgb is kept."
+  ],
+  "notes": [
+    "Yapfast asks once per person and keeps the answer for five minutes, and a plugin can't tell it something changed: an edit or a looked-up picture shows the next time it asks."
+  ],
+  "status": "ported"
+}

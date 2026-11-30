@@ -1,0 +1,41 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.normalize-message-links",
+  "name": "Normalize Message Links",
+  "version": "1.0.0",
+  "description": "Takes ptb. and canary. out of Discord message links you send, so they open for everyone. A port of Equicord's NormalizeMessageLinks.",
+  "authors": [
+    "6gah"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/normalize-message-links",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/normalize-message-links",
+  "wasm": "plugin.wasm",
+  "limits": {
+    "memory_pages": 48
+  },
+  "activation": {
+    "on": [
+      "command"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "messages.intercept"
+    ]
+  },
+  "settings": [
+    {
+      "key": "edits",
+      "type": "bool",
+      "label": "Fix edits too",
+      "default": true
+    },
+    {
+      "key": "old_domain",
+      "type": "bool",
+      "label": "Also turn discordapp.com links into discord.com",
+      "default": false
+    }
+  ]
+}

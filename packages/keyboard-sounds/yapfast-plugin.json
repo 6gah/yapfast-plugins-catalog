@@ -1,0 +1,80 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.keyboard-sounds",
+  "name": "Keyboard Sounds",
+  "version": "1.0.0",
+  "description": "Plays a small key click as you type in the message box, with a few sounds to choose from and a different one for deleting. A port of Equicord's KeyboardSounds.",
+  "authors": [
+    "6gah"
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/keyboard-sounds",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/keyboard-sounds",
+  "wasm": "plugin.wasm",
+  "limits": {
+    "memory_pages": 48
+  },
+  "activation": {
+    "on": [
+      "event:composer_change"
+    ]
+  },
+  "permissions": {
+    "capabilities": [
+      "drafts.read",
+      "audio.play"
+    ]
+  },
+  "assets": {
+    "soft": "sounds/soft.wav",
+    "sharp": "sounds/sharp.wav",
+    "thock": "sounds/thock.wav",
+    "back": "sounds/back.wav"
+  },
+  "settings": [
+    {
+      "key": "volume",
+      "type": "slider",
+      "label": "Volume",
+      "description": "Volume of the keyboard sounds.",
+      "default": 100,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "sound",
+      "type": "select",
+      "label": "Sound Pack",
+      "description": "Sound pack to use.",
+      "default": "soft",
+      "options": [
+        {
+          "value": "soft",
+          "label": "Soft click"
+        },
+        {
+          "value": "sharp",
+          "label": "Sharp click"
+        },
+        {
+          "value": "thock",
+          "label": "Deep thock"
+        }
+      ]
+    },
+    {
+      "key": "delete",
+      "type": "bool",
+      "label": "Delete Sound",
+      "description": "A different sound when you delete",
+      "default": true
+    },
+    {
+      "key": "clear",
+      "type": "bool",
+      "label": "Quiet On Send",
+      "description": "Stay quiet when the box is emptied by sending",
+      "default": true
+    }
+  ]
+}

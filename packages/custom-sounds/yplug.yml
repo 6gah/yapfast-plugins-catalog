@@ -1,0 +1,13 @@
+# Custom Sounds: /sounds plays one of the pack's sounds, the volume setting is accepted, and
+# turning the plugin off leaves nothing on screen. (yplug does not record the audio, only the "plugin is playing a sound" line.)
+room: general
+steps:
+  - wait: 800   # an Idle command/menu-only plugin can miss its first trigger under load (HOST-BUGS g01)
+  - command: {name: sounds, options: {sound: mention}}
+  - assert: {ui_added_contains: "is playing a sound"}
+  - wait: 200
+  - setting: {key: volume, value: 30}
+  - command: {name: sounds, options: {sound: viewer_leave}}
+  - wait: 200
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

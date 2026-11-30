@@ -1,0 +1,24 @@
+# Keyboard Sounds: typing in the composer plays a sound (the window may flash "<plugin> is playing a sound", too brief
+# to assert; the sandbox has no audio so nothing is heard); the Delete / Clear switches and disabling do not fault.
+room: general
+steps:
+  - wait: 300
+  - type: "h"
+  # the first key also starts the plugin (activation event:composer_change): give it time under load
+  - wait: 1500
+  - type: "hx"
+  - wait: 500
+  - assert: {no_fault: true, ui_added_contains: "Keyboard Sounds plugin is playing a sound"}
+  - type: "he"
+  - type: "hel"
+  - type: "he"
+  - setting: {key: delete, value: false}
+  - type: "h"
+  - setting: {key: clear, value: false}
+  - type: "hello"
+  - type: ""
+  - setting: {key: sound, value: "thock"}
+  - type: "x"
+  - wait: 300
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

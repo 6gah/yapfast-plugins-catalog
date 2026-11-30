@@ -1,0 +1,23 @@
+# Exit Sounds: leaving a voice call plays one of the plugin's sounds (yplug sees only the "plugin is playing a
+# sound" line, which stays once shown, so the quiet cases run first): leaving deafened and switching channel play
+# nothing by default; then a plain leave plays; settings are accepted.
+room: general
+steps:
+  - event: {kind: voice_state, payload: {room: "$room", server: "1500000000000000100", name: "Lounge", deafened: true, people: []}}
+  - event: {kind: voice_state, payload: {room: null, people: []}}
+  - wait: 300
+  - assert: {ui_not_contains: "is playing a sound"}
+  - event: {kind: voice_state, payload: {room: "$room", server: "1500000000000000100", name: "Lounge", people: []}}
+  - event: {kind: voice_state, payload: {room: "discord:1500000000000000100:3103", server: "1500000000000000100", name: "Music", people: []}}
+  - wait: 300
+  - assert: {ui_not_contains: "is playing a sound"}
+  - event: {kind: voice_state, payload: {room: null, people: []}}
+  - wait: 100
+  - assert: {ui_added_contains: "is playing a sound", no_fault: true}
+  - setting: {key: deafened, value: true}
+  - setting: {key: move, value: true}
+  - setting: {key: dm_calls, value: false}
+  - setting: {key: volume, value: 20}
+  - setting: {key: order, value: turns}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

@@ -1,0 +1,21 @@
+{
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-badges-in-chat",
+  "name": "Show Badges In Chat",
+  "version": "1.0.0",
+  "description": "Shows who someone is in a server beside their name in chat: OWNER, ADMIN, MOD and BOT, and their top role, as small badges. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
+  "authors": ["6gah"],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/show-badges-in-chat",
+  "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/show-badges-in-chat",
+  "wasm": "plugin.wasm",
+  "limits": { "memory_pages": 64 },
+  "activation": { "on": ["decorate", "member.decorate"] },
+  "permissions": { "capabilities": ["people.read", "servers.read"] },
+  "settings": [
+    { "key": "staff", "type": "bool", "label": "Show staff badges", "description": "Shows OWNER, ADMIN and MOD badges in chat.", "default": true },
+    { "key": "bots", "type": "bool", "label": "Show bot badges", "description": "Shows BOT badges in chat.", "default": true },
+    { "key": "role", "type": "bool", "label": "Show top role", "description": "Shows their highest role in chat.", "default": false },
+    { "key": "first", "type": "bool", "label": "First message only", "description": "Only on the first of someone's messages in a row.", "default": true }
+  ]
+}

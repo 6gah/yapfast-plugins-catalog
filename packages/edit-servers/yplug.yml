@@ -1,0 +1,24 @@
+# Edit Servers: the server menu's Local Server Settings row opens the window (name, icon, colour tabs); typing a name and
+# Save closes it and marks the rail tile; Reset Local Server Settings takes it back; the page's switches are accepted.
+room: general
+steps:
+  - wait: 300
+  - menu: {target: server, row: "Local Server Settings"}
+  - wait: 300
+  - assert: {ui_contains: "SERVER NAME", slot_contains: {dialog: "Local Server Settings"}}
+  - click: "Colour"
+  - wait: 200
+  - assert: {ui_contains: "open folder", no_fault: true}
+  - click: "Save"
+  - wait: 300
+  - assert: {no_fault: true}
+  - menu: {target: server, row: "Reset Local Server Settings"}
+  - wait: 300
+  - setting: {key: guild_list, value: false}
+  - setting: {key: add_original_tooltip, value: false}
+  - wait: 200
+  - menu: {target: server_header, row: "Local Server Settings"}
+  - wait: 300
+  - key: escape
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

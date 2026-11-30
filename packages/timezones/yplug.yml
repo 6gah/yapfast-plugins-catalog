@@ -1,0 +1,23 @@
+# Timezones: the public database (stubbed) says where people are; each of their messages gets their local time
+# beside the name; the user menu says someone's local time; settings change the clock (24h, zone name).
+room: general
+net:
+  "https://timezone.creations.works/": {status: 200, body: '{"1400000000000000011":{"username":"marcus","timezone":"Asia/Tokyo"},"1400000000000000012":{"username":"juno","timezone":"America/Los_Angeles"}}'}
+steps:
+  - wait: 1500
+  - assert: {net_contains: "timezone.creations.works", decoration_contains: "JST", ui_contains: "JST", no_fault: true}
+  - assert: {decoration_contains: "3:41 PM JST"}
+  - setting: {key: twenty_four, value: true}
+  - wait: 300
+  - assert: {decoration_contains: "15:41 JST", ui_not_contains: "3:41 PM"}
+  - setting: {key: show_info, value: false}
+  - wait: 300
+  - assert: {decoration_contains: "15:41", ui_not_contains: "JST"}
+  - setting: {key: seconds, value: true}
+  - wait: 300
+  - assert: {decoration_contains: "text: \\\"15:41:"}
+  - menu: {target: user, of: Marcus, row: "Their local time"}
+  - wait: 300
+  - assert: {ui_added_contains: "mvrcus:", no_fault: true}
+  - disable
+  - assert: {no_fault: true, no_leftovers: true}

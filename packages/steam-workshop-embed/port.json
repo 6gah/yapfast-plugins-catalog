@@ -1,0 +1,36 @@
+{
+  "original": [
+    {
+      "name": "Steam Workshop Embed",
+      "mod": "BetterDiscord",
+      "url": "https://github.com/doggybootsy/BDPlugins/tree/71d18a13c4c99d32db754445f3a36ed68b52c39f/SteamWorkshopEmbedder",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "doggybootsy"
+      ]
+    }
+  ],
+  "category": "Chat",
+  "tags": [
+    "steam",
+    "embeds",
+    "links"
+  ],
+  "icon": {
+    "glyph": "SW",
+    "colour": "#1b6a9c"
+  },
+  "differs": [
+    "The original asks its author's web service (doggybootsy.com) for an embed of each item and pushes it into the message's embeds, and its one setting is that service's address. Here the item's own public page on steamcommunity.com is read instead, so no third party hears which items you look at; the address setting is not kept, since Yapfast only talks to the hosts the manifest names (steamcommunity.com, and images.steamusercontent.com for the pictures, which you confirm when you install).",
+    "A plugin can't add to a message's own embeds in Yapfast, so the item is drawn as Yapfast's embed card under the message, for you alone. It appears a moment after the message, once the page has been read, and not at all for an item Steam doesn't answer for.",
+    "Like the original, a link in code, a link in <angle brackets> (the author's own no-preview mark) and the same item twice are skipped, and at most ten items show under a message (Most items, up to ten). The original's steam://url/CommunityFilePage/<id> support never matched anything in its code (it checks a path the address doesn't have); here a <steam://...> link does show a card, and Also steam:// links turns that off.",
+    "Added: the www.steamcommunity.com spelling and /filedetails without the trailing slash are accepted, and the card's contents (game, creators, description, picture, size, dates, rating, subscribers) and its Open on Steam's site / Open in Steam buttons are each a setting.",
+    "Added: Hide Discord's own preview of the link (off by default, like the original, which shows both). It hides every link preview of a message that has a card, since a plugin can't hide just one.",
+    "Each item's page is read once and kept for 30 minutes (Keep an item's page for), as the original keeps its answer; a page Steam refuses is not asked again for a minute. At most six pages are being fetched at a time. The page is about 100 to 200 KB, read on your screen when its message is shown.",
+    "The card's picture is Steam's own preview picture at 512 px; a picture from any other host than images.steamusercontent.com is not drawn."
+  ],
+  "notes": [
+    "Each workshop item shown in a message you read is requested from steamcommunity.com once per half hour, which tells Steam you looked at the item."
+  ],
+  "status": "ported"
+}

@@ -1,0 +1,34 @@
+{
+  "original": [
+    {
+      "name": "ExitSounds",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/exitSounds",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "prism"
+      ]
+    }
+  ],
+  "category": "Sounds",
+  "tags": [
+    "voice",
+    "sounds"
+  ],
+  "icon": {
+    "glyph": "👋",
+    "colour": "#db2777"
+  },
+  "differs": [
+    "Yapfast already plays a leaving sound when you leave a call (the \"Someone leaves the call\" sound in Settings > Sounds, which can be one of its six sound sets or a file of your own, with its own volume), so this port isn't a single-leaving-sound picker. It adds only what Yapfast lacks: several sounds picked at random or in turn, a different sound or silence per server and per voice channel, a sound when you switch channel, and DM calls on or off. Yapfast's sound is one slot shared with other people leaving the call, so to hear only this port's sound on your own exit, turn \"Someone leaves the call\" off in Settings > Sounds (Adjust each sound), which also silences it for others leaving.",
+    "Only you hear it. The original plays a Discord soundboard sound into the call as you disconnect, so the people still there hear it; Yapfast has no plugin call that plays a soundboard sound into a call (its soundboard isn't open to plugins), so this plays a sound on your own speakers as you leave, and nobody in the call hears anything.",
+    "The sounds are the plugin's own five or files you add (WAV, Ogg or MP3 up to 512 KB and 10 seconds, what Yapfast plays for a plugin), not soundboard sounds picked by server and ID, and there's no Set as exit sound row on soundboard sounds.",
+    "Added: several sounds at random or in turn, a sound or silence per server and per voice channel (picked from your servers and the calls you've been in), a volume, DM calls on or off, and a sound when you switch channels if you want one.",
+    "Like the original it stays quiet when you leave deafened, unless you turn that off.",
+    "It plays as Yapfast notices the call ended, over Yapfast's own leaving sound (Custom Sounds or Yapfast's settings can quiet that one)."
+  ],
+  "notes": [
+    "The sounds are synthesised by make_sounds.py in this folder."
+  ],
+  "status": "ported"
+}
