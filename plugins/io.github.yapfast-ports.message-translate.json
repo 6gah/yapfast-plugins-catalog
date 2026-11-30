@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-translate",
+  "name": "Message Translate",
+  "version": "1.0.0",
+  "description": "Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-translate",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "1020831fc77b161b802f548fdf380882328f6e86e83cf46500773ffd7cc179f9",
+  "category": "Chat",
+  "tags": [
+    "language",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageTranslate",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageTranslate"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "AutoTranslate",
+      "url": "https://betterdiscord.app/plugin/AutoTranslate"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "DeepTranslate",
+      "url": "https://betterdiscord.app/plugin/DeepTranslate"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-translate",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-translate.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "network",
+      "messages.read",
+      "servers.read",
+      "people.read",
+      "storage"
+    ],
+    "network": [
+      "translate.googleapis.com",
+      "oneshot-free.www.deepl.com",
+      "api-free.deepl.com",
+      "api.deepl.com"
+    ]
+  }
+}

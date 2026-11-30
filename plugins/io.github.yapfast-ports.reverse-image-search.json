@@ -1,0 +1,67 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.reverse-image-search",
+  "name": "Reverse Image Search",
+  "version": "1.0.0",
+  "description": "A Search row on a picture's, a sticker's, a person's avatar's and a server's menu that looks the picture up on reverse image search engines: Google Lens, Yandex, SauceNAO, IQDB, Bing, TinEye and ImgOps from the start, Google Images, Baidu, Sogou, KarmaDecay, trace.moe and ascii2d to turn on, and any of your own. Pick one from a list, open them all, or go straight to one. Heads up: the engine you open is sent the picture's Discord address, which anyone with it can open until it expires. A port of Vencord's ReverseImageSearch and the search of BetterDiscord's ImageUtilities.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/reverse-image-search",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "ece259e5b72631f47ec404470ff90f6721cf7001a331c0d0261688ca93429b40",
+  "category": "Media",
+  "tags": [
+    "images",
+    "search",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ReverseImageSearch",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/reverseImageSearch"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "ImageUtilities",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ImageUtilities"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/reverse-image-search",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.reverse-image-search.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "open.app",
+      "messages.read",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "places.userAvatars": "user_avatars",
+        "places.guildIcons": "server_icons",
+        "places.emojis": "custom_emojis",
+        "engines.GoogleLens": "google_lens",
+        "engines.Yandex": "yandex",
+        "engines.SauceNAO": "saucenao",
+        "engines.IQDB": "iqdb",
+        "engines.Bing": "bing",
+        "engines.TinEye": "tineye",
+        "engines.ImgOps": "imgops",
+        "engines.Google": "google",
+        "engines.Baidu": "baidu",
+        "engines.Sogou": "sogou",
+        "engines.Reddit": "karmadecay",
+        "engines.WhatAnime": "tracemoe"
+      }
+    }
+  }
+}

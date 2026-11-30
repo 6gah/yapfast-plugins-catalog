@@ -1,0 +1,111 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.translate",
+  "name": "Translate",
+  "version": "1.0.0",
+  "description": "Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/translate",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "74c308d91de61493f8ba08485c2c533f0310f978ddf05ffff6ec53611958ee44",
+  "category": "Chat",
+  "tags": [
+    "language",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "Translate",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/translate"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "Translator",
+      "url": "https://betterdiscord.app/plugin/Translator"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/translate",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.translate.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "network",
+      "messages.read",
+      "servers.read",
+      "storage",
+      "keybinds"
+    ],
+    "network": [
+      "api-free.deepl.com",
+      "api.deepl.com",
+      "translate.googleapis.com",
+      "translate.kagi.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "service": {
+          "to": "service",
+          "how": "map",
+          "map": {
+            "google": "google",
+            "deepl": "deepl",
+            "deepl-pro": "deepl_pro",
+            "kagi": "kagi"
+          }
+        },
+        "deeplApiKey": "deepl_key",
+        "kagiSession": "kagi_session",
+        "receivedInput": "from",
+        "receivedOutput": "to",
+        "sentInput": "draft_from",
+        "sentOutput": "draft_to"
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "engines.translator": {
+          "to": "service",
+          "how": "map",
+          "map": {
+            "googleapi": "google",
+            "deepl": "deepl"
+          }
+        },
+        "engines.backup": {
+          "to": "backup",
+          "how": "map",
+          "map": {
+            "----": "none",
+            "googleapi": "google",
+            "deepl": "deepl"
+          }
+        },
+        "choices.received.input": "from",
+        "choices.received.output": "to",
+        "choices.sent.input": "draft_from",
+        "choices.sent.output": "draft_to",
+        "general.addTranslateButton": "button",
+        "general.addQuickTranslateButton": "hover_button",
+        "general.sendOriginalMessage": "send_original",
+        "general.showOriginalMessage": "original",
+        "general.useSpoilerInOriginal": "spoiler_original",
+        "exceptions.wordStart": {
+          "to": "exceptions",
+          "how": "list",
+          "field": "prefix"
+        },
+        "prefixes.translationPrefixData": {
+          "to": "prefixes",
+          "how": "list"
+        }
+      }
+    }
+  }
+}

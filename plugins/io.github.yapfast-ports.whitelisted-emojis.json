@@ -1,0 +1,41 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.whitelisted-emojis",
+  "name": "Whitelisted Emojis",
+  "version": "1.0.0",
+  "description": "Adds the ability to disable all message emojis except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Hidden custom emoji can leave their :name: behind. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/whitelisted-emojis",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "d5650f774e5a1f7711e518e92a93352ba9ad1e03bdb67f926f32b89e6356a4a7",
+  "category": "Chat",
+  "tags": [
+    "emoji",
+    "filter"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "WhitelistedEmojis",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whitelistedEmojis"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/whitelisted-emojis",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.whitelisted-emojis.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "storage",
+      "servers.read",
+      "files.save",
+      "files.open"
+    ],
+    "network": []
+  }
+}

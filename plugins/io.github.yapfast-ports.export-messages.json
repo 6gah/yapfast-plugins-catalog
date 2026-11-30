@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.export-messages",
+  "name": "Export Messages",
+  "version": "1.0.0",
+  "description": "A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/export-messages",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "14cb17afca881a4348fb4627d4bc041e63f406c47fb275c42897eaed30bd2d80",
+  "category": "Utility",
+  "tags": [
+    "export",
+    "menu"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ExportMessages",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/exportMessages"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/export-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.export-messages.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "files.save",
+      "people.read"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.ingtoninator",
+  "name": "Ingtoninator",
+  "version": "1.0.0",
+  "description": "Adds -ington to a random word of each message you send, with a composer switch to turn it on and off. A port of Equicord's Ingtoninator.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/ingtoninator",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "bb363f18384c5c86167dcd701d5141f3c89780678f9f78ff45d797d0f6175e8f",
+  "category": "Fun",
+  "tags": [
+    "fun",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Ingtoninator",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/ingtoninator"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/ingtoninator",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.ingtoninator.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "storage"
+    ],
+    "network": []
+  }
+}

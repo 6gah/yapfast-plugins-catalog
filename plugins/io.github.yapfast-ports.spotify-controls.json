@@ -1,0 +1,64 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.spotify-controls",
+  "name": "Spotify Controls",
+  "version": "1.0.0",
+  "description": "Adds a Spotify player above the account panel: the song's cover, title, artists and album, a seek bar, and shuffle, previous, play, next and repeat, as Vencord's SpotifyControls. Control needs Spotify Premium.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/spotify-controls",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "a40c790a9d7ca42b486aff80d757d60a341758d3b713d574d22a32858c881108",
+  "category": "Music",
+  "tags": [
+    "spotify",
+    "account panel",
+    "player"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SpotifyControls",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/spotifyControls"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "SpotifyControls",
+      "url": "https://betterdiscord.app/plugin/SpotifyControls"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/spotify-controls",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.spotify-controls.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "spotify.control",
+      "keybinds",
+      "window.title",
+      "images.web",
+      "open.app",
+      "clipboard.write"
+    ],
+    "network": [
+      "i.scdn.co"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "useSpotifyUris": "use_spotify_uris",
+        "previousButtonRestartsTrack": "previous_button_restarts_track"
+      },
+      "BetterDiscord": {
+        "general.addBy": "add_by",
+        "general.addTimeline": "seek",
+        "general.hideDisabled": "hide_disabled",
+        "general.doubleBack": "previous_button_restarts_track"
+      }
+    }
+  }
+}

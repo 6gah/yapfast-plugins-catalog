@@ -1,0 +1,41 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-burst",
+  "name": "Message Burst",
+  "version": "1.0.0",
+  "description": "Sends a quick follow-up as an edit of your last message, when nobody has spoken in between. Heads up: it edits your messages without a click, so it asks to send on its own, and readers see the message grow. A port of Equicord's MessageBurst.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-burst",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "51858896e259ebacf1c32930f9fc5bf54ee55a277789fb080c532046d0e297db",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "automation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageBurst",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageBurst"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-burst",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-burst.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.read",
+      "messages.send",
+      "messages.send.background",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

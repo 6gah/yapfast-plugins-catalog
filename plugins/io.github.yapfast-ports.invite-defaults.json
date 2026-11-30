@@ -1,0 +1,52 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.invite-defaults",
+  "name": "Invite Defaults",
+  "version": "1.0.0",
+  "description": "Remembered defaults for server invites: choose the expiry, the number of uses and temporary membership once, then make an invite with them in one click from a server's or channel's menu (Quick Invite). Yapfast's Invite People dialog offers expiry and uses but forgets them each time. A port of Equicord's InviteDefaults.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/invite-defaults",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "a796bd31bc18bc0dfd3c7ba37ef2e749f917f29a0d17cce7324b3fcce3161ba5",
+  "category": "Servers",
+  "tags": [
+    "servers"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "InviteDefaults",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/inviteDefaults"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/invite-defaults",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.invite-defaults.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "servers.manage",
+      "servers.read",
+      "clipboard.write"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "InviteDefaults"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "inviteDuration": "invite_duration",
+        "maxUses": "max_uses",
+        "temporaryMembership": "temporary_membership"
+      }
+    }
+  }
+}

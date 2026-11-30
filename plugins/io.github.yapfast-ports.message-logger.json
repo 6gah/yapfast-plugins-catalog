@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-logger",
+  "name": "Message Logger",
+  "version": "1.0.0",
+  "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-logger",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "17618dda57045e370d2497b3869ae3249d18697fc66388e11e96b377e7042443",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "history"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MessageLogger",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/messageLogger"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MessageLoggerEnhanced",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLoggerEnhanced"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "MessageLoggerV2",
+      "url": "https://github.com/1Lighty/BetterDiscordPlugins/tree/master/Plugins/MessageLoggerV2"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-logger",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-logger.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.retain",
+      "messages.filter",
+      "storage",
+      "files.save",
+      "files.open",
+      "media.read",
+      "servers.read",
+      "people.read",
+      "notifications"
+    ],
+    "network": []
+  }
+}

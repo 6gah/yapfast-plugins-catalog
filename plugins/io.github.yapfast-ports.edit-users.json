@@ -1,0 +1,43 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.edit-users",
+  "name": "Edit Users",
+  "version": "1.0.0",
+  "description": "Change how anyone looks to you alone: their name, name colour, avatar, banner and pronouns. Edit someone from their menu, or pick them on the plugin's page. Nobody else sees it. Yapfast's own friend nickname (person menu) covers friends in the DM and friends lists only; this changes anyone, wherever they are drawn. A port of BetterDiscord's EditUsers and Equicord's CustomUserColors.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/edit-users",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "b2f2e0d0091a6dbcf293be630822fedf24af4ac0cf7f2c03b7d85d2bfdce000d",
+  "category": "Appearance",
+  "tags": [
+    "people",
+    "local"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "EditUsers",
+      "url": "https://betterdiscord.app/plugin/EditUsers"
+    },
+    {
+      "mod": "Equicord",
+      "name": "CustomUserColors",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/customUserColors"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/edit-users",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.edit-users.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  }
+}

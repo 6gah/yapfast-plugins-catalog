@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.animalese",
+  "name": "Animalese",
+  "version": "1.0.0",
+  "description": "Every message that arrives in the conversation you have open is babbled out in tiny voiced blips, one for each letter, like a game's villagers talking. Choose the voice pitch, the speed, the volume and how long a message may be. Heads up: it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/animalese",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "1a05f9aea6b92ce56e7827d54b04c8428ef48236056c3028983896b20c6e7db9",
+  "category": "Sounds",
+  "tags": [
+    "sounds",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Animalese",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/animalese"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/animalese",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.animalese.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "audio.play"
+    ],
+    "network": []
+  }
+}

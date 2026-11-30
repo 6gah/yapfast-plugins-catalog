@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.unsuppress-embeds",
+  "name": "Unsuppress Embeds",
+  "version": "1.0.0",
+  "description": "Adds Unsuppress Embeds and Suppress Embeds to a message's menu: shows the link previews of a message whose embeds were hidden, or hides them again. A port of Vencord's UnsuppressEmbeds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/unsuppress-embeds",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "9d4da1321c0383da80e5b41b2f304833b5e20d32eb53df86c025b423f3387102",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "menus",
+    "embeds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "UnsuppressEmbeds",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/unsuppressEmbeds"
+    },
+    {
+      "mod": "Equicord",
+      "name": "UnsuppressEmbeds",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/unsuppressEmbeds"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "UnsuppressEmbeds",
+      "url": "https://github.com/domi-btnr/BetterDiscordStuff/tree/main/UnsuppressEmbeds"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/unsuppress-embeds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.unsuppress-embeds.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.send"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "UnsuppressEmbeds"
+      ]
+    },
+    "settings": {}
+  }
+}

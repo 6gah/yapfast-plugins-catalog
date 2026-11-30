@@ -1,0 +1,60 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.gif-provider-switcher",
+  "name": "GIF Provider Switcher",
+  "version": "1.0.0",
+  "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and puts the GIF's link in your message or sends it. It needs your own free API key for the provider you choose. Heads up: what you search for is sent to Tenor or Giphy, with your key. A port of Vencord's GifProviderSwitcher.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/gif-provider-switcher",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "6a06cd85ea61b6683e744f199cc428d34e52b96f762d3fd5717d06dbc9bf41ab",
+  "category": "Chat",
+  "tags": [
+    "gifs",
+    "picker"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "GifProviderSwitcher",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/gifProviderSwitcher"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/gif-provider-switcher",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.gif-provider-switcher.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "network",
+      "images.web",
+      "messages.send",
+      "storage",
+      "servers.read"
+    ],
+    "network": [
+      "api.giphy.com",
+      "media.giphy.com",
+      "i.giphy.com",
+      "media0.giphy.com",
+      "media1.giphy.com",
+      "media2.giphy.com",
+      "media3.giphy.com",
+      "media4.giphy.com",
+      "tenor.googleapis.com",
+      "media.tenor.com",
+      "c.tenor.com"
+    ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "provider": "provider"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.moyai",
+  "name": "Moyai",
+  "version": "1.0.0",
+  "description": "Plays a deep boom when a \ud83d\uddff is sent in the conversation you're looking at, or reacted with it, with its volume, a pause between booms if you want one, and whether it plays while Yapfast is in the background. A port of Equicord's Moyai.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/moyai",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "dc00089fb8d2c735346be6108ab3e239c43013d0bc5f7d42bd1ca3cdd953092b",
+  "category": "Fun",
+  "tags": [
+    "sounds",
+    "fun"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "Moyai",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/moyai"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/moyai",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.moyai.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "audio.play",
+      "people.read"
+    ],
+    "network": []
+  }
+}

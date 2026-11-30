@@ -1,0 +1,42 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.userpfp",
+  "name": "UserPFP",
+  "version": "1.0.0",
+  "description": "Custom avatars for people, from the shared UserPFP database and from a list of your own, shown on their profile card, the one place Yapfast draws a plugin's avatar today. A port of Equicord's UserPFP.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/userpfp",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "a0b5c286dbba5a401acbb7acc8f96d178d5ca6ea88aeff7ba6f1b6cb9b6e92a9",
+  "category": "Appearance",
+  "tags": [
+    "avatars",
+    "identity"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "UserPFP",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/userpfp"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/userpfp",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.userpfp.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "network",
+      "storage",
+      "open.app"
+    ],
+    "network": [
+      "userpfp.github.io"
+    ]
+  }
+}

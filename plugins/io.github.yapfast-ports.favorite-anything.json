@@ -1,0 +1,78 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.favorite-anything",
+  "name": "Favorite Anything",
+  "version": "1.0.0",
+  "description": "Favourite any message's files, links and GIFs, or the message itself, from its menu, and send them again from a Favourites tab in the emoji picker. Sort them into folders. Yapfast already has a star on GIFs (in messages and the picker) that keeps them in your Discord favourite GIFs, and favourite emoji and stickers, so this adds only what that lacks: folders, and keeping links, files, text and whole messages. A port of Equicord's FavoriteAnything, BetterDiscord's FavoriteMedia and Equicord's GifCollections.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/favorite-anything",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "d98beee66ca85f30e84c5a0e70ee2a8e98306f1a27f4d296ef3dbd7c1d139364",
+  "category": "Chat",
+  "tags": [
+    "picker",
+    "favourites"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "FavoriteAnything",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/favoriteAnything"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "FavoriteMedia",
+      "url": "https://betterdiscord.app/plugin/FavoriteMedia"
+    },
+    {
+      "mod": "Equicord",
+      "name": "GifCollections",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/gifCollections"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/favorite-anything",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.favorite-anything.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "storage",
+      "messages.send",
+      "messages.attach",
+      "media.read",
+      "files.open",
+      "files.save",
+      "clipboard.write"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "FavouriteAnything"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "preventDuplicates": "prevent_duplicates",
+        "stopWarnings": "skip_confirm",
+        "collectionsSortType": {
+          "to": "folder_sort",
+          "how": "map",
+          "map": {
+            "1": "name",
+            "2": "created",
+            "3": "modified"
+          }
+        },
+        "collectionsSortOrder": "folder_order"
+      }
+    }
+  }
+}

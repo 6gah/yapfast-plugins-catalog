@@ -1,0 +1,75 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.split-messages",
+  "name": "Split Large Messages",
+  "version": "1.0.0",
+  "description": "Sends a message that is over Discord's length limit as several, split at lines, then words, keeping code blocks fenced in every part, paced so Discord's rate limit isn't hit. A port of Equicord's and BetterDiscord's SplitLargeMessages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/split-messages",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "d77428a5266f9a63bdf73504b1082895e4cee31996edb46e0176b98d8a3052eb",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "automation"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SplitLargeMessages",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/splitLargeMessages"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "SplitLargeMessages",
+      "url": "https://betterdiscord.app/plugin/SplitLargeMessages"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/split-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.split-messages.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "messages.send",
+      "messages.send.background",
+      "messages.attach"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "sendDelay": "delay",
+        "splitMode": {
+          "to": "split_at",
+          "how": "map",
+          "map": {
+            "newlines": "lines",
+            "spaces": "words",
+            "characters": "anywhere"
+          }
+        }
+      },
+      "BetterDiscord": {
+        "general.byNewlines": {
+          "to": "split_at",
+          "how": "map",
+          "map": {
+            "true": "lines",
+            "false": "words"
+          }
+        },
+        "general.leaveGaps": "leave_gaps",
+        "amounts.splitCounter": "limit",
+        "amounts.maxMessages": "most",
+        "amounts.attachmentLimit": "txt_after"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.game-activity-toggle",
+  "name": "Game Activity Toggle",
+  "version": "1.0.0",
+  "description": "A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/game-activity-toggle",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "c8a14cd126601a4332182f01ed33c23c6a3ff6f68de060d0ddbc539ae9c5a323",
+  "category": "Voice",
+  "tags": [
+    "activity",
+    "shortcuts",
+    "games"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "GameActivityToggle",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/gameActivityToggle"
+    },
+    {
+      "mod": "Equicord",
+      "name": "GameActivityToggle",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/gameActivityToggle"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "GameActivityToggle",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/GameActivityToggle"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/game-activity-toggle",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.game-activity-toggle.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "presence.write",
+      "audio.play",
+      "keybinds",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "location": {
+          "to": "place",
+          "how": "map",
+          "map": {
+            "PANEL": "account"
+          }
+        }
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "general.showButton": "show_button",
+        "general.showItem": "show_item",
+        "general.playEnable": "play_enable",
+        "general.playDisable": "play_disable"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.character-counter",
+  "name": "Character Counter",
+  "version": "1.0.0",
+  "description": "Counts the characters in the message box against Discord's limit, beside the composer's buttons or in a banner, and turns yellow and red as you near it. A port of Vencord's CharacterCounter and BetterDiscord's CharCounter.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/character-counter",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "a795c71e96c54a5c15c5004ecbbec7c11be4123b149118f6758de6e79c0269b5",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "utility"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CharacterCounter",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/characterCounter"
+    },
+    {
+      "mod": "Equicord",
+      "name": "CharacterCounter",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/characterCounter"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "CharCounter",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/CharCounter"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/character-counter",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.character-counter.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "drafts.read",
+      "servers.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "colorEffects": "colour_effects"
+      },
+      "Equicord": "Vencord",
+      "BetterDiscord": {
+        "sliders.showPercentage": "show_after"
+      }
+    }
+  }
+}

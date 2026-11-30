@@ -1,0 +1,39 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.mention-avatars",
+  "name": "Mention Avatars",
+  "version": "1.0.0",
+  "description": "Puts a small round avatar inside each @mention of a person, before or after the name, with their name on hover. Each person's picture is read from what Yapfast knows of them: friends, the people in the open member list, the people who write, and you. Someone it has no picture of can get Discord's default avatar or nothing. A port of Vencord's MentionAvatars.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/mention-avatars",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "33da5a4d88f5a37ba216ad36753a58b2b8e02925ff4e230d545bc75ccbfb61cd",
+  "category": "Appearance",
+  "tags": [
+    "mentions",
+    "avatars",
+    "messages"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MentionAvatars",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/mentionAvatars"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/mention-avatars",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.mention-avatars.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "people.read"
+    ],
+    "network": []
+  }
+}

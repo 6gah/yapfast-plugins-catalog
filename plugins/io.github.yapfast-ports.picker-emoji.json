@@ -1,0 +1,71 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.picker-emoji",
+  "name": "Picker: Emoji",
+  "version": "1.0.0",
+  "description": "Keeps the emoji picker and the : suggestions to what you can use: hides emoji your account can't use where you are, can leave other servers' emoji out of the : suggestions, and puts your favourite emoji first there. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of BetterDiscord's HideDisabledEmojis and Vencord's NoServerEmojis and FavoriteEmojiFirst (and Equicord's copies).",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/picker-emoji",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "ab1f188e8a9004d3531e2b2e366ffa1b0b95f80ac7d91df8e01de0c17408ae5b",
+  "category": "Media",
+  "tags": [
+    "emoji",
+    "picker",
+    "autocomplete",
+    "favourites"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "FavoriteEmojiFirst",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/favEmojiFirst"
+    },
+    {
+      "mod": "Vencord",
+      "name": "NoServerEmojis",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/noServerEmojis"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "HideDisabledEmojis",
+      "url": "https://github.com/zerebos/BetterDiscordAddons/blob/c2fdb36b97e4aee083130381a20ace050dd16621/Plugins/HideDisabledEmojis/HideDisabledEmojis.plugin.js"
+    },
+    {
+      "mod": "Equicord",
+      "name": "NoServerEmojis",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/noServerEmojis"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/picker-emoji",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.picker-emoji.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "FavoriteEmojiFirst",
+        "NoServerEmojis"
+      ],
+      "BetterDiscord": [
+        "HideDisabledEmojis"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "shownEmojis": "shown_emojis"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

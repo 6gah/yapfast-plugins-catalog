@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.auto-dnd-while-playing",
+  "name": "Auto DND While Playing",
+  "version": "1.0.0",
+  "description": "Switches your status (Do Not Disturb by default) while a game runs and puts it back when the game closes. Pick the status, what comes back and after how long, and which games count, by allow or block list. A port of Vencord's and Equicord's AutoDNDWhilePlaying and BetterDiscord's AutoDNDOnGame and GameZen.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/auto-dnd-while-playing",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "fd9c5189d84a6e78793898eb15deb62da9fd013e3bb4b12058921f5a98bf05a8",
+  "category": "Activity",
+  "tags": [
+    "status",
+    "games",
+    "dnd"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "AutoDNDWhilePlaying",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/autoDndWhilePlaying.discordDesktop"
+    },
+    {
+      "mod": "Equicord",
+      "name": "AutoDNDWhilePlaying",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/autoDndWhilePlaying.discordDesktop"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "AutoDNDOnGame",
+      "url": "https://github.com/xenoncolt/AutoDNDOnGame"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "GameZen",
+      "url": "https://github.com/TheoEwzZer/GameZen"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/auto-dnd-while-playing",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.auto-dnd-while-playing.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "activity.read",
+      "presence.write",
+      "storage"
+    ],
+    "network": []
+  }
+}

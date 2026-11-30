@@ -1,0 +1,87 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.call-timer",
+  "name": "Call Timer",
+  "version": "1.0.0",
+  "description": "Shows how long everyone else in your voice call has been there, since you saw them join, over your account. Yapfast's own voice panel already shows how long you have been in the call. A port of Vencord's and Equicord's CallTimer and BetterDiscord's CallTimeCounter and AllCallTimeCounter.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/call-timer",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "83458a9289ff344aa329a780f17bd90fa5001c39533c02fd26c7d95554226b56",
+  "category": "Voice",
+  "tags": [
+    "calls",
+    "timer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "CallTimer",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/callTimer"
+    },
+    {
+      "mod": "Equicord",
+      "name": "CallTimer",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/callTimer"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "CallTimeCounter",
+      "url": "https://betterdiscord.app/plugin/CallTimeCounter"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "AllCallTimeCounter",
+      "url": "https://github.com/Max-Herbold/AllCallTimersDiscordPlugin"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/call-timer",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.call-timer.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "voice.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "format": "format"
+      },
+      "Equicord": {
+        "format": {
+          "to": "format",
+          "how": "map",
+          "map": {
+            "stopwatch": "compact",
+            "human": "human"
+          }
+        },
+        "allCallTimers": "all_timers",
+        "showWithoutHover": "show_without_hover",
+        "trackSelf": "track_self",
+        "showSeconds": "show_seconds"
+      },
+      "BetterDiscord": {
+        "format": {
+          "to": "format",
+          "how": "map",
+          "map": {
+            "human": "human",
+            "true": "compact"
+          }
+        },
+        "showWithoutHover": "show_without_hover",
+        "trackSelf": "track_self",
+        "showSeconds": "show_seconds"
+      }
+    }
+  }
+}

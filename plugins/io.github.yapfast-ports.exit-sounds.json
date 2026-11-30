@@ -1,0 +1,41 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.exit-sounds",
+  "name": "Exit Sounds",
+  "version": "1.0.0",
+  "description": "Plays a sound on this computer when you leave a voice call: one of its own five or a file you add, picked at random or in turn, with a different sound or silence for the servers and channels you choose. Yapfast already plays one leaving sound, which Settings > Sounds can swap for a file of yours, so this adds only the choice between several, the per-server and per-channel rules and the channel-switch sound. Only you hear it: unlike the original, which plays a soundboard sound into the call as you go, the people in the call hear nothing, because Yapfast doesn't let plugins use the soundboard. A port of Equicord's ExitSounds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/exit-sounds",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "80ea31997d89349524d2309fd52344cd5e6575c32a9e71746baffd76667621c0",
+  "category": "Sounds",
+  "tags": [
+    "voice",
+    "sounds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ExitSounds",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/exitSounds"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/exit-sounds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.exit-sounds.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "voice.read",
+      "audio.play",
+      "files.open",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  }
+}

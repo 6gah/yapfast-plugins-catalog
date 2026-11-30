@@ -1,0 +1,71 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.user-messages-pronouns",
+  "name": "User Messages Pronouns",
+  "version": "1.0.0",
+  "description": "Shows people's pronouns beside their names in chat, from their Discord profile (their server profile first) or from PronounDB, whichever you prefer, lowercase or capitalised. Yapfast already shows Discord's pronouns on profile cards, so the plugin adds PronounDB's there. A port of Vencord's UserMessagesPronouns and its earlier PronounDB.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/user-messages-pronouns",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "0083a2362ed4211fdc9cbabbdfa4501663e30d9681a1a638b9689b8f27d4a0c0",
+  "category": "Chat",
+  "tags": [
+    "pronouns",
+    "profiles"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "UserMessagesPronouns",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/userMessagesPronouns"
+    },
+    {
+      "mod": "Vencord",
+      "name": "PronounDB",
+      "url": "https://github.com/Vendicated/Vencord/tree/409f47bf2441b24ceac8fc0f2388490e1b10d69d/src/plugins/pronoundb"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/user-messages-pronouns",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.user-messages-pronouns.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "messages.read",
+      "network"
+    ],
+    "network": [
+      "pronoundb.org"
+    ]
+  },
+  "import": {
+    "names": {
+      "Vencord": [
+        "UserMessagesPronouns",
+        "PronounDB"
+      ],
+      "Equicord": [
+        "UserMessagesPronouns"
+      ]
+    },
+    "settings": {
+      "Vencord": {
+        "pronounsFormat": {
+          "to": "format",
+          "how": "map",
+          "map": {
+            "LOWERCASE": "lowercase",
+            "CAPITALIZED": "capitalized"
+          }
+        },
+        "showSelf": "self"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.steam-workshop-embed",
+  "name": "Steam Workshop Embed",
+  "version": "1.0.0",
+  "description": "Draws a card under a message for each Steam Workshop item it links to: the item's name, picture, description, game, creators, size, dates and rating. It reads each item's public Steam page (steamcommunity.com), once for each item in half an hour, and the pictures come from Steam's picture host. A port of BetterDiscord's Steam Workshop Embed.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/steam-workshop-embed",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "6864c20b4161239646bf209fe50d36d4350e0447e51f37561628925952bbdf61",
+  "category": "Chat",
+  "tags": [
+    "steam",
+    "embeds",
+    "links"
+  ],
+  "ported_from": [
+    {
+      "mod": "BetterDiscord",
+      "name": "Steam Workshop Embed",
+      "url": "https://github.com/doggybootsy/BDPlugins/tree/71d18a13c4c99d32db754445f3a36ed68b52c39f/SteamWorkshopEmbedder"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/steam-workshop-embed",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.steam-workshop-embed.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.filter",
+      "network",
+      "images.web",
+      "open.app"
+    ],
+    "network": [
+      "steamcommunity.com",
+      "images.steamusercontent.com"
+    ]
+  }
+}

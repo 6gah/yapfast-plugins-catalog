@@ -1,0 +1,55 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.more-user-tags",
+  "name": "More User Tags",
+  "version": "1.0.0",
+  "description": "Small tags beside names in chat and the member list: Owner (in chat; the member list already has Yapfast's crown), Admin, Staff, Mod, VC Mod and Chat Mod from the server's own permissions, a tag of your choosing for any role, and tags for people you pick. Yapfast already tags bots (APP), so there's no bot tag. Words and colours are yours. A port of Equicord's MoreUserTags and BetterDiscord's StaffTag.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/more-user-tags",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "0efaf825887d46a321c38853d2b10de9c3af49ddf2d1fdb2451a67d43520e39a",
+  "category": "Appearance",
+  "tags": [
+    "member list",
+    "roles"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MoreUserTags",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/moreUserTags"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "StaffTag",
+      "url": "https://betterdiscord.app/plugin/StaffTag"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/more-user-tags",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.more-user-tags.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "dontShowForBots": "dont_show_for_bots"
+      },
+      "BetterDiscord": {
+        "general.ignoreBots": "dont_show_for_bots",
+        "general.ignoreMyself": "ignore_myself"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.show-roles-in-chat",
+  "name": "Show Roles In Chat",
+  "version": "1.0.0",
+  "description": "Shows a person's highest role beside their name in chat and in the member list, with the role's colour. Choose the highest role, the highest with a colour or their top three, hide roles (or show only some) per server from a list of the server's roles or the role's own menu, and add the server owner and user IDs. A port of Equicord's ShowRolesInChat and BetterDiscord's TopRoleEverywhere.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/show-roles-in-chat",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "f4ac67796a41528d94e3f1fd2ab9e72f0a64947edfb35597c1e55f8391350246",
+  "category": "Appearance",
+  "tags": [
+    "roles",
+    "names"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ShowRolesInChat",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/showRolesInChat"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "TopRoleEverywhere",
+      "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/TopRoleEverywhere"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/show-roles-in-chat",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.show-roles-in-chat.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "people.read",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "showBots": "bots",
+        "useRoleColor": "dot"
+      },
+      "BetterDiscord": {
+        "general.disableForBots": {
+          "to": "bots",
+          "how": "not"
+        },
+        "general.showOwnerRole": "owner",
+        "places.chat": "chat",
+        "places.memberList": "member_list",
+        "general.includeColorless": {
+          "to": "which",
+          "how": "map",
+          "map": {
+            "true": "top",
+            "false": "top_coloured"
+          }
+        }
+      }
+    }
+  }
+}

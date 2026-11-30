@@ -1,0 +1,56 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.silence-users",
+  "name": "Silence Users",
+  "version": "1.0.0",
+  "description": "Silences the pop-ups and sounds of chosen people's messages without blocking them: pick the people by name or from their menu, whether it is every notification or only their mentions of you, whether DMs count too, and which servers, channels and DMs it covers. A port of Equicord's SilenceUsers.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/silence-users",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "c584e54fe607b6edf76b7c82b884ef734b7ffe86af4aee956e0f9b62b0f20edf",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "people",
+    "sounds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "SilenceUsers",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/silenceUsers"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "NotificationWhitelist",
+      "url": "https://github.com/deathbyprograms/BetterDiscordAddons/blob/41e0911b8c317c589abc702b34d9d5b4af8a0b22/dist/NotificationWhitelist/NotificationWhitelist.plugin.js"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/silence-users",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.silence-users.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "notifications.intercept",
+      "storage",
+      "servers.read",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "SilenceUsers"
+      ],
+      "BetterDiscord": [
+        "NotificationWhitelist"
+      ]
+    }
+  }
+}

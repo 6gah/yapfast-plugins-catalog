@@ -1,0 +1,42 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.custom-sounds",
+  "name": "Custom Sounds",
+  "version": "1.0.0",
+  "description": "A soft sound pack in place of Yapfast's own sounds: new messages, mentions, joining and leaving calls, muting, deafening, streams and viewers, each synthesised for this pack. /sounds plays any of them. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/custom-sounds",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "e5656feaa139a43f7f2610abb233e0a4473766b0665f9e176e15172b133b46c9",
+  "category": "Sounds",
+  "tags": [
+    "sounds"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "CustomSounds",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/customSounds"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "NotificationSounds",
+      "url": "https://betterdiscord.app/plugin/NotificationSounds"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/custom-sounds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.custom-sounds.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "sounds.replace",
+      "audio.play"
+    ],
+    "network": []
+  }
+}

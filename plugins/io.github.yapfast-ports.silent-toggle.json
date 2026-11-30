@@ -1,0 +1,59 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.silent-toggle",
+  "name": "Silent Message Toggle",
+  "version": "1.0.0",
+  "description": "A switch beside the composer that sends your messages as @silent, so nobody gets a notification. It can turn itself off after one message, stay on, or start on. A port of Vencord's SilentMessageToggle.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/silent-toggle",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "07d353cc129bd9be44d8e15484e48e0982400b3f6945ecf3d90bf7c671e5d4ee",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "notifications"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "SilentMessageToggle",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/silentMessageToggle"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/silent-toggle",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.silent-toggle.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.intercept",
+      "keybinds",
+      "servers.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "persistState": {
+          "to": "persist",
+          "how": "map",
+          "map": {
+            "true": "channels",
+            "false": "none"
+          }
+        },
+        "autoDisable": "auto_disable"
+      },
+      "Equicord": {
+        "persistState": "persist",
+        "autoDisable": "auto_disable"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.disable-cameras",
+  "name": "Disable Cameras",
+  "version": "1.0.0",
+  "description": "Keeps your own camera off in calls: turns it off whenever it comes on, or only when you join a call. Yapfast's own Voice & Video settings can start a call with the microphone on but have nothing for the camera. It can also hide other people's cameras, which is off to start with. A port of Equicord's DisableCameras.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/disable-cameras",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "b45156e3b5c173ee44356966ef7a70d9cd5575939d820a9d653791ab3b0fa31b",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "camera",
+    "privacy"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "DisableCameras",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/disableCameras"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/disable-cameras",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.disable-cameras.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "voice.read",
+      "voice.control"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "DisableCameras"
+      ]
+    },
+    "settings": {}
+  }
+}

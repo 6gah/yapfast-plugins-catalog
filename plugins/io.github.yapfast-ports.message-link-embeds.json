@@ -1,0 +1,49 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-link-embeds",
+  "name": "Message Link Embeds",
+  "version": "1.0.0",
+  "description": "Under a message that links to another Discord message, shows who wrote the linked one and what it says, with a button to jump to it. A port of Vencord's MessageLinkEmbeds.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-link-embeds",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "96fd269768eeb3ca1878406e313693d469096defce98c7c46822667ffeb92416",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "links"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MessageLinkEmbeds",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/messageLinkEmbeds"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-link-embeds",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-link-embeds.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "people.read",
+      "storage"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "automodEmbeds": "automod_embeds",
+        "listMode": "list_mode"
+      },
+      "Equicord": "Vencord"
+    }
+  }
+}

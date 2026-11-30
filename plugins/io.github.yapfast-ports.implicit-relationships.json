@@ -1,0 +1,38 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.implicit-relationships",
+  "name": "Implicit Relationships",
+  "version": "1.0.0",
+  "description": "Shows your implicit relationships: people you've frecently interacted with and don't have a relationship with, from a button at the foot of the server rail or /implicit. A port of Vencord's ImplicitRelationships.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/implicit-relationships",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "cd355047fd6e2ff0ef1a827e01a20a6551fc306cd7f9ab242a8dd6791e4176bd",
+  "category": "Social",
+  "tags": [
+    "friends"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ImplicitRelationships",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/implicitRelationships"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/implicit-relationships",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.implicit-relationships.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "relationships.read",
+      "people.read",
+      "clipboard.write"
+    ],
+    "network": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.view-raw",
+  "name": "ViewRaw",
+  "version": "1.0.0",
+  "description": "View and copy the raw data of a message, person, profile, conversation, server or role: a View Raw row in their menus, and a button on a message's hover bar. A port of Vencord's and Equicord's ViewRaw.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/view-raw",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "50de44f8736dc570b9ab13824345db7417b5362df4026631014fd0734577a8d2",
+  "category": "Utility",
+  "tags": [
+    "menu",
+    "clipboard",
+    "developer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "ViewRaw",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewRaw"
+    },
+    {
+      "mod": "Equicord",
+      "name": "ViewRaw",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/viewRaw"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/view-raw",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.view-raw.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "clipboard.write",
+      "messages.read",
+      "people.read",
+      "servers.read"
+    ],
+    "network": []
+  }
+}

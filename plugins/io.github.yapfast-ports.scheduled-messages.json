@@ -1,0 +1,40 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.scheduled-messages",
+  "name": "Scheduled Messages",
+  "version": "1.0.0",
+  "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC), in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/scheduled-messages",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "a56550fadb597c5906081f10e04e6c84004ff4ae47f761d396f142b8fe6fdb5c",
+  "category": "Chat",
+  "tags": [
+    "composer",
+    "automation",
+    "risky"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "ScheduledMessages",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/scheduledMessages"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/scheduled-messages",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.scheduled-messages.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.send",
+      "messages.send.background",
+      "storage"
+    ],
+    "network": []
+  }
+}

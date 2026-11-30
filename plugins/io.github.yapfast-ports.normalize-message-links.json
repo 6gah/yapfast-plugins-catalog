@@ -1,0 +1,37 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.normalize-message-links",
+  "name": "Normalize Message Links",
+  "version": "1.0.0",
+  "description": "Takes ptb. and canary. out of Discord message links you send, so they open for everyone. A port of Equicord's NormalizeMessageLinks.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/normalize-message-links",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "297e1aa9515a28bf0ee85c513aadb5d0f634bb49c8a578488a9ff5db5e071c6f",
+  "category": "Chat",
+  "tags": [
+    "links",
+    "composer"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "NormalizeMessageLinks",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/normalizeMessageLinks"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/normalize-message-links",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.normalize-message-links.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.intercept"
+    ],
+    "network": []
+  }
+}

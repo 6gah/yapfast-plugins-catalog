@@ -1,0 +1,54 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-logger-enhanced",
+  "name": "Message Logger Enhanced",
+  "version": "1.0.0",
+  "description": "Keeps deleted messages on screen and remembers edits, with ghost-ping detection, a whitelist and blacklist of servers, channels and people, saved pictures, edit diffs and a log window with search filters (user:, channel:, has:, before:). Export and import read Equicord's own log file. A port of Equicord's MessageLoggerEnhanced with the MessageLogger it builds on. Message Logger does much of the same: running both logs every message twice, so use one.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-logger-enhanced",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "06a69be295762fef0c01ca4fde0fae248d77449db3712e0cb5b1b0d6d679232a",
+  "category": "Chat",
+  "tags": [
+    "messages",
+    "history",
+    "logging"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageLoggerEnhanced",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLoggerEnhanced"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MessageLogger",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/messageLogger"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-logger-enhanced",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-logger-enhanced.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "messages.retain",
+      "messages.filter",
+      "messages.send",
+      "storage",
+      "files.save",
+      "files.open",
+      "media.read",
+      "servers.read",
+      "people.read",
+      "notifications",
+      "clipboard.write"
+    ],
+    "network": []
+  }
+}

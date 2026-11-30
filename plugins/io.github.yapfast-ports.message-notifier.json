@@ -1,0 +1,41 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.message-notifier",
+  "name": "Message Notifier",
+  "version": "1.0.0",
+  "description": "Get toasts for when chosen users send a message, anywhere Yapfast sees it except the channel on screen; click one to jump there. Choose people by ID or from their menu. A port of Equicord's MessageNotifier.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/message-notifier",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "053138c1d8b727226a729369c9b03c8495f3bcbd6f53e582245b919e4d140d1b",
+  "category": "Notifications",
+  "tags": [
+    "notifications",
+    "people"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "MessageNotifier",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageNotifier"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/message-notifier",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.message-notifier.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "messages.read",
+      "servers.read",
+      "notifications",
+      "storage",
+      "people.read"
+    ],
+    "network": []
+  }
+}

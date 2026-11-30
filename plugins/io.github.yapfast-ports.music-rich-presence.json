@@ -1,0 +1,65 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.music-rich-presence",
+  "name": "Music Rich Presence",
+  "version": "1.0.0",
+  "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song about every 20 seconds (three requests a minute) and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/music-rich-presence",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "b4061b60f48b43e44232f5849fba3cdc97f96a2e92261b601b81c316ae8ac6fd",
+  "category": "Music",
+  "tags": [
+    "activity",
+    "presence",
+    "lastfm",
+    "listenbrainz",
+    "scrobbler"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "MusicRichPresence",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/musicRichPresence"
+    },
+    {
+      "mod": "Equicord",
+      "name": "MusicRichPresence",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/musicRichPresence"
+    },
+    {
+      "mod": "BetterDiscord",
+      "name": "LastFMRichPresence",
+      "url": "https://betterdiscord.app/plugin/LastFMRichPresence"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/music-rich-presence",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.music-rich-presence.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "activity.set",
+      "activity.read",
+      "spotify.control",
+      "network",
+      "images.web",
+      "open.app"
+    ],
+    "network": [
+      "ws.audioscrobbler.com",
+      "www.last.fm",
+      "lastfm.freetls.fastly.net",
+      "api.listenbrainz.org",
+      "musicbrainz.org",
+      "coverartarchive.org",
+      "*.archive.org",
+      "i.ytimg.com",
+      "api-v2.soundcloud.com"
+    ]
+  }
+}

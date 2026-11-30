@@ -1,0 +1,57 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.vc-narrator",
+  "name": "VC Narrator",
+  "version": "1.0.0",
+  "description": "Says out loud, in your system's voice, who joins and leaves your voice call and who mutes, deafens, starts streaming or turns their camera on, with every line's words yours to change. A port of Vencord's VcNarrator.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/vc-narrator",
+  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "sha256": "1fbd3ba5be4d1fc1e6970b829fb53a26daee6433739ed70136b462c2ed648ebc",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "accessibility"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "VcNarrator",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/vcNarrator"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/vc-narrator",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.vc-narrator.webp",
+  "verified": true,
+  "permissions": {
+    "capabilities": [
+      "voice.read",
+      "audio.speak",
+      "people.read"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "volume": {
+          "to": "volume",
+          "how": "scale",
+          "factor": 100
+        },
+        "rate": {
+          "to": "rate",
+          "how": "scale",
+          "factor": 100
+        },
+        "sayOwnName": "say_own_name",
+        "latinOnly": "latin"
+      }
+    }
+  }
+}
