@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/gif-provider-switcher",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "6a06cd85ea61b6683e744f199cc428d34e52b96f762d3fd5717d06dbc9bf41ab",
   "category": "Chat",
   "tags": [

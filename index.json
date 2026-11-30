@@ -103,6 +103,7 @@
     "io.github.yapfast-ports.normalize-message-links",
     "io.github.yapfast-ports.notification-title",
     "io.github.yapfast-ports.one-ping-per-dm",
+    "io.github.yapfast-ports.oneko",
     "io.github.yapfast-ports.open-in-app",
     "io.github.yapfast-ports.pause-invites-forever",
     "io.github.yapfast-ports.permissions-viewer",

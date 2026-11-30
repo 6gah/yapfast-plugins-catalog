@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/auto-jump-to-message",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "315638c59566d834cf99ddfa5d6052bac7c6e4a17f767c2f754b7d4752d707ac",
   "category": "Notifications",
   "tags": [

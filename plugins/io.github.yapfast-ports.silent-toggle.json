@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/silent-toggle",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "07d353cc129bd9be44d8e15484e48e0982400b3f6945ecf3d90bf7c671e5d4ee",
   "category": "Chat",
   "tags": [

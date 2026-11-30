@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/bypass-status",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "8cbf218859a31ab4db24e52328c61370b2a9efc3ddd00b1ecd5f0a9aa75ad43d",
   "category": "Notifications",
   "tags": [

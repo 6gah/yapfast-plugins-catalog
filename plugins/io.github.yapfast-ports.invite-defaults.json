@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/invite-defaults",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "a796bd31bc18bc0dfd3c7ba37ef2e749f917f29a0d17cce7324b3fcce3161ba5",
   "category": "Servers",
   "tags": [

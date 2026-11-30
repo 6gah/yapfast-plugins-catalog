@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/anonymise-file-names",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "822ec8c5c4e6b724397daa806ceb3fd40d292bc862f36b7facc0b0189fa280f3",
   "category": "Privacy",
   "tags": [

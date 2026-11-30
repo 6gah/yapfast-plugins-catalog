@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/quick-mention",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "b1860aa8f71b675043998d84016efd49fe6e6100afc3afa3f3176dbef2c7452d",
   "category": "Chat",
   "tags": [

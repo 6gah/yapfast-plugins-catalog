@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/relationship-notifier",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "e9f3d86b96676e822b8db40f28cb1164d48cbb3e7a4d12ba25cb75d01264292b",
   "category": "Notifications",
   "tags": [

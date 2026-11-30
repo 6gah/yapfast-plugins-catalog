@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/server-info",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "dfa6b7280329078c6b415cc2927f433ab90103afdedabd31c8e6e6c15b01387f",
   "category": "Servers",
   "tags": [

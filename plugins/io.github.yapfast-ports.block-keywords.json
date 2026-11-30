@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/block-keywords",
-  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
+  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
   "sha256": "8d9df88a5d0b83dcedac3f50325a96125d7b75bf23d2bcb2ba88d9076e95dd5a",
   "category": "Chat",
   "tags": [
