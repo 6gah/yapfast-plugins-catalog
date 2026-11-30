@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/keyword-notify",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "76a7ff4fad682ceca6c3198519a7bf222aea3727049d6bb0a0cc4135c0f5aef2",
   "category": "Notifications",
   "tags": [

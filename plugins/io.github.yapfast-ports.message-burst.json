@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-burst",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "51858896e259ebacf1c32930f9fc5bf54ee55a277789fb080c532046d0e297db",
   "category": "Chat",
   "tags": [

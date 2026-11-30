@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/toggle-video-bind",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "23b3ea4259af59bce563ca716a8c3d70c8d4b6b7d5865b22759e9540893322fb",
   "category": "Voice",
   "tags": [

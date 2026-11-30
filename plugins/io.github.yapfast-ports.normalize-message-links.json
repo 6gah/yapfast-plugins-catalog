@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/normalize-message-links",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "297e1aa9515a28bf0ee85c513aadb5d0f634bb49c8a578488a9ff5db5e071c6f",
   "category": "Chat",
   "tags": [

@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/decode-base64",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "c1337cb912353c1e50c127e74586447b98edbfee5b20801f3571d52545206a48",
   "category": "Chat",
   "tags": [

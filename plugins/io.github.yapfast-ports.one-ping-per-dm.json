@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/one-ping-per-dm",
-  "rev": "563a39c5220175a5b9350cd9b0e041740c2158bf",
+  "rev": "57da1c9def81e9983e7770c3b4acedd655dd723d",
   "sha256": "1aa9a235f880e75372dc72a323e34c81d4fb7c10be3c82634731d0539809a389",
   "category": "Notifications",
   "tags": [
