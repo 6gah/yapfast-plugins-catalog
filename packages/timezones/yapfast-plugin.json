@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.timezones",
   "name": "Timezones",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows the local time of users in profiles and message headers. Set someone's timezone from their menu, and read the timezones people shared on timezone.creations.works. A port of Equicord's Timezones.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -16,8 +16,8 @@
     "network": ["timezone.creations.works"]
   },
   "menus": [
-    { "target": "user", "icon": "globe", "label": "Set Local Timezone", "action": "set" },
-    { "target": "user_profile", "icon": "globe", "label": "Set Local Timezone", "action": "set" },
+    { "target": "user", "icon": "globe", "label": "Set local timezone", "action": "set" },
+    { "target": "user_profile", "icon": "globe", "label": "Set local timezone", "action": "set" },
     { "target": "user", "icon": "clock", "label": "Their local time", "action": "time" }
   ],
   "settings": [
