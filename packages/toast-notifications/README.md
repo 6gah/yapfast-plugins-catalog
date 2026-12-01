@@ -13,7 +13,7 @@ Show a pop-up toast in Yapfast for messages in your DMs, in channels you list, f
 | Max Notifications | slider, default 3. Maximum number of notifications displayed at once. |
 | Direct Messages | Switch, on by default. Show notifications for direct messages and group messages. |
 | Mentions | Switch, on by default. Show notifications for messages that mention you in servers. |
-| Friend Server Notifications | Switch, on by default. Show notifications when friends send messages in servers they share with you. |
+| Friend Server Notifications | Switch, off by default. Show notifications when friends send messages in servers they share with you. |
 | Ignore Users | string. Kept for older versions: moved once into Ignore Users on the plugin's page. |
 | Notify For | string. A list of channel IDs (separate by commas) to always receive notifications from. |
 | Also while Yapfast isn't in front | Switch, off by default. Yapfast's own desktop notification already covers DMs and mentions then; on, the toast shows as well. |
