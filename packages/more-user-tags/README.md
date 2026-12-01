@@ -30,7 +30,7 @@ Small tags beside names in chat and the member list: Owner (in chat; the member 
 | Show in messages | Switch, on by default |
 | Show in member list and profiles | Switch, on by default. Yapfast has no plugin tags on profiles yet, so this is the member list. |
 | Your Tag | string. Shown on you. Empty shows none. |
-| Tag for people picked from their menu | string, default PICKED |
+| Tag for people you tagged from their menu | string, default TAGGED |
 | Role and people tags in messages too | Switch, on by default. Off, the tags you give roles and people show in the member list only. |
 | Role Tags (old) | A list: Role ID, Tag, Color. Moved to the plugin's page. |
 | Tags for People (old) | A list: User ID, Tag, Color. Moved to the plugin's page. |
