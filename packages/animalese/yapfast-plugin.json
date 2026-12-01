@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.animalese",
   "name": "Animalese",
-  "version": "1.0.0",
-  "description": "Every message that arrives in the conversation you have open is babbled out in tiny voiced blips, one for each letter, like a game's villagers talking. Choose the voice pitch, the speed, the volume and how long a message may be. Heads up: it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
+  "version": "1.0.1",
+  "description": "Plays animal crossing animalese for every message that arrives in the conversation you have open (they yap a lot): each letter is said with Equicord's own Animalese voice samples, at the pitch, speed and volume you choose. Heads up: when it starts it downloads its 30 voice samples from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does, and it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
   "authors": [
     "6gah"
   ],
@@ -12,7 +12,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/animalese",
   "wasm": "plugin.wasm",
   "limits": {
-    "memory_pages": 96
+    "memory_pages": 128
   },
   "activation": {
     "on": [
@@ -25,7 +25,11 @@
     "capabilities": [
       "messages.read",
       "servers.read",
-      "audio.play"
+      "audio.play",
+      "network"
+    ],
+    "network": [
+      "raw.githubusercontent.com"
     ]
   },
   "settings": [
@@ -43,17 +47,17 @@
       "key": "speed",
       "type": "slider",
       "label": "Speed",
-      "description": "Speed of the animalese sound. 1 is the usual pace; higher talks faster.",
+      "description": "Speed of the animalese sound",
       "default": 1,
       "min": 0.5,
-      "max": 2,
+      "max": 1.5,
       "step": 0.25
     },
     {
       "key": "pitch",
       "type": "slider",
       "label": "Pitch",
-      "description": "Pitch multiplier. Lower is deeper, higher is squeakier.",
+      "description": "Pitch multiplier",
       "default": 1,
       "min": 0.75,
       "max": 1.5,
@@ -63,10 +67,10 @@
       "key": "max_length",
       "type": "integer",
       "label": "Message Length Limit",
-      "description": "Maximum length of message to process. Longer messages are skipped, or cut with Cut Long Messages; nothing plays longer than ten seconds.",
+      "description": "Maximum length of message to process",
       "default": 50,
-      "min": 5,
-      "max": 300
+      "min": 0,
+      "max": 4000
     },
     {
       "key": "own",
@@ -82,25 +86,23 @@
       "description": "Quality of sound to use",
       "default": "high",
       "options": [
-        { "value": "high", "label": "High" },
-        { "value": "med", "label": "Medium" },
-        { "value": "low", "label": "Low" },
-        { "value": "lowest", "label": "Lowest" }
+        {
+          "value": "high",
+          "label": "High"
+        },
+        {
+          "value": "med",
+          "label": "Medium"
+        },
+        {
+          "value": "low",
+          "label": "Low"
+        },
+        {
+          "value": "lowest",
+          "label": "Lowest"
+        }
       ]
-    },
-    {
-      "key": "cut_long",
-      "type": "bool",
-      "label": "Cut Long Messages",
-      "description": "Babble the start of a long message instead of skipping it",
-      "default": false
-    },
-    {
-      "key": "bots",
-      "type": "bool",
-      "label": "Process Bots",
-      "description": "Babble bots' messages too",
-      "default": false
     }
   ]
 }
