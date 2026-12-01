@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hide-servers",
-  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
+  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
   "sha256": "b80523fc29a262e92a151bbbec0ea1893ceec8f49a2777228f3a9ab2714c0e09",
   "category": "Servers",
   "tags": [

@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/channel-badges",
-  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
+  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
   "sha256": "717202343eb0b3bc8dc9d075c2fd2bb02d6a6670c118a2d32b1a202c30108263",
   "category": "Servers",
   "tags": [

@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-timeout-duration",
-  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
+  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
   "sha256": "fb7d1474c697381160e81fc6511b7052ed4bc5020e1b7d4ae15da16c64bbc8ad",
   "category": "Servers",
   "tags": [

@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.more-user-tags",
   "name": "More User Tags",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Small tags beside names in chat and the member list: Owner (in chat; the member list already has Yapfast's crown), Admin, Staff, Mod, VC Mod and Chat Mod from the server's own permissions, a tag of your choosing for any role, and tags for people you pick. Yapfast already tags bots (APP), so there's no bot tag. Words and colours are yours. A port of Equicord's MoreUserTags and BetterDiscord's StaffTag.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/more-user-tags",
-  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
-  "sha256": "19b849f84fcec993174d4198232c2107e503df24ed46f8200c47bffe5d57ddff",
+  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "sha256": "3c42280f26b6f9c0fdfd0ea63f8a6e20951268ca6bea5d78e4e5fe2554d43c24",
   "category": "Appearance",
   "tags": [
     "member list",
