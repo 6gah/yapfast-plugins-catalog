@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.animalese",
   "name": "Animalese",
-  "version": "1.0.0",
-  "description": "Every message that arrives in the conversation you have open is babbled out in tiny voiced blips, one for each letter, like a game's villagers talking. Choose the voice pitch, the speed, the volume and how long a message may be. Heads up: it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
+  "version": "1.0.1",
+  "description": "Plays animal crossing animalese for every message that arrives in the conversation you have open (they yap a lot): each letter is said with Equicord's own Animalese voice samples, at the pitch, speed and volume you choose. Heads up: when it starts it downloads its 30 voice samples from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does, and it plays a sound for every message, which gets noisy in a busy channel. A port of Equicord's Animalese.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/animalese",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "1b0fd40f643f4beb06756d1f863e6d2918c75aee35cc47278c1f294d51c3de08",
+  "rev": "ffad71d28e1da49fef2f824465b00120982a10e9",
+  "sha256": "6b447ac9bf576599a1333c098ebeaa59ce2c5a84552721a3095a6e3c6623eff0",
   "category": "Sounds",
   "tags": [
     "sounds",
@@ -32,18 +32,23 @@
     "capabilities": [
       "messages.read",
       "servers.read",
-      "audio.play"
+      "audio.play",
+      "network"
     ],
-    "network": []
+    "network": [
+      "raw.githubusercontent.com"
+    ]
   },
   "import": {
     "settings": {
       "Equicord": {
-        "speed": {
-          "to": "speed",
-          "accept": "goes to 2x here (the original stops at 1.5)"
+        "volume": {
+          "to": "volume",
+          "how": "scale",
+          "factor": 100
         }
       }
     }
-  }
+  },
+  "changes": "equicord's own samples, made and played as the original does"
 }
