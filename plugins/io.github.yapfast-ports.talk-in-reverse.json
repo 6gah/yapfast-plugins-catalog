@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/talk-in-reverse",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "2b72f0c7e96b1db919956613b7ca10fe3f6a7dad9739d08e987c49fba9c88dfb",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5e93f12282de25dac4e0948d151f23b9a36fc7093b528720aae91f9039ce8b14",
   "category": "Fun",
   "tags": [
     "composer",

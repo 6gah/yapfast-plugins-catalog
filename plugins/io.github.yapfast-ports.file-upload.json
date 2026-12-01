@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/file-upload",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d2f39a8686284f75d749948e963dca2a1aa9041b121df4264e83320c0dfb88d8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "d1d0b8eb2bce90a1452a57a52f1ccc1398cc53ce863d83fa540868ac54ee009a",
   "category": "Utility",
   "tags": [
     "uploads",
@@ -106,7 +106,10 @@
             "false": "always"
           }
         },
-        "uploadAllowedFileTypes": "allowed_types"
+        "uploadAllowedFileTypes": "allowed_types",
+        "autoUploadPastedFiles": {
+          "note": "dropped: uploading a pasted file to the service instead of Discord is a leftover (attachment_pre_upload hook + the upload chain)"
+        }
       }
     }
   }

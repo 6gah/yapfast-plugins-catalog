@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/collapse-embeds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "88693e034de986114c695cf20387acaeb2e07b6a0d1dbe2378a98dd456e7d877",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "b46959886d19ecc08966557833b86933ffdf430c6507b313f0e512406358b752",
   "category": "Chat",
   "tags": [
     "embeds",

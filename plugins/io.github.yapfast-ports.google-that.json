@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/google-that",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "4036f76c297a5d66d976776a3d77b69dce72ca6544efce2fb4d9d597bc8297d7",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "8e74ec850df4dc546b6894b8c3d5c0c34d0d0a7e70e498f4df0be02c9f5b8136",
   "category": "Utility",
   "tags": [
     "command",

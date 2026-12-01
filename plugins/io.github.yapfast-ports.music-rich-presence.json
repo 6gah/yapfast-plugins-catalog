@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/music-rich-presence",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "b4061b60f48b43e44232f5849fba3cdc97f96a2e92261b601b81c316ae8ac6fd",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "bc9e9cc9f94feb8cae335205919eea59746b2e462c6f2342b8adbd9b6850a77d",
   "category": "Music",
   "tags": [
     "activity",
@@ -61,5 +61,49 @@
       "i.ytimg.com",
       "api-v2.soundcloud.com"
     ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "clickableLinks": {
+          "note": "impossible: needs-host-API: activity.set details_url, state_url and large_url"
+        },
+        "statusDisplayType": {
+          "note": "impossible: needs-host-API: activity.set status_display_type"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      },
+      "Equicord": {
+        "clickableLinks": {
+          "note": "impossible: see Vencord"
+        },
+        "statusDisplayType": {
+          "note": "impossible: see Vencord"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      }
+    }
   }
 }

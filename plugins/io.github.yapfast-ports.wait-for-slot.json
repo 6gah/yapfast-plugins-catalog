@@ -1,0 +1,53 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.wait-for-slot",
+  "name": "Wait For Slot",
+  "version": "1.1.0",
+  "description": "Queue for a full voice channel: when someone leaves it and a spot is free, a notice offers you the spot. A port of Equicord's WaitForSlot.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/wait-for-slot",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3546c8a35bbd9524b6475dfd5d4ff72008c3900b66621e053afcd79c13b9ddd9",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "queue",
+    "menus"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "WaitForSlot",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/waitForSlot"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/wait-for-slot",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.wait-for-slot.webp",
+  "verified": false,
+  "permissions": {
+    "capabilities": [
+      "servers.read",
+      "voice.read",
+      "voice.control"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "WaitForSlot"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "autoJoin": "auto_join",
+        "notificationSound": "notification_sound"
+      }
+    }
+  }
+}

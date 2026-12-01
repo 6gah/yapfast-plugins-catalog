@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/song-link",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "294a0e4114b04f6a21302eb9479b76d890d323d0c34731c21f632ea6c8de9ff1",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3b274f44e5eb9e2c508e4318a6c1430659592281e66cba9fcb8a4f2ecafd7d9c",
   "category": "Music",
   "tags": [
     "music",

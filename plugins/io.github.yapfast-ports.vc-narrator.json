@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/vc-narrator",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1fbd3ba5be4d1fc1e6970b829fb53a26daee6433739ed70136b462c2ed648ebc",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "684665c00bfb4281185d9bfc1c496abb7350168b18ada88f9067331204c172d7",
   "category": "Voice",
   "tags": [
     "voice",
@@ -46,11 +46,38 @@
         },
         "rate": {
           "to": "rate",
-          "how": "scale",
-          "factor": 100
+          "accept": "50 to 200 percent of the voice's speed, as far as Yapfast's speech goes (the original: a tenth to ten times)"
         },
         "sayOwnName": "say_own_name",
-        "latinOnly": "latin"
+        "latinOnly": "latin",
+        "muteMessage": {
+          "to": "mute",
+          "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+        },
+        "unmuteMessage": {
+          "to": "unmute",
+          "accept": "see muteMessage"
+        },
+        "deafenMessage": {
+          "to": "deafen",
+          "accept": "see muteMessage"
+        },
+        "undeafenMessage": {
+          "to": "undeafen",
+          "accept": "see muteMessage"
+        },
+        "joinMessage": {
+          "to": "join",
+          "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+        },
+        "leaveMessage": {
+          "to": "leave",
+          "accept": "see joinMessage"
+        },
+        "moveMessage": {
+          "to": "move",
+          "accept": "see joinMessage"
+        }
       }
     }
   }

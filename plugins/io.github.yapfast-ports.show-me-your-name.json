@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-me-your-name",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "5abefc4b9d44159612376933f0665672962c9db6192b55c8e8dea4252ee42ba8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "506d83442680ed7cafdb0ef176b8a5f1804097ddd184639325e489100339aac7",
   "category": "Appearance",
   "tags": [
     "names",
@@ -45,5 +45,108 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "mode": {
+          "to": "format",
+          "map": {
+            "user-nick": "user_nick",
+            "nick-user": "nick_user",
+            "user": "user",
+            "nick": "nick"
+          },
+          "accept": "the default format is Equicord's (everything); Vencord's four modes are options"
+        },
+        "friendNicknames": {
+          "note": "mapped: friend_only_dms (on = Vencord's 'only in direct messages'; off = {friend} wherever Yapfast gives it)"
+        },
+        "displayNames": {
+          "note": "dropped: Yapfast gives one name per person (nickname else display name), so a format with {display} instead of {username} is the same switch"
+        },
+        "inReplies": {
+          "note": "impossible: Yapfast says nothing about a reply preview. needs-host-API: reply preview name slot"
+        }
+      },
+      "Equicord": {
+        "replies": {
+          "note": "impossible: see Vencord inReplies"
+        },
+        "typingIndicator": "typing",
+        "profilePopout": "profiles",
+        "voiceChannels": "voice",
+        "searchAutocomplete": {
+          "note": "impossible: no name slot in search suggestions. needs-host-API: search suggestion names"
+        },
+        "reactions": {
+          "note": "impossible: no name slot in the reactors list. needs-host-API: reactors list names"
+        },
+        "styleDirectMessagesList": {
+          "note": "impossible: a plugin gives one name, not styled parts; Yapfast draws it. needs-host-API: styled name parts"
+        },
+        "styleDirectMessagesMessages": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleFriendsList": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleActiveNow": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "discriminators": {
+          "note": "impossible: Yapfast sends no discriminator. needs-host-API: discriminator on people"
+        },
+        "hideDefaultAtSign": {
+          "note": "mapped: the formats without @ (user_nick, nick_user) and the template"
+        },
+        "truncateAllNamesWithStreamerMode": {
+          "to": "streamer",
+          "map": {
+            "True": "all",
+            "False": "usernames"
+          },
+          "accept": "a plugin cannot read streamer mode (needs-host-API: streamer mode state), so the cut is a switch of its own that defaults off"
+        },
+        "ignoreFonts": {
+          "note": "impossible: one plain name per person. needs-host-API: styled name parts"
+        },
+        "ignoreEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "animateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "alwaysAnimateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "gradientGlow": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "nameSeparator": {
+          "note": "mapped: separator (a list) + separator_text (my own)"
+        },
+        "friendNameOnlyInDirectMessages": "friend_only_dms",
+        "customNameOnlyInDirectMessages": "custom_only_dms",
+        "includedNames": {
+          "note": "mapped: format (ready-made lists) + template (my own, Equicord's placeholders)"
+        },
+        "customNameColor": {
+          "note": "impossible: Yapfast draws the one name in its own colour. needs-host-API: name colour per part"
+        },
+        "friendNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "nicknameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "displayNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "usernameColor": {
+          "note": "impossible: see customNameColor"
+        }
+      }
+    }
   }
 }

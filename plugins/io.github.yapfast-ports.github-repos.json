@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/github-repos",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e90c9f12bc984c915815c4780973942ef1785eba102c5f4442496a3920e0b334",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "9cbb20fe4890cc6ad255749f30bc8756923bd07d01172e4cefb1aafcc929efb3",
   "category": "Social",
   "tags": [
     "github",

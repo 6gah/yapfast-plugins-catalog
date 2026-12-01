@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/user-messages-pronouns",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "0083a2362ed4211fdc9cbabbdfa4501663e30d9681a1a638b9689b8f27d4a0c0",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "9aafcf4386616d93c98249d3935724d97f42efcf18d31356b2953360d6c6626b",
   "category": "Chat",
   "tags": [
     "pronouns",

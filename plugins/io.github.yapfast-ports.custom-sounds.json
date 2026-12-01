@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/custom-sounds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e5656feaa139a43f7f2610abb233e0a4473766b0665f9e176e15172b133b46c9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "4f536eff4cb36e649685af73cabeaa7d6390d28df83b6a094c0b572d59decc9b",
   "category": "Sounds",
   "tags": [
     "sounds"
@@ -38,5 +38,20 @@
       "audio.play"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundpack": {
+          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: soundpack choice"
+        }
+      },
+      "BetterDiscord": {
+        "volumes.globalVolume": "volume",
+        "toggles.playIfMuted": {
+          "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
+        }
+      }
+    }
   }
 }

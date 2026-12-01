@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/disable-cameras",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "b45156e3b5c173ee44356966ef7a70d9cd5575939d820a9d653791ab3b0fa31b",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "f3b6e34488b8b68040ceae28a20b738f62159871742643d0eebf8f62385616cd",
   "category": "Voice",
   "tags": [
     "voice",

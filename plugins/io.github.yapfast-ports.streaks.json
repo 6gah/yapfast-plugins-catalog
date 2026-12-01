@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/streaks",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "039b44a850f9a7d50bb6e74b27aa9f7bf6034ae7f73d4af08672ab40876e2523",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "a875269c9a42321e1aa5372b51e6000de2295f53502e3147b540a6027560fb49",
   "category": "Social",
   "tags": [
     "dms",
@@ -35,5 +35,32 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "eliteColor": {
+          "note": "impossible: an author badge takes a tone, not a colour. needs-host-API: author badge colour"
+        },
+        "diamondColor": {
+          "note": "impossible: see eliteColor"
+        },
+        "platinumColor": {
+          "note": "impossible: see eliteColor"
+        },
+        "goldColor": {
+          "note": "impossible: see eliteColor"
+        },
+        "silverColor": {
+          "note": "impossible: see eliteColor"
+        },
+        "bronzeColor": {
+          "note": "impossible: see eliteColor"
+        },
+        "defaultColor": {
+          "note": "impossible: see eliteColor"
+        }
+      }
+    }
   }
 }

@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.hide-servers",
   "name": "Hide Servers",
   "version": "1.0.0",
-  "description": "Hide servers and folders from the server rail with a right click (Hide Server, Hide Folder). A Hidden Servers button at the foot of the rail shows how many are hidden and brings them back one by one or all at once. A port of Equicord's HideServers and BetterDiscord's ServerHider.",
+  "description": "Hide servers and folders from the server rail with a right click (Hide server, Hide folder). A Hidden servers button at the foot of the rail shows how many are hidden and brings them back one by one or all at once. A port of Equicord's HideServers and BetterDiscord's ServerHider.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hide-servers",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c1edef7d3f08618a4931dc945e61162ef777dc48f463a33e9a358252ce5bcc1a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "b80523fc29a262e92a151bbbec0ea1893ceec8f49a2777228f3a9ab2714c0e09",
   "category": "Servers",
   "tags": [
     "servers",
@@ -50,6 +50,12 @@
         "ServerHider"
       ]
     },
-    "settings": {}
+    "settings": {
+      "BetterDiscord": {
+        "general.onlyHideInStream": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
+    }
   }
 }

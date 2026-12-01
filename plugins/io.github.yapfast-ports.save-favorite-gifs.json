@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/save-favorite-gifs",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "eaf583349b1caf9c399bc8d1b1ace231885db13c425a88f254ff7be3c1550b32",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5ab57789d25de7f77daabfe83b646852c701ff9859299a27afbabe5bafb6e6da",
   "category": "Utility",
   "tags": [
     "gifs",
@@ -39,5 +39,14 @@
       "*.giphy.com",
       "*.imgur.com"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "showToolboxButton": {
+          "note": "impossible: no toolbox; the command and the page do it. needs-host-API: a toolbox"
+        }
+      }
+    }
   }
 }

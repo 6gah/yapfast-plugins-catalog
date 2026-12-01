@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/voice-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "cb5522dc259d97e25dd7351b3d03acc582f451d61620b6af9951da9912792c6f",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "16ee1f8e30b07aec64aa6a8414e4775eac41d1a3bfd41d3296bdbc357e8c3dd4",
   "category": "Chat",
   "tags": [
     "voice",
@@ -41,5 +41,25 @@
       "servers.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "noiseSuppression": {
+          "note": "impossible: microphone.start takes no processing options. needs-host-API: microphone.start noise_suppression"
+        },
+        "echoCancellation": {
+          "note": "impossible: needs-host-API: microphone.start echo_cancellation"
+        }
+      },
+      "BetterDiscord": {
+        "skipMetadata": {
+          "note": "not needed: the waveform and length are worked out by the plugin in no time"
+        },
+        "screenSharing": {
+          "note": "built in: a voice message's file is saved from Yapfast's own attachment menu"
+        }
+      }
+    }
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/irc-colors",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "6806935447028627d87440b6272867941ea7dc105257972784db9a7b56c90af9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "b4f51a2d06fde34cc399f530f0707f645f93f3b0959800931ce8070391f1c36d",
   "category": "Appearance",
   "tags": [
     "colours",
@@ -41,7 +41,10 @@
         "saturation": "saturation",
         "seed": "seed",
         "applyColorOnlyToUsersWithoutColor": "only_uncoloured",
-        "applyColorOnlyInDms": "only_dms"
+        "applyColorOnlyInDms": "only_dms",
+        "memberListColors": {
+          "note": "mapped: the identity colour applies in the member list as everywhere else (Yapfast's identity has no per-place choice)"
+        }
       },
       "Equicord": "Vencord"
     }

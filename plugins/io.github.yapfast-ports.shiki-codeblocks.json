@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/shiki-codeblocks",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "814f65c6c24f85b3245b8f9c91ab1e56a051a6740ea5ab864a3d6d36c4be50a2",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "17ee902af3868abb67367033812a8f3ef3416dc3ba418e37eefe414f21d56d01",
   "category": "Chat",
   "tags": [
     "code",
@@ -41,9 +41,47 @@
   },
   "import": {
     "settings": {
-      "Vencord": {},
+      "Vencord": {
+        "theme": {
+          "note": "impossible: Yapfast draws the code block itself and a plugin only colours the tokens; no theme or palette hook. needs-host-API: code block palette"
+        },
+        "customTheme": {
+          "note": "impossible: see theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: no Discord highlighter here (Yapfast's block)"
+        },
+        "useDevIcon": {
+          "note": "impossible: no slot on a code block for an icon. needs-host-API: code block header slot"
+        },
+        "bgOpacity": {
+          "note": "impossible: the block's ground is Yapfast's. needs-host-API: code block palette"
+        }
+      },
       "Equicord": {
-        "ignoredLanguages": "skip"
+        "ignoredLanguages": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        },
+        "theme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "customTheme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: see Vencord"
+        },
+        "useDevIcon": {
+          "note": "impossible: see Vencord useDevIcon"
+        },
+        "bgOpacity": {
+          "note": "impossible: see Vencord bgOpacity"
+        },
+        "skip": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        }
       }
     }
   }

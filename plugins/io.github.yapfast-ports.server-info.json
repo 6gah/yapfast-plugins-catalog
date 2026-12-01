@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/server-info",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "dfa6b7280329078c6b415cc2927f433ab90103afdedabd31c8e6e6c15b01387f",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "d310bb7d7e2a3c26c1eeccf444ee3c988f3092c1b0b5ba66cdd0924665423226",
   "category": "Servers",
   "tags": [
     "servers",
@@ -67,7 +67,30 @@
         "settings.items.members": "members",
         "settings.items.channels": "channels",
         "settings.items.roles": "roles",
-        "settings.items.boosts": "boosts"
+        "settings.items.boosts": "boosts",
+        "general.onlyShowOnShift": {
+          "note": "impossible: the rail tooltip is Yapfast's; a plugin fills it, not its trigger. needs-host-API: tooltip trigger"
+        },
+        "items.language": {
+          "note": "impossible: needs-host-API: servers.details preferred_locale"
+        },
+        "dates.tooltipDates": {
+          "note": "mapped: date_format and show_time"
+        },
+        "colors.tooltipColor": {
+          "note": "built in: the tooltip takes the theme's colours"
+        },
+        "amounts.tooltipDelay": {
+          "note": "impossible: Yapfast's tooltip timing. needs-host-API: tooltip trigger"
+        },
+        "amounts.tooltipWidth": {
+          "note": "impossible: Yapfast's tooltip size. needs-host-API: tooltip trigger"
+        }
+      },
+      "Equicord": {
+        "sorting": {
+          "note": "impossible: no Friends/Blocked/Ignored member tabs. needs-host-API: servers.members"
+        }
       }
     }
   }

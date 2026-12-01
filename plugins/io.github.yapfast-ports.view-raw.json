@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.view-raw",
   "name": "ViewRaw",
   "version": "1.0.0",
-  "description": "View and copy the raw data of a message, person, profile, conversation, server or role: a View Raw row in their menus, and a button on a message's hover bar. A port of Vencord's and Equicord's ViewRaw.",
+  "description": "View and copy the raw data of a message, person, profile, conversation, server or role: a View raw row in their menus, and a button on a message's hover bar. A port of Vencord's and Equicord's ViewRaw.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/view-raw",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "50de44f8736dc570b9ab13824345db7417b5362df4026631014fd0734577a8d2",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "2d864a2cb92dfcc71da0b733e5e6e9452681d61612cff9a80bbd154e75b53f48",
   "category": "Utility",
   "tags": [
     "menu",
@@ -42,5 +42,35 @@
       "servers.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "on by default here (off in the original): the menu is where the second action lives"
+        },
+        "sortKeys": {
+          "note": "not needed: the plugin's JSON library always writes keys alphabetically (the original's default)"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "a Yapfast hover button has one click: it views or copies; the other action is the menu row"
+        }
+      },
+      "Equicord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "see Vencord"
+        },
+        "sortKeys": {
+          "note": "not needed: see Vencord"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "see Vencord"
+        }
+      }
+    }
   }
 }

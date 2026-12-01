@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/reply-ping-control",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "0949ce6481df52e52beef8ec7702cbe6563c6d10f8f865d235eeb78be367b3e5",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "16c288872b8530ba14ed07292403acfd8f3097376f4d96a9f335773b4a7a86c2",
   "category": "Chat",
   "tags": [
     "notifications",
@@ -54,6 +54,32 @@
         "ReplyPingControl"
       ]
     },
-    "settings": {}
+    "settings": {
+      "Vencord": {
+        "userList": {
+          "note": "page: Never ping / Always ping these people, picked by name"
+        },
+        "roleList": {
+          "note": "page: the role lists, picked by name"
+        },
+        "shouldPingListed": {
+          "note": "mapped: two lists (never, always) plus others (replies to everyone not listed)"
+        },
+        "inverseShiftReply": {
+          "note": "built in: Yapfast has no shift-click Reply; the reply bar's @ switch flips one reply"
+        }
+      },
+      "Equicord": {
+        "alwaysPingOnReply": {
+          "note": "impossible: forcing a ping on an incoming reply needs a hook that can add mentions; notification_pre_show can only keep a notification back. needs-host-API: message_pre_show hook with mentions"
+        },
+        "replyPingWhitelist": {
+          "note": "impossible: see alwaysPingOnReply"
+        },
+        "replyPingBlacklist": {
+          "note": "page: Don't notify me of their replies (people picked by name)"
+        }
+      }
+    }
   }
 }

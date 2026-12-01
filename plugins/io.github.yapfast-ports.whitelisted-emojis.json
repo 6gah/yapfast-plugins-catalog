@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/whitelisted-emojis",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d5650f774e5a1f7711e518e92a93352ba9ad1e03bdb67f926f32b89e6356a4a7",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "be94a29ea51c5711e41b1cf2ee19f3ca5af799b8de6c83f0764600e238ddb25c",
   "category": "Chat",
   "tags": [
     "emoji",

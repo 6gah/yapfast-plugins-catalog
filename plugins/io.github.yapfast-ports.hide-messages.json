@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hide-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "98c2eaabd53c63551288ec661940ccb425f50069170fabeac1f7c7a3c3c03a06",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "388305f4a58d074956a64cc0678faeb7a76fc5284f07718185d0d8a97dfe96b8",
   "category": "Chat",
   "tags": [
     "messages",

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/translate",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "74c308d91de61493f8ba08485c2c533f0310f978ddf05ffff6ec53611958ee44",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "6cb306ed7779b0c5df8e7977b5fca85e81ee59cbe4717cb0e2df8e6cd54da5b5",
   "category": "Chat",
   "tags": [
     "language",
@@ -66,26 +66,23 @@
         "receivedInput": "from",
         "receivedOutput": "to",
         "sentInput": "draft_from",
-        "sentOutput": "draft_to"
+        "sentOutput": "draft_to",
+        "autoTranslate": {
+          "note": "impossible: a send hook has 25 ms and a translation takes a request; the composer button translates the draft in place. needs-host-API: async message_pre_send"
+        },
+        "showAutoTranslateTooltip": {
+          "note": "impossible: see autoTranslate"
+        }
       },
       "Equicord": "Vencord",
       "BetterDiscord": {
         "engines.translator": {
           "to": "service",
-          "how": "map",
-          "map": {
-            "googleapi": "google",
-            "deepl": "deepl"
-          }
+          "accept": "BD's typed engine name became a select of the services this port speaks"
         },
         "engines.backup": {
           "to": "backup",
-          "how": "map",
-          "map": {
-            "----": "none",
-            "googleapi": "google",
-            "deepl": "deepl"
-          }
+          "accept": "see engines.translator"
         },
         "choices.received.input": "from",
         "choices.received.output": "to",
@@ -94,7 +91,10 @@
         "general.addTranslateButton": "button",
         "general.addQuickTranslateButton": "hover_button",
         "general.sendOriginalMessage": "send_original",
-        "general.showOriginalMessage": "original",
+        "general.showOriginalMessage": {
+          "to": "original",
+          "accept": "on here: the translation is a line under the message and the original stays as Vencord shows it"
+        },
         "general.useSpoilerInOriginal": "spoiler_original",
         "exceptions.wordStart": {
           "to": "exceptions",
@@ -104,6 +104,9 @@
         "prefixes.translationPrefixData": {
           "to": "prefixes",
           "how": "list"
+        },
+        "general.usePerChatTranslation": {
+          "note": "dropped: one language pair for every conversation; per-conversation languages are a leftover (storage per room + the page)"
         }
       }
     }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/friends-page-sort",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "64fedbb2345ecd527a187a1bb886350efa433b5ac938c53d7aef7b23c708e796",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "72cf69fd99fdfe8dba2794d2e3318fedf4c5992ad1866e5fe3a7bb1b0c269257",
   "category": "Social",
   "tags": [
     "friends",
@@ -66,7 +66,33 @@
         "settings.general.addFavorizedCategory": "add_favorized_category",
         "settings.general.addHiddenCategory": "add_hidden_category",
         "settings.general.addRelationshipDate": "add_relationship_date",
-        "settings.general.addMutualGuild": "add_mutual_guild"
+        "settings.general.addMutualGuild": "add_mutual_guild",
+        "general.addTotalAmount": {
+          "note": "impossible: the friends page's tabs take no plugin text. needs-host-API: friends tab counts"
+        },
+        "general.addBlockedCategory": {
+          "note": "impossible: no plugin tabs on the friends page. needs-host-API: friends page tab"
+        },
+        "general.addIgnoredCategory": {
+          "note": "impossible: see general.addBlockedCategory"
+        },
+        "general.addSortOptions": {
+          "note": "mapped: sort_by and sort_reverse (the page has no clickable headers)"
+        },
+        "general.addMutualGuild": {
+          "to": "add_mutual_guild",
+          "accept": "off here: it costs one profile read per friend every few seconds"
+        }
+      },
+      "Vencord": {
+        "showDates": {
+          "note": "impossible: the Pending page takes no marks. needs-host-API: friend request row marks"
+        }
+      },
+      "Equicord": {
+        "showDates": {
+          "note": "impossible: see Vencord showDates"
+        }
       }
     }
   }

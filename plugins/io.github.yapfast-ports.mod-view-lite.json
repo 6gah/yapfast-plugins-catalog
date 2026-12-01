@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.mod-view-lite",
   "name": "Mod View",
   "version": "2.0.0",
-  "description": "Mod View: Discord's moderator panel on a member, beside the channel (Open in Mod View on a member's menu in a server you moderate). Message (their profile), Kick, Ban, Time out, one-click timeouts, Remove timeout, roles you may give or take, timeout time left, new-account flag, message, link and media counts, moderation permissions (with Server Owner), every permission with the roles that give it and what this channel's overwrites change. WARNING: Kick, Ban, Time out, quick timeouts and role changes ACT on the server as you, at once or after the same confirmation Yapfast's own member menu asks; a one-click timeout asks nothing. Discord's own permissions decide what works. A port of the owner's Yapfast pull request #345.",
+  "description": "Mod View: Discord's moderator panel on a member, beside the channel (Open in Mod View on a member's menu in a server you moderate). Message (their profile), Kick, Ban, Time out, one-click timeouts, Remove timeout, roles you may give or take, timeout time left, new-account flag, message, link and media counts, moderation permissions (with Server Owner), every permission with the roles that give it and what this channel's overwrites change. WARNING: Kick, Ban, Time out, quick timeouts and role changes ACT on the server as you, at once or after the same confirmation Yapfast's own member menu asks; a one-click timeout asks nothing. Discord's own permissions decide what works. A port of Yapfast's Mod View.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/mod-view-lite",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "b57120c7318f4e206293b2a40b0609312754d0eb130c4ffd86cf497f9fbd864c",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "406fa9e847dd9a3bab2a4563aef58bc6e199b4268773fc75031151810301c04f",
   "category": "Servers",
   "tags": [
     "moderation",
@@ -20,8 +20,8 @@
   ],
   "ported_from": [
     {
-      "mod": "Yapfast (the owner's own pull request, modelled on Discord's Mod View)",
-      "name": "Mod View (open mod view on a server member, pull request #345)",
+      "mod": "Yapfast (after Discord's Mod View)",
+      "name": "Mod View (open mod view on a server member)",
       "url": "https://github.com/yapfast/yapfast/pull/345"
     }
   ],

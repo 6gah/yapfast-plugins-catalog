@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/copier",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "6badab1f121092864b0ba9c6762dcbe7622a94e8da9192a058ffdfa1b942952a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "08f9e155b7742ef71c7488d37590a1ae2bea61a68fd2bd51ce1caba9055fc697",
   "category": "Utility",
   "tags": [
     "clipboard",
@@ -46,7 +46,38 @@
         "settings.guildCustom": "guild_custom",
         "settings.channelCustom": "channel_custom",
         "settings.voiceCustom": "voice_custom",
-        "settings.roleCustom": "role_custom"
+        "settings.roleCustom": "role_custom",
+        "categoryCustom": {
+          "note": "impossible: no category menu target. needs-host-API: category menu target"
+        },
+        "showButton": {
+          "to": "show_button",
+          "accept": "Copier's string choice became a switch for the message toolbar button"
+        },
+        "userCustom": {
+          "to": "user_custom",
+          "accept": "an empty format hides the Custom Format row; the samples show the replacements"
+        },
+        "messageCustom": {
+          "to": "message_custom",
+          "accept": "see userCustom"
+        },
+        "guildCustom": {
+          "to": "guild_custom",
+          "accept": "see userCustom"
+        },
+        "channelCustom": {
+          "to": "channel_custom",
+          "accept": "see userCustom"
+        },
+        "voiceCustom": {
+          "to": "voice_custom",
+          "accept": "see userCustom"
+        },
+        "roleCustom": {
+          "to": "role_custom",
+          "accept": "see userCustom"
+        }
       }
     }
   }

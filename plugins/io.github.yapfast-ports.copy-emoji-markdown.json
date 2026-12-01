@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/copy-emoji-markdown",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "f296036889f58bb2a92b34216fa4a2736a07222aa92e0a2bf7f85b31356c392b",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "b6d25c71b43305a4792318a9a18ac7b44e8d67a039bacac29cd10cae5a9570f5",
   "category": "Utility",
   "tags": [
     "emoji",

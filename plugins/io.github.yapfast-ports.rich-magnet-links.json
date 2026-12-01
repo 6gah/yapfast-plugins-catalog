@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/rich-magnet-links",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "4c21925ec68066045b6b7119c0bd1c460af149b87478fe053b883525256c10fe",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "d5d74efbe3e647d332a56bedcd813abc1f72a549b473e81217eed88eef2cedfd",
   "category": "Chat",
   "tags": [
     "links",

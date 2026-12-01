@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/custom-timestamps",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "0c89f1a3ac2574fa23a1d5e24f20045f96461e2bf0f441937398a71fdd9b0671",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3c40aeb675f8ac3f3d97476770f15151efca628ad5bd05601eb78374d94c3252",
   "category": "Chat",
   "tags": [
     "messages",
@@ -69,7 +69,34 @@
         "settings.tooltips.edit": "edit",
         "settings.tooltips.markup": "markup",
         "settings.dates.timestampDate": "timestamp_date",
-        "settings.dates.tooltipDate": "tooltip_date"
+        "settings.dates.tooltipDate": "tooltip_date",
+        "places.chat": {
+          "note": "mapped: the four patterns (a message's time on its author line)"
+        },
+        "places.embed": {
+          "note": "impossible: no hook on embed times. needs-host-API: ui.time_options for embeds"
+        },
+        "places.markup": {
+          "note": "impossible: Discord's <t:...> stamps aren't reachable. needs-host-API: ui.time_options for markup stamps"
+        },
+        "places.auditLogs": {
+          "note": "impossible: no audit log hook. needs-host-API: audit log slot"
+        },
+        "tooltips.chat": {
+          "note": "impossible: needs-host-API: ui.time_options tooltip pattern"
+        },
+        "tooltips.edit": {
+          "note": "impossible: see tooltips.chat"
+        },
+        "tooltips.markup": {
+          "note": "impossible: see places.markup"
+        },
+        "dates.timestampDate": {
+          "note": "mapped: the four patterns (today, yesterday, the six days before, older)"
+        },
+        "dates.tooltipDate": {
+          "note": "impossible: see tooltips.chat"
+        }
       }
     }
   }

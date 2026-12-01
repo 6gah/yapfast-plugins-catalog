@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/keyboard-sounds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "5d3fc832285cfcaf0a0b6b2f965da91b56cf3cd24eaf70c534ff9645a5c00dcf",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "cd5e7c616097905520225316b0a0acba8fee56b3bd2618ef030fbcffcd1404d3",
   "category": "Fun",
   "tags": [
     "sound",
@@ -34,5 +34,15 @@
       "audio.play"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundPack": {
+          "to": "sound",
+          "accept": "the OperaGX and osu! packs aren't shipped (their files aren't the plugin's to carry); three packs of its own"
+        }
+      }
+    }
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/unsuppress-embeds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "9d4da1321c0383da80e5b41b2f304833b5e20d32eb53df86c025b423f3387102",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "548a534f9166fb7f21e3262abc2a40ac6e71e58c104be5ec2684153e030dbbb2",
   "category": "Chat",
   "tags": [
     "messages",

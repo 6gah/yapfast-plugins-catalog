@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/more-stickers",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "dedfb9f4f61d81a66ddeccd40b7a11b23b960d793e1ec21126348628b7ed3832",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "ee752ae3bbe710ab333aa98d7fd07742288500befbd0758227cd4faf6b27038b",
   "category": "Chat",
   "tags": [
     "stickers",
@@ -43,5 +43,14 @@
       "store.line.me",
       "stickershop.line-scdn.net"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "promptToUpload": {
+          "note": "dropped: when_picked (send, link or insert) decides without a prompt"
+        }
+      }
+    }
   }
 }

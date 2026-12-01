@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/game-activity-toggle",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c8a14cd126601a4332182f01ed33c23c6a3ff6f68de060d0ddbc539ae9c5a323",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "e21be0bb94aa930fa8fa993554f3f50525283ecd4418f03cc965377f866a5ea5",
   "category": "Voice",
   "tags": [
     "activity",
@@ -53,18 +53,42 @@
       "Vencord": {
         "location": {
           "to": "place",
-          "how": "map",
-          "map": {
-            "PANEL": "account"
-          }
+          "accept": "Vencord's Toolbox has no match (needs-host-API: a toolbox); over the account, the voice panel or the call controls instead"
+        },
+        "oldIcon": {
+          "note": "mapped: icon (Yapfast's gamepad or eye); Discord's old glyph isn't in Yapfast's icon set"
         }
       },
-      "Equicord": "Vencord",
+      "Equicord": {
+        "location": {
+          "to": "place",
+          "accept": "see Vencord location"
+        },
+        "oldIcon": {
+          "note": "mapped: icon (see Vencord)"
+        }
+      },
       "BetterDiscord": {
         "general.showButton": "show_button",
         "general.showItem": "show_item",
         "general.playEnable": "play_enable",
-        "general.playDisable": "play_disable"
+        "general.playDisable": "play_disable",
+        "enableSound": {
+          "to": "enable_sound",
+          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+        },
+        "disableSound": {
+          "to": "disable_sound",
+          "accept": "see enableSound"
+        },
+        "selections.enableSound": {
+          "to": "enable_sound",
+          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+        },
+        "selections.disableSound": {
+          "to": "disable_sound",
+          "accept": "see selections.enableSound"
+        }
       }
     }
   }

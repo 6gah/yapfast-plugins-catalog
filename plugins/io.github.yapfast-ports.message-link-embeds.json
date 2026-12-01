@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-link-embeds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "96fd269768eeb3ca1878406e313693d469096defce98c7c46822667ffeb92416",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "53a59107a590c66d55c4c1a3592da4b0e1be89393bfb2ffdfcb8eb5c010a2e4f",
   "category": "Chat",
   "tags": [
     "messages",
@@ -41,7 +41,13 @@
     "settings": {
       "Vencord": {
         "automodEmbeds": "automod_embeds",
-        "listMode": "list_mode"
+        "listMode": "list_mode",
+        "messageBackgroundColor": {
+          "note": "built in: the preview is a Yapfast card in the theme's colours"
+        },
+        "idList": {
+          "note": "page: servers, channels and people picked by name on the plugin's page (list_mode says block or allow)"
+        }
       },
       "Equicord": "Vencord"
     }

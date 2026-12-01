@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/split-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d77428a5266f9a63bdf73504b1082895e4cee31996edb46e0176b98d8a3052eb",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "1a996d87aca5fbbe90c4a7ad6adeceb6f9bbc9a906680fa3d602aae9a0c95b38",
   "category": "Chat",
   "tags": [
     "composer",
@@ -54,21 +54,33 @@
             "spaces": "words",
             "characters": "anywhere"
           }
+        },
+        "splitInSlowmode": {
+          "note": "impossible: Yapfast doesn't tell a plugin a channel's slowmode. needs-host-API: rooms.get slowmode"
+        },
+        "slowmodeMax": {
+          "note": "impossible: see splitInSlowmode"
         }
       },
       "BetterDiscord": {
         "general.byNewlines": {
           "to": "split_at",
-          "how": "map",
-          "map": {
-            "true": "lines",
-            "false": "words"
-          }
+          "accept": "the on/off became lines, words or anywhere"
         },
         "general.leaveGaps": "leave_gaps",
-        "amounts.splitCounter": "limit",
-        "amounts.maxMessages": "most",
-        "amounts.attachmentLimit": "txt_after"
+        "amounts.splitCounter": {
+          "to": "limit",
+          "accept": "0 (Discord's limit) is written out as 2000 here"
+        },
+        "amounts.maxMessages": {
+          "to": "most",
+          "accept": "0 means no limit in both; the range goes to 50"
+        },
+        "amounts.attachmentLimit": "txt_after",
+        "amounts.maxMessageLength": {
+          "to": "limit",
+          "accept": "0 (Discord's limit) is written out as 2000 here"
+        }
       }
     }
   }

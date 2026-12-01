@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/spotify-controls",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "a40c790a9d7ca42b486aff80d757d60a341758d3b713d574d22a32858c881108",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "aea9d82c08a85c85add207beedfca745daa7081968c39e4f7f3b4e28880d8c15",
   "category": "Music",
   "tags": [
     "spotify",
@@ -51,13 +51,42 @@
     "settings": {
       "Vencord": {
         "useSpotifyUris": "use_spotify_uris",
-        "previousButtonRestartsTrack": "previous_button_restarts_track"
+        "previousButtonRestartsTrack": "previous_button_restarts_track",
+        "hoverControls": {
+          "note": "impossible: Yapfast can't show a part only while the pointer is over it. needs-host-API: hover-only cells"
+        }
       },
       "BetterDiscord": {
-        "general.addBy": "add_by",
+        "general.addBy": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides 'by' and 'on'"
+        },
         "general.addTimeline": "seek",
         "general.hideDisabled": "hide_disabled",
-        "general.doubleBack": "previous_button_restarts_track"
+        "general.doubleBack": "previous_button_restarts_track",
+        "general.addActivityButton": {
+          "note": "impossible: a plugin can't turn activity sharing on or off. needs-host-API: discord.set_activity_sharing"
+        },
+        "general.addByOn": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides them"
+        },
+        "buttons.share": {
+          "to": "share",
+          "accept": "BD's per-button string (small/big player) became a switch"
+        },
+        "buttons.shuffle": {
+          "to": "shuffle",
+          "accept": "see buttons.share"
+        },
+        "buttons.repeat": {
+          "to": "repeat",
+          "accept": "see buttons.share"
+        },
+        "buttons.volume": {
+          "to": "volume",
+          "accept": "see buttons.share"
+        }
       }
     }
   }

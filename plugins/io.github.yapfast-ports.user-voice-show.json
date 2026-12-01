@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/user-voice-show",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "549e6a3be7f64467304ec3f38182dc2b6c4fb83dd657cd8ac9f5af851afaaa70",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "2d3b322b31fad145a9245617b722b7c6834842fbbfe492c09e2241e28517ccc9",
   "category": "Voice",
   "tags": [
     "voice",
@@ -37,7 +37,7 @@
     },
     {
       "mod": "Yapfast",
-      "name": "Time in voice (Yapfast PR #324)",
+      "name": "Time in voice (Yapfast)",
       "url": "https://github.com/yapfast/yapfast/pull/324"
     }
   ],
@@ -67,7 +67,34 @@
         "settings.showMemberListIcons": "members",
         "settings.currentChannelColor": "current_channel_colour",
         "settings.showStatusIcons": "status_icons",
-        "settings.currentUserIcon": "own"
+        "settings.currentUserIcon": "own",
+        "showDMListIcons": {
+          "note": "built in: Yapfast marks a DM's row with the voice channel its person is in"
+        },
+        "showPeopleListIcons": {
+          "note": "built in: Yapfast marks the friends list the same way"
+        },
+        "ignoreEnabled": "ignore_menus",
+        "showMemberListIcons": {
+          "to": "members",
+          "accept": "VoiceActivity's defaults live in code; on, as Vencord's"
+        },
+        "currentChannelColor": {
+          "to": "current_channel_colour",
+          "accept": "code-built default (true at VoiceActivity.plugin.js:490)"
+        },
+        "showStatusIcons": {
+          "to": "status_icons",
+          "accept": "code-built default"
+        },
+        "showSelf": {
+          "to": "own",
+          "accept": "code-built default"
+        },
+        "currentUserIcon": {
+          "to": "own",
+          "accept": "on here as Vencord shows your own voice state too"
+        }
       }
     }
   }

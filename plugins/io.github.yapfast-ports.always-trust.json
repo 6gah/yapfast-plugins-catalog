@@ -1,0 +1,61 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.always-trust",
+  "name": "Always Trust",
+  "version": "1.0.0",
+  "description": "A link whose words aren't its address opens at once, without the \"Leaving Yapfast\" question about where it goes. Yapfast has no dangerous-download popup and shows no extra step when deleting a server, so the original's other two switches have nothing to remove here. A port of Vencord's and Equicord's AlwaysTrust.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/always-trust",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3217fbba5b37aff287829ef7238c42cd64a51f5b27fb083c67ad8bebfea70281",
+  "category": "Utility",
+  "tags": [
+    "utility",
+    "links",
+    "privacy"
+  ],
+  "ported_from": [
+    {
+      "mod": "Vencord",
+      "name": "AlwaysTrust",
+      "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/alwaysTrust"
+    },
+    {
+      "mod": "Equicord",
+      "name": "AlwaysTrust",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/alwaysTrust"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/always-trust",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.always-trust.webp",
+  "verified": false,
+  "permissions": {
+    "capabilities": [
+      "ui.modify"
+    ],
+    "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "domain": "domain"
+      },
+      "Equicord": {
+        "domain": "domain"
+      }
+    },
+    "names": {
+      "Vencord": [
+        "AlwaysTrust"
+      ],
+      "Equicord": [
+        "AlwaysTrust"
+      ]
+    }
+  }
+}

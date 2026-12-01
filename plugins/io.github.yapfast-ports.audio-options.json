@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/audio-options",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c8970f5d434577dc000005294a8c72450f1dc4b92edfe6990d1f19c61017b57c",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "d9b3daeca85e86375c3eb12fa5d32e591ca0019f5209d128aaf29c676d7660c4",
   "category": "Media",
   "tags": [
     "media",

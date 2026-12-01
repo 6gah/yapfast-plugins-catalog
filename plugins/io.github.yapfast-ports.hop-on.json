@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hop-on",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "7e1d539ca6ba41514816a013d04e15b4604d190bb15ac050b1324d6778c85e32",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "c2fbb356e8be3c2a36932d9f67fb3f590c12baeb0ae62bb0e779c7a5dfe9a1e7",
   "category": "Utility",
   "tags": [
     "notifications",

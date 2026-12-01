@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/call-timer",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "83458a9289ff344aa329a780f17bd90fa5001c39533c02fd26c7d95554226b56",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3abe09b94607ebb9c252d8d25d415a579542ef6add335856109ed3c1a46a7c68",
   "category": "Voice",
   "tags": [
     "calls",
@@ -58,29 +58,51 @@
       "Equicord": {
         "format": {
           "to": "format",
-          "how": "map",
           "map": {
-            "stopwatch": "compact",
+            "stopwatch": "stopwatch",
             "human": "human"
           }
         },
-        "allCallTimers": "all_timers",
+        "allCallTimers": {
+          "note": "impossible: no slot on the sidebar's voice user list, so only the people in your own call are timed; needs-host-API: voice.member slot"
+        },
         "showWithoutHover": "show_without_hover",
-        "trackSelf": "track_self",
-        "showSeconds": "show_seconds"
+        "trackSelf": {
+          "note": "built in: Yapfast's voice dock shows your own time in the call (crates/yapfast-iced/src/call/dock.rs)"
+        },
+        "showSeconds": "show_seconds",
+        "watchLargeGuilds": {
+          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+        },
+        "showRoleColor": {
+          "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
+        }
       },
       "BetterDiscord": {
         "format": {
           "to": "format",
-          "how": "map",
           "map": {
-            "human": "human",
-            "true": "compact"
+            "True": "stopwatch",
+            "human": "human"
           }
         },
-        "showWithoutHover": "show_without_hover",
-        "trackSelf": "track_self",
-        "showSeconds": "show_seconds"
+        "showWithoutHover": {
+          "to": "show_without_hover",
+          "accept": "Equicord's default (off) wins over AllCallTimeCounter's"
+        },
+        "trackSelf": {
+          "note": "built in: Yapfast's voice dock shows your own time in the call (crates/yapfast-iced/src/call/dock.rs)"
+        },
+        "showSeconds": {
+          "to": "show_seconds",
+          "accept": "Equicord's default (off) wins over AllCallTimeCounter's"
+        },
+        "watchLargeGuilds": {
+          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+        },
+        "showRoleColor": {
+          "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
+        }
       }
     }
   }

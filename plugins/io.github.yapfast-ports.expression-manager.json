@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/expression-manager",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1239284ee10813ad0ecf028cd69cbe21b1bc5279d451faba6d2025a0097b2668",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "ceec32885dae9b6fd6b6ba766df13985b17cb15172fc29485ccceaa9dd9fe1bd",
   "category": "Servers",
   "tags": [
     "emoji",
@@ -41,5 +41,18 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "editAndDelete": {
+          "note": "impossible: Yapfast's picker takes no plugin edit/delete rows. needs-host-API: expression edit and delete calls"
+        },
+        "stickerCopyAndOpen": "links",
+        "recents": {
+          "note": "impossible: the picker's recents are Yapfast's. needs-host-API: picker recents"
+        }
+      }
+    }
   }
 }

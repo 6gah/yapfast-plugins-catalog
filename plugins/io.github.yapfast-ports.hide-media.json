@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hide-media",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "241493d0d5e7a6a313fc6ff4092943543564e5390de8b1c402659d6db6592c25",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "8109988992cd70254f7589690a61e951ed29b5e8d8b5e9c8387d85543f421622",
   "category": "Chat",
   "tags": [
     "media",

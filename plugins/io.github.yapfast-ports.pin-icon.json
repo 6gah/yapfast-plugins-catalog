@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/pin-icon",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "827dd49d257996888e6924c3fd94a4ddb249164484dd9a65f8da693d82ff2365",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "cc39bfaf7c95652a39874200e6281ef5baa6c000c4c5a9edf9bbf59d7a4191b0",
   "category": "Chat",
   "tags": [
     "messages",

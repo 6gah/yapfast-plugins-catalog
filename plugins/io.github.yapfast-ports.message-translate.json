@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-translate",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1020831fc77b161b802f548fdf380882328f6e86e83cf46500773ffd7cc179f9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "c44a57b9f2511894ad5d4d0502e42f2c3ccef3964f877c2615f7ff8c7e79f30a",
   "category": "Chat",
   "tags": [
     "language",
@@ -52,5 +52,27 @@
       "api-free.deepl.com",
       "api.deepl.com"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "excludedLanguages": {
+          "note": "page: Languages listed below (language_filter) with a list added from a searchable dropdown on the plugin's page"
+        },
+        "ignoredGuilds": {
+          "note": "page: servers picked by name and icon on the plugin's page"
+        },
+        "ignoredChannels": {
+          "note": "page: channels picked by name and icon on the plugin's page"
+        },
+        "ignoredUsers": {
+          "note": "page: people picked by name and avatar on the plugin's page"
+        },
+        "showOriginal": {
+          "to": "show_original",
+          "accept": "Equicord swaps the message's words (needs-host-API: decoration.replace_text); here the translation is a line under the message, alone or with the original"
+        }
+      }
+    }
   }
 }

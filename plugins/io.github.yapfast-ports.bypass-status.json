@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/bypass-status",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "8cbf218859a31ab4db24e52328c61370b2a9efc3ddd00b1ecd5f0a9aa75ad43d",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "18bfc3f45ac1f51d0b3a79d295621a603885d8cdaadf52c8b1c05af047dc1553",
   "category": "Notifications",
   "tags": [
     "notifications",
@@ -51,6 +51,28 @@
       "BetterDiscord": [
         "PriorityDM"
       ]
+    },
+    "settings": {
+      "Equicord": {
+        "guilds": {
+          "note": "page: servers picked by name on the plugin's page"
+        },
+        "channels": {
+          "note": "page: channels and group chats picked by name on the plugin's page"
+        },
+        "users": {
+          "note": "page: people picked by name on the plugin's page"
+        },
+        "allowOutsideOfDms": "people_in_servers",
+        "notificationSound": "play_sound",
+        "respectSilentPings": "respect_silent",
+        "statusToUse": "status_to_use"
+      },
+      "BetterDiscord": {
+        "overrideStreamerMode": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
     }
   }
 }

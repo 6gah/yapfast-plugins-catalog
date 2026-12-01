@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.review-db",
   "name": "ReviewDB",
   "version": "1.0.0",
-  "description": "Review other users: see what people wrote about someone on ReviewDB, from a User Reviews card on their profile or View Reviews in their menu, and a server's from its menu. A port of Vencord's ReviewDB (reading).",
+  "description": "Review other users: see what people wrote about someone on ReviewDB, from a User Reviews card on their profile or View reviews in their menu, and a server's from its menu. A port of Vencord's ReviewDB (reading).",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/review-db",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d38acac31b8e762577b821fae61dd5060a681e1ec3fac5e5b47809361b725cd1",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "0bcbcf020c07319d0a92d8f8234f7979b59365214c74597fd35b9c91cb7baf72",
   "category": "Social",
   "tags": [
     "profiles",
@@ -45,7 +45,10 @@
       "Vencord": {
         "showWarning": "notices",
         "hideTimestamps": "hide_timestamps",
-        "hideBlockedUsers": "hide_blocked"
+        "hideBlockedUsers": "hide_blocked",
+        "notifyReviews": {
+          "note": "dropped: a start-up check of your own new reviews is a leftover (one request at account_ready + a toast)"
+        }
       },
       "Equicord": "Vencord"
     }

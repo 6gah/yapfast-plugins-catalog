@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/custom-rpc",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "200b2d2a0c02db5a0a0cac198f9c601702fe5348c492e96a712367049b1fc1b6",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "9730e665f77d36f343849e614f4cfde71d0029172abe8dffa8b8381d1ecc777c",
   "category": "Profile",
   "tags": [
     "activity",

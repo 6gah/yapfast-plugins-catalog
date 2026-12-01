@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/more-commands",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "7ff02fea5ea8c68687c574e774b4bc5388f8d767ae71547a3177a4eb4e1edd32",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "df80afb2dc60850c9f9280b1a49a4d2ba94b7ee9a890567b2bbf2a7b3c27e396",
   "category": "Fun",
   "tags": [
     "commands",
@@ -38,5 +38,14 @@
       "api.thecatapi.com",
       "api.thedogapi.com"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "uwuEverything": {
+          "note": "impossible: rewriting every message you read needs a replace-text decoration. needs-host-API: replace-text decoration"
+        }
+      }
+    }
   }
 }

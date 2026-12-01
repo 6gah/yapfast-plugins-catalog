@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/reveal-all-spoilers",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "90932fea9259aee4b2cb7919073128bd714e99a374cce00904706d4da4782ef1",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "f92b370caace745f2b2aee335618d96cffe4bc3e31a2bb84584c5a74a730b0cf",
   "category": "Chat",
   "tags": [
     "messages",

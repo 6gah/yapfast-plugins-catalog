@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/instant-screenshare",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "fd8bf5b0f9688d76f32466d8de9f5f5bd585634e2b16f408d62ba50cbc7ba834",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "6f51652269b63fa0a207fc004b3b359c8b8c5004569ea95314990fb222b0de45",
   "category": "Voice",
   "tags": [
     "voice",
@@ -47,12 +47,20 @@
     },
     "settings": {
       "Equicord": {
-        "includeVideoDevices": "include_video_devices",
-        "autoMute": "auto_mute",
-        "autoDeafen": "auto_deafen",
+        "includeVideoDevices": {
+          "note": "mapped: source_kind = camera (What to share)"
+        },
+        "autoMute": {
+          "note": "impossible: no call mutes your own microphone. needs-host-API: voice.set_self_mute"
+        },
+        "autoDeafen": {
+          "note": "impossible: needs-host-API: voice.set_self_deafen"
+        },
         "instantScreenshare": "instant_screenshare",
         "keybindScreenshare": "keybind_screenshare",
-        "focusDiscord": "focus_discord"
+        "focusDiscord": {
+          "note": "impossible: a plugin can't read whether Yapfast is focused at a keybind. needs-host-API: app focus in keybind input"
+        }
       }
     }
   }

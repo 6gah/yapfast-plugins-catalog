@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/userpfp",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "a0b5c286dbba5a401acbb7acc8f96d178d5ca6ea88aeff7ba6f1b6cb9b6e92a9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "7810a574c1a73ed0e909c53d6061bcf1d7b02c6c4e7f2e0825ea00e2b56b49c8",
   "category": "Appearance",
   "tags": [
     "avatars",
@@ -38,5 +38,18 @@
     "network": [
       "userpfp.github.io"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "overrideServerAvatars": {
+          "note": "mapped: the identity avatar replaces the one shown, server avatars included (Yapfast's identity has no per-server choice)"
+        },
+        "preferNitro": {
+          "note": "dropped: a person's own animated avatar isn't told apart; leftover (people.get avatar a_ prefix)"
+        },
+        "databaseSource": "database_url"
+      }
+    }
   }
 }

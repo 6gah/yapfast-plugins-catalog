@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/blur-nsfw",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e0b2c6e79af0f66a5eb8414e734f5acd6095ae5f13cc41d502fec2829d1079b7",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "49ddea56e4c3ed63b30dbbd3e956d34c9882b26c3e9c95ee48c09fcd9dec97e6",
   "category": "Safety",
   "tags": [
     "nsfw",
@@ -43,7 +43,10 @@
   "import": {
     "settings": {
       "Vencord": {
-        "ignoredChannels": "ignored"
+        "ignoredChannels": "ignored",
+        "blurAmount": {
+          "note": "impossible: pictures get Yapfast's spoiler cover, not a blur. needs-host-API: blur decoration"
+        }
       },
       "BetterDiscord": {
         "settings.blurNSFW": {
@@ -52,6 +55,19 @@
           "map": {
             "true": "nsfw"
           }
+        },
+        "blurSize": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurTime": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurOnFocus": {
+          "note": "impossible: the cover lifts on a click, not on hover. needs-host-API: blur decoration"
+        },
+        "blurNSFW": {
+          "to": "where",
+          "accept": "the on/off became where pictures are covered (age-restricted channels, listed ones, everywhere)"
         }
       }
     }

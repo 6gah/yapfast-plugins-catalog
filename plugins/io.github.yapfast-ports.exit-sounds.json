@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/exit-sounds",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "80ea31997d89349524d2309fd52344cd5e6575c32a9e71746baffd76667621c0",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "71c5c1b8a509763f4efdaac54a23ac58bed349e5e16de83ee39d09c7a04f528d",
   "category": "Sounds",
   "tags": [
     "voice",

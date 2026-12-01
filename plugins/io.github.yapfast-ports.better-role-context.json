@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/better-role-context",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "3ddd32fa814a05ccf3a774eb10c3af88c042c5fefe2c0851042e4e8c205e953f",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "0fad6bfdafe83908c15f1cefc9e94d4d523fa79a13841f5fa383ccf2eab90681",
   "category": "Servers",
   "tags": [
     "roles",

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/fix-file-extensions",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "3f5ed3d7d3793fdfa2b9591c51ecd927c5ea5cfa46805812a3d328a3917fc9f0",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "34dc8afe77e7ae00032b1b8422bb2e4a585f33dab740b54a70e8639091ff3777",
   "category": "Media",
   "tags": [
     "files",

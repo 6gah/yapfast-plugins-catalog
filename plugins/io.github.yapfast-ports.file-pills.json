@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.file-pills",
   "name": "File Pills",
   "version": "1.0.1",
-  "description": "A bare link to a file sent on Discord (a cdn.discordapp.com or media.discordapp.net attachment address) shows as the file's name, a link of its own, instead of the long address. A port of the Yapfast file link pills (owner PR #342).",
+  "description": "A bare link to a file sent on Discord (a cdn.discordapp.com or media.discordapp.net attachment address) shows as the file's name, a link of its own, instead of the long address. A port of Yapfast's file link pills.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/file-pills",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e39323cc885a7a4dd8d63a053fae10e79f0234acf211ca8d398317f924a50577",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "c9cf855d0f33d6464997ef41150e1b9cda6088f1b11fd56a41521f864d983de6",
   "category": "Chat",
   "tags": [
     "links",

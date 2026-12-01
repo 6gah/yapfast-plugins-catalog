@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/pause-invites-forever",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1d77341b0a14ffc1023b661e788ec7b2b302b7223444be3e9e269967c78bade9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "cb3ea79b57b505c7415387b8ba386c32d776147d662c41fb7da0aac5460701b8",
   "category": "Servers",
   "tags": [
     "servers"

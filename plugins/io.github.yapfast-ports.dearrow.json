@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/dearrow",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "960734a833e8151e320509fafc1ce29610292504587f5844485b2bf10c0c2df4",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "a7bf43f55da07cc3d583dcdf9f5d86fb06c62c2cbd83f4dc6752c3c060c83e81",
   "category": "Media",
   "tags": [
     "youtube",
@@ -46,8 +46,10 @@
         "hideButton": "hide_button",
         "replaceElements": {
           "to": "replace_elements",
-          "how": "map",
           "map": {
+            "ReplaceElements.ReplaceAllElements": "all",
+            "ReplaceElements.ReplaceTitlesOnly": "titles",
+            "ReplaceElements.ReplaceThumbnailsOnly": "thumbnails",
             "0": "all",
             "1": "titles",
             "2": "thumbnails"

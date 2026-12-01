@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-logger-enhanced",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "06a69be295762fef0c01ca4fde0fae248d77449db3712e0cb5b1b0d6d679232a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "7673c327be7f31e1426288e9092529e5e7c13f84f286e3d1d063defefac22bc6",
   "category": "Chat",
   "tags": [
     "messages",
@@ -50,5 +50,48 @@
       "clipboard.write"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "ignoreMutedCategories": {
+          "note": "impossible: a channel does not say which category it is in. needs-host-API: rooms.list category of a channel"
+        },
+        "ShowLogsButton": {
+          "note": "impossible: the header's Open Logs button is always there. needs-host-API: a header button that follows a setting"
+        },
+        "whitelistedIds": {
+          "note": "page: the Whitelist picked by name (servers, channels, DMs, people) on the plugin's page"
+        },
+        "blacklistedIds": {
+          "note": "page: the Blacklist picked by name on the plugin's page"
+        },
+        "attachmentSizeLimitInMegabytes": {
+          "to": "attachment_size_limit_kb",
+          "accept": "kilobytes, at most 700 per file: files live in the plugin's storage, not on disk"
+        },
+        "logDeletedAttachments": {
+          "to": "save_images",
+          "accept": "Enhanced's Save Images default (off) wins over MessageLogger's; this port stands in for Enhanced"
+        },
+        "ignoreUsers": {
+          "note": "page: the Blacklist (people) on the plugin's page"
+        },
+        "ignoreChannels": {
+          "note": "page: the Blacklist (channels) on the plugin's page"
+        },
+        "ignoreGuilds": {
+          "note": "page: the Blacklist (servers) on the plugin's page"
+        },
+        "ignoreBots": {
+          "to": "ignore_bots",
+          "accept": "Enhanced's default (off) wins over MessageLogger's (on): this port stands in for Enhanced"
+        },
+        "inlineEdits": {
+          "to": "inline_edits",
+          "accept": "Vencord's on/off became four ways to show earlier versions (inline, a line, a card, menu only); inline is the default"
+        }
+      }
+    }
   }
 }

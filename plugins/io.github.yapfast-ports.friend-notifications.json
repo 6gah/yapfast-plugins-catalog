@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/friend-notifications",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c1b2aa5521373102fe717be765cf62231dea3436c8ea83507597293e496ce7ee",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "835455f0257080e5a7e86312e0f64a292ab286695fa3a66a25b2d1db95af8a56",
   "category": "Notifications",
   "tags": [
     "presence",
@@ -40,10 +40,59 @@
     "settings": {
       "BetterDiscord": {
         "general.showTimestamp": "show_timestamp",
-        "notificationStrings.online": "words_online",
-        "notificationStrings.idle": "words_idle",
-        "notificationStrings.dnd": "words_dnd",
-        "notificationStrings.offline": "words_offline"
+        "notificationStrings.online": {
+          "to": "words_online",
+          "accept": "empty means the one Message template; the original fills each with the same words"
+        },
+        "notificationStrings.idle": {
+          "to": "words_idle",
+          "accept": "see notificationStrings.online"
+        },
+        "notificationStrings.dnd": {
+          "to": "words_dnd",
+          "accept": "see notificationStrings.online"
+        },
+        "notificationStrings.offline": {
+          "to": "words_offline",
+          "accept": "see notificationStrings.online"
+        },
+        "general.addOnlineCount": {
+          "note": "impossible: no slot on the server rail for a counter. needs-host-API: rail slot"
+        },
+        "general.muteOnDND": {
+          "note": "impossible: a plugin can't read your own status. needs-host-API: account.me status"
+        },
+        "general.openOnClick": {
+          "note": "impossible: a toast click can open a room, but rooms.list gives no DM recipient, so a person's DM can't be found. needs-host-API: discord.open_dm or recipient on DM rooms"
+        },
+        "choices.toastPosition": {
+          "note": "built in: toasts are placed by Yapfast's own toast setting"
+        },
+        "notificationStrings.playing": {
+          "note": "impossible: presence events carry statuses only, not activities. needs-host-API: activities on presence"
+        },
+        "notificationStrings.listening": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.streaming": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.screensharing": {
+          "note": "impossible: see notificationStrings.playing"
+        },
+        "notificationStrings.login": {
+          "note": "mapped: words_online (the original's Login is the online message)"
+        },
+        "notificationStrings.custom": {
+          "note": "impossible: custom statuses aren't given on presence. needs-host-API: custom status on presence"
+        },
+        "dates.logDate": {
+          "note": "dropped: the timelog (/friend-notifications) shows the time of day in Yapfast's format"
+        },
+        "amounts.toastTime": "toast_seconds",
+        "amounts.checkInterval": {
+          "note": "not needed: Yapfast sends presence events, nothing polls"
+        }
       }
     }
   }

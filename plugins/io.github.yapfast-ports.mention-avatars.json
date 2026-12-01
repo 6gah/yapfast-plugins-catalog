@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/mention-avatars",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "33da5a4d88f5a37ba216ad36753a58b2b8e02925ff4e230d545bc75ccbfb61cd",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "502a2afe0da0a9d3c65e4e8b1433d2b4ede64507c1dd20538f6507a383dbe8d0",
   "category": "Appearance",
   "tags": [
     "mentions",
@@ -35,5 +35,14 @@
       "people.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "showAtSymbol": {
+          "note": "impossible: the @ is Yapfast's mention text. needs-host-API: replace-text decoration"
+        }
+      }
+    }
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/silent-toggle",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "07d353cc129bd9be44d8e15484e48e0982400b3f6945ecf3d90bf7c671e5d4ee",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "28adcf691850aa519f42fa55c6353c8941b30ccba74b42c94b3773ff890c1514",
   "category": "Chat",
   "tags": [
     "composer",
@@ -42,11 +42,7 @@
       "Vencord": {
         "persistState": {
           "to": "persist",
-          "how": "map",
-          "map": {
-            "true": "channels",
-            "false": "none"
-          }
+          "accept": "the on/off became none, per conversation or across restarts"
         },
         "autoDisable": "auto_disable"
       },

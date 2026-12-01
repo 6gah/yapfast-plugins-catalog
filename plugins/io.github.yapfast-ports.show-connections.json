@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-connections",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "6f7816e6ccf780fcffd2c1dbc82dc1847e25ca5e53e0b858e6982e116f713cc6",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "f6108a387859dd6c75a6f467bbe9e52e8114ddddde282ffe2365083af6185f78",
   "category": "Social",
   "tags": [
     "profiles",
@@ -77,10 +77,24 @@
           }
         },
         "showGithubOrgs": "show_github_orgs",
-        "showOnModal": "show_modal"
+        "showOnModal": {
+          "note": "built in: Yapfast's full profile lists connections already (profile/body.rs)"
+        }
       },
       "BetterDiscord": {
-        "general.showVerifiedBadge": "show_verified"
+        "general.showVerifiedBadge": "show_verified",
+        "general.useColoredIcons": {
+          "note": "dropped: the logos ship as light and dark single-colour marks (Simple Icons, CC0); no coloured set"
+        },
+        "general.useColoredTooltips": {
+          "note": "built in: tooltips take the theme's colours"
+        },
+        "general.showDetails": {
+          "note": "impossible: needs-host-API: people.profile connection metadata"
+        },
+        "general.openWebpage": {
+          "note": "mapped: click (open or copy)"
+        }
       }
     }
   }

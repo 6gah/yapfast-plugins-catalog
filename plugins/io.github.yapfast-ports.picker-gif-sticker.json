@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/picker-gif-sticker",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "fa1eb2465e71aaf8bfba629cb17e51705b15e73e760e26831604c939105235ce",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "9c32aa5ec60e773a1b5eef057dd4e454681afde1239680413913e5cb1279b264",
   "category": "Media",
   "tags": [
     "gif",

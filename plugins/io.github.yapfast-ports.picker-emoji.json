@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/picker-emoji",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "ab1f188e8a9004d3531e2b2e366ffa1b0b95f80ac7d91df8e01de0c17408ae5b",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "3ad158713f945e37a358faf31054c47b801a514e285de1a51733d475c3addb49",
   "category": "Media",
   "tags": [
     "emoji",

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/sed-enhanced",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "be2b72375d01fd5e42e950af6e96fc912646aa4fda881a4cf248654191d237fe",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "864f28dc60e3797b48092bf69f5dbb9871be0227d2b40a89a3a8a285e19ed64c",
   "category": "Chat",
   "tags": [
     "messages",

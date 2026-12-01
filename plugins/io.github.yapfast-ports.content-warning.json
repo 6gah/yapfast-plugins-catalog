@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/content-warning",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "87e44858e86e16dbdf9ac698fdb152ceaccd0d076fb91b3dfadedcc4d359532a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "cecb475eca2bcdae74e6d2f971552d7cdfdbd71419900442fa7cdfb33211b1c2",
   "category": "Safety",
   "tags": [
     "messages",
@@ -37,5 +37,14 @@
       "servers.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "onClick": {
+          "note": "mapped: the cover always lifts on a click (Yapfast's spoiler cover has no hover reveal)"
+        }
+      }
+    }
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/husk",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "92cb0cd3897356445d3e4f7f0566661b632b3769c42eb4ce1ce06698e2afb967",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "9fcf3a602138e29ce848fe44b401787d7fb0582bbbe7030b483aad24e1daaf6c",
   "category": "Chat",
   "tags": [
     "reactions",

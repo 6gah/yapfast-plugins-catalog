@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-roles-in-chat",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "f4ac67796a41528d94e3f1fd2ab9e72f0a64947edfb35597c1e55f8391350246",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5569a98ddb2c7da5483985fcb30d9f259a93f35ae26bdcefd1c2176960fcdb66",
   "category": "Appearance",
   "tags": [
     "roles",
@@ -57,11 +57,26 @@
         "places.memberList": "member_list",
         "general.includeColorless": {
           "to": "which",
-          "how": "map",
-          "map": {
-            "true": "top",
-            "false": "top_coloured"
-          }
+          "accept": "the on/off became top, top coloured or all roles"
+        },
+        "general.useOtherStyle": {
+          "note": "mapped: tone (badge style)"
+        },
+        "general.useBlackFont": {
+          "note": "impossible: a badge has a tone, not a text colour. needs-host-API: badge text colour"
+        },
+        "general.addUserId": {
+          "note": "mapped: user_id (off, after, before)"
+        },
+        "general.userIdFirst": {
+          "note": "mapped: user_id = before"
+        },
+        "places.voiceList": {
+          "note": "impossible: the voice list has no plugin badges. needs-host-API: voice list badges"
+        },
+        "general.showAllRoles": {
+          "to": "which",
+          "accept": "the on/off became top, top coloured or all roles"
         }
       }
     }

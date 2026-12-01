@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/ingtoninator",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "bb363f18384c5c86167dcd701d5141f3c89780678f9f78ff45d797d0f6175e8f",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "47d616046d90ecc89d75f39a9cb07e8e4ce2ee081e8e729850872b36af9a39e4",
   "category": "Fun",
   "tags": [
     "fun",

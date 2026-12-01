@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-colors",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "2c476f6e5a71baf60697523b812e4bbf39bce7b1caa61c4c0ecf2723bf0c2bc0",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5d567f4935e3eb0b0eec2f85614aa94ccb977d74e1a7124368fd0011176f7f9f",
   "category": "Chat",
   "tags": [
     "colours",
@@ -33,5 +33,25 @@
       "messages.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "renderType": {
+          "to": "render",
+          "map": {
+            "RenderType.FOREGROUND": "text",
+            "RenderType.BLOCK": "block",
+            "RenderType.BACKGROUND": "background",
+            "0": "text",
+            "1": "block",
+            "2": "background"
+          }
+        },
+        "blockView": {
+          "note": "impossible: a decoration sits where Yapfast puts it. needs-host-API: decoration side"
+        }
+      }
+    }
   }
 }

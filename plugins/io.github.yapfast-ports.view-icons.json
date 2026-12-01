@@ -4,14 +4,14 @@
   "id": "io.github.yapfast-ports.view-icons",
   "name": "View Icons",
   "version": "1.0.0",
-  "description": "View Avatar, View Server Avatar and View Banner rows on a person's menu and View Icon on a server's: each opens the picture in a window, with a button for the full-size file and one to copy its link. Choose the file format and size, whether a row opens a window, the browser or just copies the link, and whether a banner's colour shows with it. A port of Vencord's and Equicord's ViewIcons and BetterDiscord's ViewProfilePicture.",
+  "description": "View avatar, View server avatar and View banner rows on a person's menu and View icon on a server's: each opens the picture in a window, with a button for the full-size file and one to copy its link. Choose the file format and size, whether a row opens a window, the browser or just copies the link, and whether a banner's colour shows with it. A port of Vencord's and Equicord's ViewIcons and BetterDiscord's ViewProfilePicture.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/view-icons",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "95ad6b634aebe090ea8e25113a55271c12d309235abf2133649f7063cebce66c",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "c5d234ce1651ad37b48c51f9ad020f675904ffc0a355ddeaff8376e1b89d0c64",
   "category": "Profile",
   "tags": [
     "avatars",
@@ -53,9 +53,18 @@
     "settings": {
       "Vencord": {
         "format": "format",
-        "imgSize": "size"
+        "imgSize": {
+          "to": "size",
+          "accept": "a select of Discord's sizes instead of a typed number; 1024 is the original's choice"
+        }
       },
-      "Equicord": "Vencord",
+      "Equicord": {
+        "format": "format",
+        "imgSize": {
+          "to": "size",
+          "accept": "see Vencord"
+        }
+      },
       "BetterDiscord": {
         "bannerColor": {
           "to": "banner_colour",

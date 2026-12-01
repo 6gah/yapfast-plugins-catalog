@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/image-filename",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "5a3c73791e746a7655c28360a3c73d8728a91d7436d60b0d08e3aea8afa86fb8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "1ba9288a40a1c02fb2644a7c0feab9cf239d601cc8ec438f6fa21dac5d631992",
   "category": "Chat",
   "tags": [
     "media",

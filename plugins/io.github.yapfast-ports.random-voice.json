@@ -1,0 +1,76 @@
+{
+  "kind": "plugin",
+  "api": 1,
+  "id": "io.github.yapfast-ports.random-voice",
+  "name": "Random Voice",
+  "version": "1.1.0",
+  "description": "Adds a button near mute that joins a random voice channel with people in it, and a keybind. A port of Equicord's RandomVoice.",
+  "authors": [
+    "6gah"
+  ],
+  "repo": "https://github.com/6gah/yapfast-plugins-catalog",
+  "path": "packages/random-voice",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5635b93b4283105ee9f2844caa7902b2d027c3b70a39403c9a2cfb1fc22e2cb5",
+  "category": "Voice",
+  "tags": [
+    "voice",
+    "calls",
+    "fun"
+  ],
+  "ported_from": [
+    {
+      "mod": "Equicord",
+      "name": "RandomVoice",
+      "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/equicordplugins/randomVoice"
+    }
+  ],
+  "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/random-voice",
+  "license": "GPL-3.0-or-later",
+  "icon": "icons/io.github.yapfast-ports.random-voice.webp",
+  "verified": false,
+  "permissions": {
+    "capabilities": [
+      "keybinds",
+      "people.read",
+      "relationships.read",
+      "servers.read",
+      "voice.read",
+      "voice.control"
+    ],
+    "network": []
+  },
+  "import": {
+    "names": {
+      "Equicord": [
+        "RandomVoice"
+      ]
+    },
+    "settings": {
+      "Equicord": {
+        "UserAmountOperation": {
+          "to": "user_amount_operation",
+          "how": "map",
+          "map": {
+            "<": "more",
+            ">": "less",
+            "==": "equal"
+          }
+        },
+        "UserAmount": "user_amount",
+        "autoNavigate": "auto_navigate",
+        "autoCamera": "auto_camera",
+        "autoStream": "auto_stream",
+        "leaveEmpty": "leave_empty",
+        "prioritizeFriends": "prioritize_friends",
+        "avoidAfk": "avoid_afk",
+        "video": "video",
+        "stream": "stream",
+        "mute": "mute",
+        "deafen": "deafen",
+        "includeStates": "include_states",
+        "avoidStates": "avoid_states"
+      }
+    }
+  }
+}

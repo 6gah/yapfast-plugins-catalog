@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/animalese",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1a05f9aea6b92ce56e7827d54b04c8428ef48236056c3028983896b20c6e7db9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "1b0fd40f643f4beb06756d1f863e6d2918c75aee35cc47278c1f294d51c3de08",
   "category": "Sounds",
   "tags": [
     "sounds",
@@ -35,5 +35,15 @@
       "audio.play"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "speed": {
+          "to": "speed",
+          "accept": "goes to 2x here (the original stops at 1.5)"
+        }
+      }
+    }
   }
 }

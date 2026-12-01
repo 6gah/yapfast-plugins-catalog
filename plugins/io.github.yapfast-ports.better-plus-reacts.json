@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/better-plus-reacts",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "af0b43c6fc54c2a3268aad1baadbef697e1b2b08212415d69fdeb2d7b3107b0c",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "cb2f37f0621f7edbedb24ca9268ebad412786dd64d321b7377104a24f6e814ce",
   "category": "Chat",
   "tags": [
     "reactions",

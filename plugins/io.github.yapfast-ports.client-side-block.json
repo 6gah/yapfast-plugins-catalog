@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/client-side-block",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "bad91fcf54bc333d5b68765cef801e34b58fe227908a651bb0538ea68dde90d8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "b4bb1dfc28e82283ad8abf8021b0117732cf55359c42e859e92e89b5871d2cf0",
   "category": "Chat",
   "tags": [
     "blocking",
@@ -36,5 +36,24 @@
       "people.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "usersToBlock": "users",
+        "hideVc": {
+          "note": "impossible: the sidebar's voice lists are Yapfast's. needs-host-API: hide voice channel row"
+        },
+        "hideBlockedMessages": {
+          "note": "built in: Yapfast hides messages from people you blocked on Discord (Settings > Discord)"
+        },
+        "hideEmptyRoles": {
+          "note": "impossible: the member list's role headers are Yapfast's. needs-host-API: hide member list header"
+        },
+        "blockedReplyDisplay": {
+          "note": "impossible: the reply preview is Yapfast's. needs-host-API: reply preview decoration"
+        }
+      }
+    }
   }
 }

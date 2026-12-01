@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/preview-message",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "b1f82814c030861bd2e19d324e2ed01e707a6a77e1d6cedf9a9b20507a30c744",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "7687099418ff91167a4e0748fc37c05ff812eda5b3cc3fa28cba0383aded3a9f",
   "category": "Chat",
   "tags": [
     "composer"

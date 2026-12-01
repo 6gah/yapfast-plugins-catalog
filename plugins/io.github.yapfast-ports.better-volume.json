@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/better-volume",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "2ec0ff70e01ef98b1e5444d714e1f94082fa3c83346fc1397d7cc5eb31b4c04d",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "512d527389011137f408703fc87291287b0656701d4444dfe0795f8955f2d603",
   "category": "Voice",
   "tags": [
     "calls",

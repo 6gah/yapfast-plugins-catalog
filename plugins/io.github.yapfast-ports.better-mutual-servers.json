@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/better-mutual-servers",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "22f268ce023fb4114bfc114f66feb028268f9ef93932725f2da5dcdec97c1d24",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "2414fccecde13910ceb25a456c54af6cb9c9f145ee7a3aa815cac3609d5b60ab",
   "category": "Servers",
   "tags": [
     "servers",

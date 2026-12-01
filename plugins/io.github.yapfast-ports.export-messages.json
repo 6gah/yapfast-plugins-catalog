@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/export-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "14cb17afca881a4348fb4627d4bc041e63f406c47fb275c42897eaed30bd2d80",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "25599722008a8350b0ec9c8049edc3e165ef93dad700ad8c528e8c97d16c3059",
   "category": "Utility",
   "tags": [
     "export",
@@ -36,5 +36,14 @@
       "people.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "openFileAfterExport": {
+          "note": "impossible: files.save gives no path back to open. needs-host-API: open.file after files.save"
+        }
+      }
+    }
   }
 }

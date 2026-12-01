@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/new-guild-settings",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "dac5d9b4f8dfa3716af7cd5c8e6d04b5a18ac3915fdf95767c8597640105aec1",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "10ee1ba39a2557a9325533a19cd2cfc78a016e879722486c52ee4f6d54f1c326",
   "category": "Servers",
   "tags": [
     "servers",
@@ -34,5 +34,29 @@
       "notifications.manage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "messages": {
+          "note": "impossible: no call sets a server's notification level. needs-host-API: discord.set_notification_level"
+        },
+        "everyone": {
+          "note": "impossible: needs-host-API: discord.set_suppress_everyone"
+        },
+        "role": {
+          "note": "impossible: needs-host-API: discord.set_suppress_roles"
+        },
+        "highlights": {
+          "note": "impossible: needs-host-API: discord.set_suppress_highlights"
+        },
+        "events": {
+          "note": "impossible: needs-host-API: discord.set_mute_events"
+        },
+        "showAllChannels": {
+          "note": "impossible: needs-host-API: discord.set_show_all_channels"
+        }
+      }
+    }
   }
 }

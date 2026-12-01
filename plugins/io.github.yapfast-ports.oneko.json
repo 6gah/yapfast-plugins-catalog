@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/oneko",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "06aefc63d7192c74c8897758f6431ffb348cc21505bba91aef3983d06dadc000",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "66ac20a7e7e23f8912f6d319554fbad5e6bf01c7d1fcb651f119624eaea692b7",
   "category": "Fun",
   "tags": [
     "overlay",

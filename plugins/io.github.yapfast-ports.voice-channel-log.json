@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/voice-channel-log",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c3d6b1bca84a955aa39dcc1b720432939a2d886d44bfe3fcb21ab8eb9a9106f8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "eb1190f45748e45ebf5b4a5d45fccf69b36fc3a51b097b3eb8ed8ae64306f56d",
   "category": "Voice",
   "tags": [
     "voice",
@@ -35,5 +35,23 @@
       "people.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "logSoundboard": {
+          "note": "impossible: Yapfast sends no soundboard events. needs-host-API: soundboard_play event"
+        },
+        "logActivity": {
+          "note": "impossible: Yapfast sends no embedded-activity events. needs-host-API: voice activity_start event"
+        },
+        "soundboardFileType": {
+          "note": "impossible: see logSoundboard"
+        },
+        "soundboardVolume": {
+          "note": "impossible: see logSoundboard"
+        }
+      }
+    }
   }
 }

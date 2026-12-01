@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/usrbg",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "086e50f0ab16ae4258bd348d015441ed8f3d8e8a46d1c2180c5b2caa6d9a4ff4",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "f8c3dcb7bf66dd108503400be211477183d5d281e51559deb2a6805ca2a2a770",
   "category": "Appearance",
   "tags": [
     "profiles",
@@ -37,5 +37,17 @@
     "network": [
       "usrbg.is-hardly.online"
     ]
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "nitroFirst": {
+          "note": "dropped: a person's own Nitro banner isn't told apart from none; leftover (people.profile banner)"
+        },
+        "voiceBackground": {
+          "note": "impossible: the call tiles are Yapfast's. needs-host-API: voice tile background"
+        }
+      }
+    }
   }
 }

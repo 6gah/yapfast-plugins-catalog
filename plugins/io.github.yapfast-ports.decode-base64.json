@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/decode-base64",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "c1337cb912353c1e50c127e74586447b98edbfee5b20801f3571d52545206a48",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "34ac291122d5e5903f41abda79019c4fbc3ef5ee2adf9ae1b7229f9b7a5433cd",
   "category": "Chat",
   "tags": [
     "messages",
@@ -35,5 +35,15 @@
       "clipboard.write"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "clickMethod": {
+          "to": "action",
+          "accept": "a Yapfast hover button has one click: it opens a dialog or copies"
+        }
+      }
+    }
   }
 }

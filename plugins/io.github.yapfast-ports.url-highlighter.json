@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/url-highlighter",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "6e75e7c56a9b2d362ffe4efc6571c294fa8e3765f8f569b765ff51446e6971a4",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "6a8c13008279a2b6f4910e87ddf5bb4f3e6135a5cb2517ba2ee8f6abede30c79",
   "category": "Chat",
   "tags": [
     "links",

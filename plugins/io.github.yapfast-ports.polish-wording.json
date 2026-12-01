@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/polish-wording",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "3c0647009f227e1a9189cef5ae22a1be859cd4772447a7bba21aded85f59f8ad",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "d29ea96d75cfc271f026a1b1d20e074f8b26e169dafee1b30d8582036d7f8026",
   "category": "Chat",
   "tags": [
     "messages",
@@ -33,5 +33,13 @@
       "messages.intercept"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "fixCapitalization": "capitals",
+        "fixPunctuation": "punctuate"
+      }
+    }
   }
 }

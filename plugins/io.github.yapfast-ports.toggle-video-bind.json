@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/toggle-video-bind",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "23b3ea4259af59bce563ca716a8c3d70c8d4b6b7d5865b22759e9540893322fb",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "f6db51545bbdc561e518214c60e88783a97660e1554a5ae517c30f98dd7bb0f5",
   "category": "Voice",
   "tags": [
     "voice",
@@ -43,6 +43,21 @@
         "ToggleVideoBind"
       ]
     },
-    "settings": {}
+    "settings": {
+      "Equicord": {
+        "keyBind": {
+          "note": "built in: the key is bound in Settings > Keybinds (a Yapfast keybind, with its own modifiers)"
+        },
+        "reqCtrl": {
+          "note": "built in: see keyBind"
+        },
+        "reqShift": {
+          "note": "built in: see keyBind"
+        },
+        "reqAlt": {
+          "note": "built in: see keyBind"
+        }
+      }
+    }
   }
 }

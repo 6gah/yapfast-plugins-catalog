@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/ghosted",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d907de3f1bb0333ba6abdea35b33b38777e9ead0cd4578bc327ec29badd79bb1",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "32f28e761ce5bdf85ac5d56b9261406294063b3e0d7c54057f5ff7c9cc4f7ac8",
   "category": "Utility",
   "tags": [
     "utility",
@@ -34,7 +34,8 @@
       "messages.read",
       "servers.read",
       "storage",
-      "ui.modify"
+      "ui.modify",
+      "channels.decorate"
     ],
     "network": []
   },
@@ -42,7 +43,14 @@
     "settings": {
       "Equicord": {
         "ignoreBots": "ignore_bots",
-        "maxInactiveTimeMs": "max_inactive"
+        "maxInactiveTimeMs": "max_inactive",
+        "showDmIcons": {
+          "note": "impossible: no plugin mark on a DM's row. needs-host-API: DM row mark"
+        },
+        "ignoreGroupDms": "exclude_groups",
+        "exemptedChannels": {
+          "note": "mapped: exempt_people (people picked by name, rather than DM channel ids)"
+        }
       }
     },
     "names": {

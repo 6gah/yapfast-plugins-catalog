@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-burst",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "51858896e259ebacf1c32930f9fc5bf54ee55a277789fb080c532046d0e297db",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "523b69f7891b2de1ec7bd589428c14de70a35d1aea840969b8cf5e4ea075a485",
   "category": "Chat",
   "tags": [
     "composer",
@@ -37,5 +37,20 @@
       "servers.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "shouldMergeWithAttachment": "attachments",
+        "useSpace": {
+          "to": "separator",
+          "map": {
+            "True": "space",
+            "False": "newline"
+          },
+          "accept": "the on/off became newline, space or a blank line"
+        }
+      }
+    }
   }
 }

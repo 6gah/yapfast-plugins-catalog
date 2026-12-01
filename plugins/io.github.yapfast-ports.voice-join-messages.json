@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/voice-join-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e7f99c2c9ef03cf7f607cef0a99f3236bdb295a6da8274c86b8be5a642927cd9",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "0f9e0395138f388d0478707c33a05768257d9cc4d60cf0053df6bf89bd7a15f6",
   "category": "Voice",
   "tags": [
     "voice",
@@ -46,7 +46,10 @@
         "friendDirectMessagesShowMembers": "members",
         "friendDirectMessagesShowMemberCount": "count",
         "friendDirectMessagesSelf": "same_channel",
-        "ignoreBlockedUsers": "ignore_blocked"
+        "ignoreBlockedUsers": "ignore_blocked",
+        "friendDirectMessagesSilent": {
+          "note": "mapped: notify off (the toast or banner line makes no sound; the system notification is its own switch)"
+        }
       }
     }
   }

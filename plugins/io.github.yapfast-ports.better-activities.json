@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/better-activities",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "1d18f0e529f38678480441739dc377870a8bea14bdee6f207d8003de5e238c40",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "ad15c218df966c5009dfa82578f5b5724585bb8b6692db7f922600614d64db0a",
   "category": "Social",
   "tags": [
     "activity",
@@ -50,12 +50,39 @@
     "settings": {
       "Equicord": {
         "memberList": "member_list",
-        "specialFirst": "special_first"
+        "specialFirst": "special_first",
+        "iconSize": {
+          "note": "impossible: the member list's badge text is Yapfast's size. needs-host-API: member badge size"
+        },
+        "renderGifs": {
+          "note": "not needed: no activity pictures are drawn (Yapfast's profile has them)"
+        },
+        "removeGameActivityStatus": {
+          "note": "impossible: Yapfast's own activity line isn't a plugin's to remove. needs-host-API: hide native activity line"
+        },
+        "userPopout": {
+          "note": "built in: Yapfast's profile card lists every activity"
+        },
+        "hideTooltip": {
+          "note": "impossible: no hook on Yapfast's activity tooltips. needs-host-API: hide native activity line"
+        },
+        "allActivitiesStyle": {
+          "note": "built in: see userPopout (the carousel/list copy was removed from this port)"
+        }
       },
       "BetterDiscord": {
         "settings.normalActivityIcons": "playing",
         "settings.listeningIcons": "spotify",
-        "settings.watchingIcons": "watching"
+        "settings.watchingIcons": {
+          "to": "watching",
+          "accept": "on here because Yapfast draws no mark of its own for watching"
+        },
+        "settings.richPresenceIcons": {
+          "note": "mapped: playing (normal activity icons); Yapfast draws its own icon for rich presence"
+        },
+        "settings.platformIcons": {
+          "note": "impossible: presence carries no platform. needs-host-API: platform on presence"
+        }
       }
     }
   }

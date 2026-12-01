@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/status-while-active",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "5fbc97caaa9d9274091fe6b1b2d9da2c212ec2685b599f9a5ac0aa8d38b0bde6",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "af0be0b2707e207cb96733a6b502b81373d155b2854f69199d3ec015ed5707b3",
   "category": "Voice",
   "tags": [
     "status",

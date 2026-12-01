@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/universal-mention",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "5fc307a2e83da26844209da45ce6819bc3c13800b46bab03348e30b984bd90dc",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "5ad5c7571979759d46a8e7392315a83d75ddfbee08d2383f914b3aba098b4862",
   "category": "Chat",
   "tags": [
     "mentions",
@@ -35,5 +35,8 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {}
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/more-user-tags",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "0efaf825887d46a321c38853d2b10de9c3af49ddf2d1fdb2451a67d43520e39a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "19b849f84fcec993174d4198232c2107e503df24ed46f8200c47bffe5d57ddff",
   "category": "Appearance",
   "tags": [
     "member list",
@@ -44,11 +44,92 @@
   "import": {
     "settings": {
       "Equicord": {
-        "dontShowForBots": "dont_show_for_bots"
+        "dontShowForBots": "dont_show_for_bots",
+        "dontShowBotTag": {
+          "note": "built in: Yapfast marks bots with its own APP tag, and this port draws no Bot tag; dont_show_for_bots keeps the extra tags off bots"
+        },
+        "showWebhookTagFully": {
+          "note": "impossible: no Webhook tag hook (Yapfast's APP tag). needs-host-API: tag text override"
+        },
+        "noAppsAllowed": {
+          "note": "impossible: Yapfast's APP tag text cannot be changed. needs-host-API: tag text override"
+        }
       },
       "BetterDiscord": {
         "general.ignoreBots": "dont_show_for_bots",
-        "general.ignoreMyself": "ignore_myself"
+        "general.ignoreMyself": "ignore_myself",
+        "general.useCrown": {
+          "note": "impossible: a plugin's tag has a tone and text, no icon. needs-host-API: member badge icon"
+        },
+        "general.useRoleColor": {
+          "note": "impossible: a plugin's tag has a tone, not a colour from the role. needs-host-API: role colour on member badge"
+        },
+        "general.useBlackFont": {
+          "note": "impossible: see general.useRoleColor"
+        },
+        "tagTypes.groupOwners": {
+          "note": "impossible: group DM owner is not given. needs-host-API: group owner on rooms"
+        },
+        "tagTypes.threadCreators": {
+          "note": "impossible: threads are not given to plugins. needs-host-API: thread owner"
+        },
+        "tagTypes.forumCreators": {
+          "note": "impossible: see tagTypes.threadCreators"
+        },
+        "tagTypes.admins": {
+          "note": "mapped: the Admin tag section (admin, admin_messages, admin_members)"
+        },
+        "tagTypes.managementG": {
+          "note": "mapped: the Staff tag (server management permissions)"
+        },
+        "tagTypes.managementC": {
+          "note": "mapped: the Mod tag (channel/message management)"
+        },
+        "tagTypes.managementT": {
+          "note": "impossible: thread permissions are not given. needs-host-API: per-permission flags"
+        },
+        "tagTypes.managementE": {
+          "note": "impossible: event permissions are not given. needs-host-API: per-permission flags"
+        },
+        "tagTypes.managementR": {
+          "note": "mapped: the Staff tag"
+        },
+        "tagTypes.managementU": {
+          "note": "mapped: the Mod tag (kick/ban)"
+        },
+        "tagTypes.managementV": {
+          "note": "mapped: the VC Mod tag"
+        },
+        "tagTypes.managementM": {
+          "note": "mapped: the Chat Mod tag"
+        },
+        "tagPlaces.voiceList": {
+          "note": "impossible: no tag slot in the voice list. needs-host-API: voice list badges"
+        },
+        "tagPlaces.userPopout": {
+          "note": "impossible: Yapfast draws no plugin tags on profiles. needs-host-API: profile badges"
+        },
+        "tagPlaces.userProfile": {
+          "note": "impossible: see tagPlaces.userPopout"
+        },
+        "customTitles.groupOwner": {
+          "note": "impossible: see tagTypes.groupOwners"
+        },
+        "customTitles.forumCreator": {
+          "note": "impossible: see tagTypes.forumCreators"
+        },
+        "customTitles.threadCreator": {
+          "note": "impossible: see tagTypes.threadCreators"
+        },
+        "customTitles.management": {
+          "note": "mapped: the Staff, Mod, VC Mod and Chat Mod tag texts"
+        },
+        "customTitles.owner": {
+          "note": "mapped: owner"
+        },
+        "customTitles.admin": {
+          "note": "mapped: admin"
+        }
       }
     }
   }

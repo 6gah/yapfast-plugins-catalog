@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/scheduled-messages",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "a56550fadb597c5906081f10e04e6c84004ff4ae47f761d396f142b8fe6fdb5c",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "07f46fc8eb7652b9254cb76f228666c169d4fc50dc3771c6d17cf7781f6ca18c",
   "category": "Chat",
   "tags": [
     "composer",
@@ -36,5 +36,17 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "checkIntervalSeconds": {
+          "note": "not needed: a timer fires at each message's time"
+        },
+        "showPhantomMessages": {
+          "note": "impossible: a plugin can't put a row in the timeline. needs-host-API: inject a message row"
+        }
+      }
+    }
   }
 }

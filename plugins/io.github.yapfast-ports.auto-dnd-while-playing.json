@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/auto-dnd-while-playing",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "fd9c5189d84a6e78793898eb15deb62da9fd013e3bb4b12058921f5a98bf05a8",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "367b7cced22fe6db1d5289036d9a2c7f4dffdc37e541c3721e65014b8524d559",
   "category": "Activity",
   "tags": [
     "status",
@@ -51,5 +51,20 @@
       "storage"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "inGameStatus": "status",
+        "revertDelay": {
+          "to": "stop_delay",
+          "accept": "0 to 600 seconds here (the original 5 to 120)"
+        },
+        "showToasts": "toast",
+        "startupOnline": {
+          "note": "mapped: startup_restore (puts the status back after a restart instead of forcing Online)"
+        }
+      }
+    }
   }
 }

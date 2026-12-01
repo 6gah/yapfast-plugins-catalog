@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-badges-in-chat",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "cccf0636bac165864ce37030bb696b86e25d292562803c167119b3e3592cc4fe",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "e3a75f5dbf44c91dedfab9fb37108b2322c032e548cc59dbd9f21d02ea6d5f61",
   "category": "Appearance",
   "tags": [
     "badges",

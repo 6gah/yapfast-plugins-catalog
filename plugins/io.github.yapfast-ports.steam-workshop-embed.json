@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/steam-workshop-embed",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "6864c20b4161239646bf209fe50d36d4350e0447e51f37561628925952bbdf61",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "4ef3df584350c809232e132c76e7fe862ef232e67d6e46318bb0a6624f75ebe3",
   "category": "Chat",
   "tags": [
     "steam",

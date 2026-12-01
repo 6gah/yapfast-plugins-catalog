@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/moyai",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "dc00089fb8d2c735346be6108ab3e239c43013d0bc5f7d42bd1ca3cdd953092b",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "44f33f1b465d07e3fffe405289a49b2b5a28e49178587f2f945bd3ffc37d7c2d",
   "category": "Fun",
   "tags": [
     "sounds",
@@ -36,5 +36,18 @@
       "people.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "quality": {
+          "note": "dropped: one sound file ships with the plugin"
+        },
+        "volume": {
+          "to": "volume",
+          "accept": "0..100 here (50 = the original's 0.5)"
+        }
+      }
+    }
   }
 }

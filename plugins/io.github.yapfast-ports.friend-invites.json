@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/friend-invites",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "e49f0f652322dc3c6e6ed0ff9688f84e4b0c40bfca35c600d9285fd55f158885",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "c3860d9e1c29d11f80942bcc00cc2974db3ec1bdbf5da8e77359437910d494ab",
   "category": "Social",
   "tags": [
     "friends",

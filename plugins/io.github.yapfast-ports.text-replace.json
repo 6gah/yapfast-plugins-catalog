@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/text-replace",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "add26e872ddc17f03a61c221ca64c240a2191fe658de1864a989632a2c0ded1a",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "018d7165e59668e76b46c6563ce91b9ff0aebd760c8cde1f931d8dc90cd8e92f",
   "category": "Chat",
   "tags": [
     "composer",

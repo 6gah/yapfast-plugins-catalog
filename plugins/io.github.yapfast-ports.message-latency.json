@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-latency",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "727e16f80713e3388812c52b94259ee28a7e56c008e19574648ccffe3c4b33d7",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "a4a1d5df840c4bbac32c044aba8ad554641709a80437ff4631eb2bd0333cdaf7",
   "category": "Chat",
   "tags": [
     "messages",
@@ -41,7 +41,13 @@
         "showMillis": "millis",
         "ignoreSelf": {
           "to": "own",
-          "how": "not"
+          "map": {
+            "True": false,
+            "False": true
+          }
+        },
+        "detectDiscordKotlin": {
+          "note": "impossible: a message carries no client information. needs-host-API: message nonce/client flags"
         }
       },
       "Equicord": "Vencord"

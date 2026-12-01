@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/trivia-ai",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "b78b8415d46de2ebb327db73735ff122d25180d63d4b21eb4f86eeb6bab8fcb7",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "da003bb36cabc07f94e65994aca308da37b138716da7d199e65fe66163bcf808",
   "category": "Utility",
   "tags": [
     "ai",
@@ -46,5 +46,21 @@
       "api.deepseek.com",
       "api.together.xyz"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "supportImages": {
+          "note": "dropped: pictures aren't sent to the model; leftover (media.get + base64 to the provider)"
+        },
+        "sendImagesAsBase64": {
+          "note": "dropped: see supportImages"
+        },
+        "mode": {
+          "to": "mode",
+          "accept": "Clyde (Discord's bot persona) has no meaning here; reply, draft or a dialog"
+        }
+      }
+    }
   }
 }

@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/quick-reply",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "8bd6e54ea280190cded935ff14a39e5b759250f9d2d4dc9b7cd96f7796781bdd",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "6a3e9a2b6b7478cc1b24251a7dc8b0f420ea0abdf5edf591a161d3827771c0c2",
   "category": "Chat",
   "tags": [
     "shortcuts",
@@ -41,5 +41,21 @@
       "servers.read"
     ],
     "network": []
+  },
+  "import": {
+    "settings": {
+      "Vencord": {
+        "shouldMention": {
+          "note": "impossible: discord.start_reply takes no mention choice. needs-host-API: discord.start_reply ping option"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      },
+      "Equicord": {
+        "shouldMention": {
+          "note": "impossible: see Vencord"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      }
+    }
   }
 }

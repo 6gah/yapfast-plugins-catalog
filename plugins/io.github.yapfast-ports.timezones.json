@@ -10,8 +10,8 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/timezones",
-  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
-  "sha256": "d947ce0bf24f1d2f2cf16d906866bb6feceb0c0b647289f5dfc521497ba8cd3d",
+  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "sha256": "8cf4b9215c74f49ea15a4964aa149015f0f1e7dbfd2100a4c7c110d65bee3928",
   "category": "Utility",
   "tags": [
     "time",
@@ -38,5 +38,12 @@
     "network": [
       "timezone.creations.works"
     ]
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "databaseUrl": "database_url"
+      }
+    }
   }
 }
