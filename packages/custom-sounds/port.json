@@ -29,25 +29,23 @@
     "colour": "#2a9da8"
   },
   "differs": [
-    "A fixed pack: Yapfast's sounds.replace maps sound events to the package's own assets in the manifest, so you can't pick your own files or change the mapping in settings. Fork the folder and swap the WAVs to make your own pack.",
-    "Twelve of Yapfast's sound events: message, mention, join, leave, mute, unmute, deafen, undeafen, stream start and stop, viewer join and leave.",
-    "Not here, because the pack is fixed in the manifest and Yapfast offers no way to change a plugin's sounds while it runs: the original's Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
-    "The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does.",
-    "Volume defaults to 100 like NotificationSounds' global volume."
+    "Yapfast lets a plugin replace a sound only through its manifest, fixed when the plugin is installed. Choosing a sound while the app runs (Discord's alternate sounds or a file of your own, and a volume for each) needs a runtime call to replace or clear one sound, which Yapfast doesn't have yet. Until it does the plugin replaces nothing, which is what the original does before you choose a sound.",
+    "Not here for the same reason: the Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
+    "Yapfast's Settings > Sounds already lets you pick a file for the sounds it plays itself."
   ],
-  "notes": [
-    "The sounds are synthesised by make_sounds.py in this folder."
-  ],
+  "notes": [],
   "status": "ported",
   "import": {
     "settings": {
       "Equicord": {
         "soundpack": {
-          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: soundpack choice"
+          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: runtime sounds.replace"
         }
       },
       "BetterDiscord": {
-        "volumes.globalVolume": "volume",
+        "volumes.globalVolume": {
+          "note": "impossible: no sound is replaced while Yapfast can't swap a sound at run time, so there is no volume for it. needs-host-API: runtime sounds.replace"
+        },
         "toggles.playIfMuted": {
           "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
         }

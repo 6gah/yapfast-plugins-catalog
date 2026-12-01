@@ -21,11 +21,12 @@
     "colour": "#e08a3c"
   },
   "differs": [
-    "The original has the OperaGX and osu! sound packs. Those are other people’s recordings, so this port carries three small clicks made for it, which are tiny synthesized sounds, not those packs.",
-    "A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report, so there is one click per report (an added letter) or one delete sound (a shorter text), not one per key. There is no sound for Enter or Space on their own.",
-    "Nothing is played for text you leave in the box without typing."
+    "A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report. So there is one click per report (an added letter) or one Backspace sound (a shorter text), not one per key: no separate sound for Caps Lock, Enter or the arrow keys (the osu! pack's), and none for Space on its own.",
+    "Nothing is played for text you leave in the box without typing. Quiet On Send (on by default) keeps the box being emptied by a send from sounding like a delete.",
+    "Added: Delete Sound, which turns the Backspace sound off so a delete uses the typing click."
   ],
   "notes": [
+    "Downloads its sounds from raw.githubusercontent.com (Equicord's Equibored repository) when it starts, as the original does; the network permission is for that host only. The OperaGX and osu! recordings are not bundled.",
     "This reads what you type in the message box (the drafts permission) to know when to click; it keeps none of it."
   ],
   "status": "ported",
@@ -33,8 +34,7 @@
     "settings": {
       "Equicord": {
         "soundPack": {
-          "to": "sound",
-          "accept": "the OperaGX and osu! packs aren't shipped (their files aren't the plugin's to carry); three packs of its own"
+          "to": "sound"
         }
       }
     }

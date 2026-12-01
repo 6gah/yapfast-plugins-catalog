@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.exit-sounds",
   "name": "Exit Sounds",
-  "version": "1.0.0",
-  "description": "Plays a sound on this computer when you leave a voice call: one of its own five or a file you add, picked at random or in turn, with a different sound or silence for the servers and channels you choose. Yapfast already plays one leaving sound, which Settings > Sounds can swap for a file of yours, so this adds only the choice between several, the per-server and per-channel rules and the channel-switch sound. Only you hear it: unlike the original, which plays a soundboard sound into the call as you go, the people in the call hear nothing, because Yapfast doesn't let plugins use the soundboard. A port of Equicord's ExitSounds.",
+  "version": "1.1.0",
+  "description": "Plays a soundboard sound when you disconnect from voice, named by its server and sound ID as in the original, and stays quiet while you are deafened. Heads up: the original plays it into the call so everyone there hears it, which needs a Yapfast call that doesn't exist yet, so the soundboard sound stays silent until it does. Files of your own, several sounds, and per server and channel rules are added on top and play on this computer. A port of Equicord's ExitSounds.",
   "authors": [
     "6gah"
   ],
@@ -26,17 +26,25 @@
       "audio.play",
       "files.open",
       "servers.read",
-      "storage"
+      "storage",
+      "voice.control"
     ]
   },
-  "assets": {
-    "goodbye": "sounds/goodbye.wav",
-    "door": "sounds/door.wav",
-    "whoosh": "sounds/whoosh.wav",
-    "pop": "sounds/pop.wav",
-    "bell": "sounds/bell.wav"
-  },
   "settings": [
+    {
+      "key": "sound_guild",
+      "type": "server",
+      "label": "Server",
+      "description": "Select the server containing the sound. (The original needs it to send the sound into the call; here the sound plays from its ID alone.)"
+    },
+    {
+      "key": "sound_id",
+      "type": "string",
+      "label": "Sound ID",
+      "description": "Enter the ID of the sound you want to play.",
+      "default": "",
+      "max_length": 40
+    },
     {
       "key": "volume",
       "type": "slider",
@@ -51,8 +59,14 @@
       "label": "When several sounds are on",
       "default": "random",
       "options": [
-        { "value": "random", "label": "Pick one at random" },
-        { "value": "turns", "label": "Take turns, in order" }
+        {
+          "value": "random",
+          "label": "Pick one at random"
+        },
+        {
+          "value": "turns",
+          "label": "Take turns, in order"
+        }
       ]
     },
     {

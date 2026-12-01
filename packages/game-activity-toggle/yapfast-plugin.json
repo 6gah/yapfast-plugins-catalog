@@ -2,9 +2,11 @@
   "api": 1,
   "id": "io.github.yapfast-ports.game-activity-toggle",
   "name": "Game Activity Toggle",
-  "version": "1.0.0",
-  "description": "A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.",
-  "authors": ["6gah"],
+  "version": "1.1.0",
+  "description": "A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. Heads up: the enable and disable sounds are Discord's own sound files, which Yapfast can't play for a plugin yet, so they stay silent until it can. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.",
+  "authors": [
+    "6gah"
+  ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/game-activity-toggle",
   "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/game-activity-toggle",
@@ -13,22 +15,32 @@
     "memory_pages": 48
   },
   "activation": {
-    "on": ["startup", "menu"]
+    "on": [
+      "startup",
+      "menu"
+    ]
   },
   "permissions": {
-    "capabilities": ["presence.write", "audio.play", "keybinds", "storage"]
-  },
-  "assets": {
-    "rise": "sounds/rise.wav",
-    "fall": "sounds/fall.wav",
-    "pop": "sounds/pop.wav",
-    "bell": "sounds/bell.wav",
-    "click": "sounds/click.wav"
+    "capabilities": [
+      "presence.write",
+      "audio.play",
+      "keybinds",
+      "storage"
+    ]
   },
   "keybinds": [
-    { "action": "toggle", "label": "Show or hide your game activity" },
-    { "action": "enable", "label": "Show your game activity" },
-    { "action": "disable", "label": "Hide your game activity" }
+    {
+      "action": "toggle",
+      "label": "Show or hide your game activity"
+    },
+    {
+      "action": "enable",
+      "label": "Show your game activity"
+    },
+    {
+      "action": "disable",
+      "label": "Hide your game activity"
+    }
   ],
   "menus": [
     {
@@ -36,7 +48,13 @@
       "label": "Toggle Game Activity",
       "icon": "gamepad",
       "action": "toggle",
-      "when": { "own": true, "setting": { "setting": "show_item", "is": true } }
+      "when": {
+        "own": true,
+        "setting": {
+          "setting": "show_item",
+          "is": true
+        }
+      }
     }
   ],
   "settings": [
@@ -54,11 +72,25 @@
       "description": "Over your account is always there, as the original's is next to the mute and deafen buttons; the other two show only in a call.",
       "default": "account",
       "options": [
-        { "value": "account", "label": "Over your account" },
-        { "value": "voice", "label": "In the voice panel" },
-        { "value": "call", "label": "In a call's controls" }
+        {
+          "value": "account",
+          "label": "Over your account"
+        },
+        {
+          "value": "voice",
+          "label": "In the voice panel"
+        },
+        {
+          "value": "call",
+          "label": "In a call's controls"
+        }
       ],
-      "when": { "show": { "setting": "show_button", "is": true } }
+      "when": {
+        "show": {
+          "setting": "show_button",
+          "is": true
+        }
+      }
     },
     {
       "key": "icon",
@@ -67,10 +99,21 @@
       "description": "Yapfast has no crossed-out gamepad, so the eye icon is the one that changes shape when your game is hidden; a gamepad stays a gamepad and only its colour changes.",
       "default": "gamepad",
       "options": [
-        { "value": "gamepad", "label": "Gamepad" },
-        { "value": "eye", "label": "Eye (crossed out when hidden)" }
+        {
+          "value": "gamepad",
+          "label": "Gamepad"
+        },
+        {
+          "value": "eye",
+          "label": "Eye (crossed out when hidden)"
+        }
       ],
-      "when": { "show": { "setting": "show_button", "is": true } }
+      "when": {
+        "show": {
+          "setting": "show_button",
+          "is": true
+        }
+      }
     },
     {
       "key": "glow",
@@ -78,7 +121,18 @@
       "label": "Red glow while hidden",
       "description": "The original lights its button red while your game activity is off. A call's controls light their own colour, so this is for the other two places.",
       "default": true,
-      "when": { "show": [{ "setting": "show_button", "is": true }, { "setting": "place", "not": "call" }] }
+      "when": {
+        "show": [
+          {
+            "setting": "show_button",
+            "is": true
+          },
+          {
+            "setting": "place",
+            "not": "call"
+          }
+        ]
+      }
     },
     {
       "key": "show_item",
@@ -104,15 +158,144 @@
       "key": "enable_sound",
       "type": "select",
       "label": "Enable Sound",
-      "default": "rise",
+      "default": "stream_started",
       "options": [
-        { "value": "rise", "label": "Rising chime" },
-        { "value": "pop", "label": "Pop" },
-        { "value": "bell", "label": "Bell" },
-        { "value": "click", "label": "Click" },
-        { "value": "fall", "label": "Falling chime" }
+        {
+          "value": "activity_end",
+          "label": "Activity End"
+        },
+        {
+          "value": "activity_launch",
+          "label": "Activity Launch"
+        },
+        {
+          "value": "call_calling",
+          "label": "Call Calling"
+        },
+        {
+          "value": "call_ringing",
+          "label": "Call Ringing"
+        },
+        {
+          "value": "camera_off",
+          "label": "Camera Off"
+        },
+        {
+          "value": "camera_on",
+          "label": "Camera On"
+        },
+        {
+          "value": "clip_save",
+          "label": "Clip Save"
+        },
+        {
+          "value": "deafen",
+          "label": "Deafen"
+        },
+        {
+          "value": "disconnect",
+          "label": "Disconnect"
+        },
+        {
+          "value": "hang_status_select",
+          "label": "Hang Status Select"
+        },
+        {
+          "value": "mention1",
+          "label": "Mention1"
+        },
+        {
+          "value": "mention2",
+          "label": "Mention2"
+        },
+        {
+          "value": "mention3",
+          "label": "Mention3"
+        },
+        {
+          "value": "message1",
+          "label": "Message1"
+        },
+        {
+          "value": "message2",
+          "label": "Message2"
+        },
+        {
+          "value": "message3",
+          "label": "Message3"
+        },
+        {
+          "value": "mute",
+          "label": "Mute"
+        },
+        {
+          "value": "overlayunlock",
+          "label": "Overlayunlock"
+        },
+        {
+          "value": "ptt_start",
+          "label": "Ptt Start"
+        },
+        {
+          "value": "ptt_stop",
+          "label": "Ptt Stop"
+        },
+        {
+          "value": "reconnect",
+          "label": "Reconnect"
+        },
+        {
+          "value": "stream_ended",
+          "label": "Stream Ended"
+        },
+        {
+          "value": "stream_started",
+          "label": "Stream Started"
+        },
+        {
+          "value": "stream_user_joined",
+          "label": "Stream User Joined"
+        },
+        {
+          "value": "stream_user_left",
+          "label": "Stream User Left"
+        },
+        {
+          "value": "success",
+          "label": "Success"
+        },
+        {
+          "value": "undeafen",
+          "label": "Undeafen"
+        },
+        {
+          "value": "unmute",
+          "label": "Unmute"
+        },
+        {
+          "value": "user_join",
+          "label": "User Join"
+        },
+        {
+          "value": "user_leave",
+          "label": "User Leave"
+        },
+        {
+          "value": "user_moved",
+          "label": "User Moved"
+        },
+        {
+          "value": "vibing_wumpus",
+          "label": "Vibing Wumpus"
+        }
       ],
-      "when": { "show": { "setting": "play_enable", "is": true } }
+      "when": {
+        "show": {
+          "setting": "play_enable",
+          "is": true
+        }
+      },
+      "description": "Discord's own sound played when your game activity is shown."
     },
     {
       "key": "play_disable",
@@ -124,15 +307,144 @@
       "key": "disable_sound",
       "type": "select",
       "label": "Disable Sound",
-      "default": "fall",
+      "default": "stream_ended",
       "options": [
-        { "value": "fall", "label": "Falling chime" },
-        { "value": "pop", "label": "Pop" },
-        { "value": "bell", "label": "Bell" },
-        { "value": "click", "label": "Click" },
-        { "value": "rise", "label": "Rising chime" }
+        {
+          "value": "activity_end",
+          "label": "Activity End"
+        },
+        {
+          "value": "activity_launch",
+          "label": "Activity Launch"
+        },
+        {
+          "value": "call_calling",
+          "label": "Call Calling"
+        },
+        {
+          "value": "call_ringing",
+          "label": "Call Ringing"
+        },
+        {
+          "value": "camera_off",
+          "label": "Camera Off"
+        },
+        {
+          "value": "camera_on",
+          "label": "Camera On"
+        },
+        {
+          "value": "clip_save",
+          "label": "Clip Save"
+        },
+        {
+          "value": "deafen",
+          "label": "Deafen"
+        },
+        {
+          "value": "disconnect",
+          "label": "Disconnect"
+        },
+        {
+          "value": "hang_status_select",
+          "label": "Hang Status Select"
+        },
+        {
+          "value": "mention1",
+          "label": "Mention1"
+        },
+        {
+          "value": "mention2",
+          "label": "Mention2"
+        },
+        {
+          "value": "mention3",
+          "label": "Mention3"
+        },
+        {
+          "value": "message1",
+          "label": "Message1"
+        },
+        {
+          "value": "message2",
+          "label": "Message2"
+        },
+        {
+          "value": "message3",
+          "label": "Message3"
+        },
+        {
+          "value": "mute",
+          "label": "Mute"
+        },
+        {
+          "value": "overlayunlock",
+          "label": "Overlayunlock"
+        },
+        {
+          "value": "ptt_start",
+          "label": "Ptt Start"
+        },
+        {
+          "value": "ptt_stop",
+          "label": "Ptt Stop"
+        },
+        {
+          "value": "reconnect",
+          "label": "Reconnect"
+        },
+        {
+          "value": "stream_ended",
+          "label": "Stream Ended"
+        },
+        {
+          "value": "stream_started",
+          "label": "Stream Started"
+        },
+        {
+          "value": "stream_user_joined",
+          "label": "Stream User Joined"
+        },
+        {
+          "value": "stream_user_left",
+          "label": "Stream User Left"
+        },
+        {
+          "value": "success",
+          "label": "Success"
+        },
+        {
+          "value": "undeafen",
+          "label": "Undeafen"
+        },
+        {
+          "value": "unmute",
+          "label": "Unmute"
+        },
+        {
+          "value": "user_join",
+          "label": "User Join"
+        },
+        {
+          "value": "user_leave",
+          "label": "User Leave"
+        },
+        {
+          "value": "user_moved",
+          "label": "User Moved"
+        },
+        {
+          "value": "vibing_wumpus",
+          "label": "Vibing Wumpus"
+        }
       ],
-      "when": { "show": { "setting": "play_disable", "is": true } }
+      "when": {
+        "show": {
+          "setting": "play_disable",
+          "is": true
+        }
+      },
+      "description": "Discord's own sound played when your game activity is hidden."
     },
     {
       "key": "volume",
@@ -141,7 +453,8 @@
       "default": 40,
       "min": 0,
       "max": 100,
-      "step": 5
+      "step": 5,
+      "description": "The original plays them at 0.4 (40)."
     },
     {
       "key": "restore",

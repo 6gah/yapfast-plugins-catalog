@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.keyboard-sounds",
   "name": "Keyboard Sounds",
-  "version": "1.0.0",
-  "description": "Plays a small key click as you type in the message box, with a few sounds to choose from and a different one for deleting. A port of Equicord's KeyboardSounds.",
+  "version": "1.1.0",
+  "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when it starts it downloads its click sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
   "authors": [
     "6gah"
   ],
@@ -12,7 +12,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/keyboard-sounds",
   "wasm": "plugin.wasm",
   "limits": {
-    "memory_pages": 48
+    "memory_pages": 96
   },
   "activation": {
     "on": [
@@ -22,14 +22,12 @@
   "permissions": {
     "capabilities": [
       "drafts.read",
-      "audio.play"
+      "audio.play",
+      "network"
+    ],
+    "network": [
+      "raw.githubusercontent.com"
     ]
-  },
-  "assets": {
-    "soft": "sounds/soft.wav",
-    "sharp": "sounds/sharp.wav",
-    "thock": "sounds/thock.wav",
-    "back": "sounds/back.wav"
   },
   "settings": [
     {
@@ -46,19 +44,15 @@
       "type": "select",
       "label": "Sound Pack",
       "description": "Sound pack to use.",
-      "default": "soft",
+      "default": "operagx",
       "options": [
         {
-          "value": "soft",
-          "label": "Soft click"
+          "value": "operagx",
+          "label": "OperaGX"
         },
         {
-          "value": "sharp",
-          "label": "Sharp click"
-        },
-        {
-          "value": "thock",
-          "label": "Deep thock"
+          "value": "osu",
+          "label": "osu!"
         }
       ]
     },

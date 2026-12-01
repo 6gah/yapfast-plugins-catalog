@@ -1,6 +1,7 @@
 # Wait For Slot: Join queue on a voice channel that isn't full says so; with Queue for any channel it queues you; when someone leaves that channel a notice offers the spot, Join
 # asks Yapfast to join it; someone leaving another channel says nothing; choosing the row again leaves the queue.
 room: general
+net: {"https://raw.githubusercontent.com/Equicord/Equibored/main/sounds/waitForSlot/": {status: 200, body: "RIFF\x28\x00\x00\x00WAVEfmt \x10\x00\x00\x00\x01\x00\x01\x00\x00\x10\x00\x00\x00\x20\x00\x00\x02\x00\x10\x00data\x04\x00\x00\x00\x01\x00\x02\x00"}}
 steps:
   - menu: {target: channel, of: Lounge, row: "Join queue"}
   - wait: 300

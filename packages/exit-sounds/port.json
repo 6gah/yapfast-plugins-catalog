@@ -20,15 +20,20 @@
     "colour": "#2a9da8"
   },
   "differs": [
-    "Yapfast already plays a leaving sound when you leave a call (the \"Someone leaves the call\" sound in Settings > Sounds, which can be one of its six sound sets or a file of your own, with its own volume), so this port isn't a single-leaving-sound picker. It adds only what Yapfast lacks: several sounds picked at random or in turn, a different sound or silence per server and per voice channel, a sound when you switch channel, and DM calls on or off. Yapfast's sound is one slot shared with other people leaving the call, so to hear only this port's sound on your own exit, turn \"Someone leaves the call\" off in Settings > Sounds (Adjust each sound), which also silences it for others leaving.",
-    "Only you hear it. The original plays a Discord soundboard sound into the call as you disconnect, so the people still there hear it; Yapfast has no plugin call that plays a soundboard sound into a call (its soundboard isn't open to plugins), so this plays a sound on your own speakers as you leave, and nobody in the call hears anything.",
-    "The sounds are the plugin's own five or files you add (WAV, Ogg or MP3 up to 512 KB and 10 seconds, what Yapfast plays for a plugin), not soundboard sounds picked by server and ID, and there's no Set as exit sound row on soundboard sounds.",
-    "Added: several sounds at random or in turn, a sound or silence per server and per voice channel (picked from your servers and the calls you've been in), a volume, DM calls on or off, and a sound when you switch channels if you want one.",
+    "needs-host-API: voice.soundboard_play { sound_id, source_guild_id } (play a soundboard sound into the call you are in), and a pre-leave hook so it can be sent before the call closes. The original patches Discord's disconnect() to send the soundboard sound named by Server and Sound ID into the call as you leave, so everyone there hears it. Yapfast has no such call and tells a plugin about the call only after it ended, so the soundboard sound is asked for by that name and the plugin says once that it can't; nothing is made up in its place. Discord's CDN is closed to plugins (a plugin reaches Discord only through Yapfast's own calls), so the sound can't be downloaded and played on this computer either.",
+    "The original's Server and Sound ID settings and its Preview button (which plays the sound from Discord's CDN) are here as settings; Preview can't play for the same reason. There is no Set as global exit sound row on soundboard sounds, because a plugin can't add a row to the soundboard's menu.",
+    "Added, and working today: files of your own (WAV, Ogg or MP3 up to 512 KB and 10 seconds, what Yapfast plays for a plugin), several sounds at random or in turn, a sound or silence per server and per voice channel (picked from your servers and the calls you've been in), a volume for them, DM calls on or off, and a sound when you switch channels if you want one. They play on your own speakers only.",
     "Like the original it stays quiet when you leave deafened, unless you turn that off.",
-    "It plays as Yapfast notices the call ended, over Yapfast's own leaving sound (Custom Sounds or Yapfast's settings can quiet that one)."
+    "It plays as Yapfast notices the call ended, over Yapfast's own leaving sound (Yapfast's Settings > Sounds can quiet that one)."
   ],
-  "notes": [
-    "The sounds are synthesised by make_sounds.py in this folder."
-  ],
-  "status": "ported"
+  "notes": [],
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundGuildId": "sound_guild",
+        "soundId": "sound_id"
+      }
+    }
+  }
 }

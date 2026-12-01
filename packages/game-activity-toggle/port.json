@@ -49,7 +49,7 @@
     "The Vencord/Equicord Location setting (Next to Mute/Deafen or the Toolbox) became Where the button goes: over your account (always shown, as the original's is beside mute and deafen), in the voice panel, or in a call's controls. Yapfast has no toolbox; a menu row and key bindings cover that use.",
     "BetterDiscord's Quick Toggle Item (a row in your own user popout) is a Toggle Game Activity row in your own menu; it shows only while your own menu is open on yourself.",
     "BetterDiscord's one Global Hotkey is three key bindings in Settings, Keybinds (toggle, show and hide).",
-    "BetterDiscord's enable and disable sounds are Discord's own sound files; here they are five small sounds the plugin carries (rising and falling chime, pop, bell, click), picked per direction, with a volume. Added: Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page.",
+    "needs-host-API: audio.play_builtin { sound, volume } (play one of Discord's own sounds by name). BetterDiscord's enable and disable sounds are Discord's own files (stream_started and stream_ended by default, picked from Discord's list of about 100 sounds, played at 0.4). Yapfast carries none of Discord's recordings and has no call to play them for a plugin, so this plugin asks for them by that name and says once that it can't while no build answers; nothing is bundled or made up in their place. Added: Sound volume, Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page. Yapfast's selects hold at most 32 options, so the pick-list has 32 of Discord's sounds (the stream, voice, message, mention and call ones) instead of all of them.",
     "BetterDiscord keeps its remembered state for three days, then reads Discord's own; with no way to read it, the remembered state is kept until you change it (Put it back as I left it, on by default, sends it again as Yapfast starts)."
   ],
   "status": "ported",
@@ -80,19 +80,19 @@
         "general.playDisable": "play_disable",
         "enableSound": {
           "to": "enable_sound",
-          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+          "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
         },
         "disableSound": {
           "to": "disable_sound",
-          "accept": "see enableSound"
+          "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
         },
         "selections.enableSound": {
           "to": "enable_sound",
-          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+          "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
         },
         "selections.disableSound": {
           "to": "disable_sound",
-          "accept": "see selections.enableSound"
+          "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
         }
       }
     }

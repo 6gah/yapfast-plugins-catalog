@@ -21,11 +21,11 @@
     "colour": "#e08a3c"
   },
   "differs": [
-    "The sound is a new one made for this plugin, not the original's recording.",
     "Not here: the original also plays it when a moyai voice effect is used, which Yapfast doesn't tell plugins about.",
+    "The original plays the sound from Equibored's moyai.mp3, or moyai.wav for HD. So does this, downloaded from raw.githubusercontent.com when it first plays and kept while Yapfast runs. Yapfast plays a plugin's sound up to 512 KB, and the HD recording is 759 KB, so with Quality on HD the normal recording plays instead and the plugin says so once. Yapfast plays an MP3 only in a build with Discord's media stack.",
     "Added: a pause between sounds (off by default), switches for messages, reactions, your own and bots, and a /moyai command that plays the sound.",
-    "The original's switch for playing while the window isn't focused is here, on by default as there. Its quality choice isn't: there is one sound.",
     "Its Volume is a 0 to 100 slider instead of 0 to 1.",
+    "The 300 ms gap between the booms of one message is the original's; each message counts on its own.",
     "Ignore Blocked looks at who sent the message, and for a reaction at who reacted (the original looks at the message's author, which a reaction event doesn't name here).",
     "Volume defaults to 50 like the original's 0.5."
   ],
@@ -34,7 +34,7 @@
     "settings": {
       "Equicord": {
         "quality": {
-          "note": "dropped: one sound file ships with the plugin"
+          "to": "quality"
         },
         "volume": {
           "to": "volume",
@@ -42,5 +42,8 @@
         }
       }
     }
-  }
+  },
+  "notes": [
+    "Downloads the sound from raw.githubusercontent.com (Equicord's Equibored repository) when it plays, as the original does; the network permission is for that host only. The recordings are not bundled."
+  ]
 }

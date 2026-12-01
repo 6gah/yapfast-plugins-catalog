@@ -44,9 +44,9 @@ steps:
   - setting: {key: place, value: account}
   - setting: {key: show_button, value: false}
   - setting: {key: show_button, value: true}
-  # sounds on: one plays
+  # sounds on: Discord's sound is asked for by name (no "playing a sound" line while Yapfast can't play it)
   - setting: {key: play_disable, value: true}
   - menu: {target: user, of: Wren, row: "Toggle Game Activity"}
-  - assert: {ui_contains: "playing a sound"}
+  - assert: {no_fault: true}
   - disable
   - assert: {no_fault: true, no_leftovers: true}

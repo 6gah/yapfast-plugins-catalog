@@ -1,19 +1,21 @@
 # Exit Sounds: leaving a voice call plays one of the plugin's sounds (yplug sees only the "plugin is playing a
 # sound" line, which stays once shown, so the quiet cases run first): leaving deafened and switching channel play
-# nothing by default; then a plain leave plays; settings are accepted.
+# nothing by default; then a plain leave asks for the soundboard sound (Yapfast cannot play it yet, so it says so); settings are accepted.
 room: general
 steps:
+  - setting: {key: sound_id, value: "555"}
+  - wait: 800
   - event: {kind: voice_state, payload: {room: "$room", server: "1500000000000000100", name: "Lounge", deafened: true, people: []}}
   - event: {kind: voice_state, payload: {room: null, people: []}}
   - wait: 300
-  - assert: {ui_not_contains: "is playing a sound"}
+  - assert: {ui_not_contains: "Couldn't play the soundboard sound"}
   - event: {kind: voice_state, payload: {room: "$room", server: "1500000000000000100", name: "Lounge", people: []}}
   - event: {kind: voice_state, payload: {room: "discord:1500000000000000100:3103", server: "1500000000000000100", name: "Music", people: []}}
   - wait: 300
-  - assert: {ui_not_contains: "is playing a sound"}
+  - assert: {ui_not_contains: "Couldn't play the soundboard sound"}
   - event: {kind: voice_state, payload: {room: null, people: []}}
   - wait: 100
-  - assert: {ui_added_contains: "is playing a sound", no_fault: true}
+  - assert: {ui_added_contains: "Couldn't play the soundboard sound", no_fault: true}
   - setting: {key: deafened, value: true}
   - setting: {key: move, value: true}
   - setting: {key: dm_calls, value: false}

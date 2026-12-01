@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.
+A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. Heads up: the enable and disable sounds are Discord's own sound files, which Yapfast can't play for a plugin yet, so they stay silent until it can. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.
 
 **Port of** [GameActivityToggle](https://github.com/Vendicated/Vencord/tree/main/src/plugins/gameActivityToggle) (Vencord, by Nuckyz, RuukuLada, GPL-3.0-or-later); [GameActivityToggle](https://github.com/Equicord/Equicord/tree/main/src/plugins/gameActivityToggle) (Equicord, by Nuckyz, RuukuLada, GPL-3.0-or-later); [GameActivityToggle](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/GameActivityToggle) (BetterDiscord, by DevilBro, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
@@ -17,10 +17,10 @@ A button to show or hide the game you're playing, over your account, in the voic
 | Show Quick Toggle Item | Switch, off by default. A Toggle Game Activity row in your own menu (right-click yourself). |
 | Say it in a notice | Switch, off by default. A notice on each change. The button already shows it, so this is for the key bindings and the menu row. |
 | Play Enable Sound | Switch, on by default |
-| Enable Sound | Rising chime / Pop / Bell / Click / Falling chime (default: Rising chime) |
+| Enable Sound | Activity End / Activity Launch / Call Calling / Call Ringing / Camera Off / Camera On / Clip Save / Deafen / Disconnect / Hang Status Select / Mention1 / Mention2 / Mention3 / Message1 / Message2 / Message3 / Mute / Overlayunlock / Ptt Start / Ptt Stop / Reconnect / Stream Ended / Stream Started / Stream User Joined / Stream User Left / Success / Undeafen / Unmute / User Join / User Leave / User Moved / Vibing Wumpus (default: Stream Started). Discord's own sound played when your game activity is shown. |
 | Play Disable Sound | Switch, on by default |
-| Disable Sound | Falling chime / Pop / Bell / Click / Rising chime (default: Falling chime) |
-| Sound volume | slider, default 40 |
+| Disable Sound | Activity End / Activity Launch / Call Calling / Call Ringing / Camera Off / Camera On / Clip Save / Deafen / Disconnect / Hang Status Select / Mention1 / Mention2 / Mention3 / Message1 / Message2 / Message3 / Mute / Overlayunlock / Ptt Start / Ptt Stop / Reconnect / Stream Ended / Stream Started / Stream User Joined / Stream User Left / Success / Undeafen / Unmute / User Join / User Leave / User Moved / Vibing Wumpus (default: Stream Ended). Discord's own sound played when your game activity is hidden. |
+| Sound volume | slider, default 40. The original plays them at 0.4 (40). |
 | Put it back as I left it | Switch, on by default. Sends the last state you chose again as Yapfast starts, as the original does (for up to three days there). Yapfast can't read whether your game is shown, so this keeps Discord and the button the same. |
 
 ## Keybinds
@@ -46,5 +46,5 @@ A button to show or hide the game you're playing, over your account, in the voic
 - The Vencord/Equicord Location setting (Next to Mute/Deafen or the Toolbox) became Where the button goes: over your account (always shown, as the original's is beside mute and deafen), in the voice panel, or in a call's controls. Yapfast has no toolbox; a menu row and key bindings cover that use.
 - BetterDiscord's Quick Toggle Item (a row in your own user popout) is a Toggle Game Activity row in your own menu; it shows only while your own menu is open on yourself.
 - BetterDiscord's one Global Hotkey is three key bindings in Settings, Keybinds (toggle, show and hide).
-- BetterDiscord's enable and disable sounds are Discord's own sound files; here they are five small sounds the plugin carries (rising and falling chime, pop, bell, click), picked per direction, with a volume. Added: Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page.
+- needs-host-API: audio.play_builtin { sound, volume } (play one of Discord's own sounds by name). BetterDiscord's enable and disable sounds are Discord's own files (stream_started and stream_ended by default, picked from Discord's list of about 100 sounds, played at 0.4). Yapfast carries none of Discord's recordings and has no call to play them for a plugin, so this plugin asks for them by that name and says once that it can't while no build answers; nothing is bundled or made up in their place. Added: Sound volume, Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page. Yapfast's selects hold at most 32 options, so the pick-list has 32 of Discord's sounds (the stream, voice, message, mention and call ones) instead of all of them.
 - BetterDiscord keeps its remembered state for three days, then reads Discord's own; with no way to read it, the remembered state is kept until you change it (Put it back as I left it, on by default, sends it again as Yapfast starts).

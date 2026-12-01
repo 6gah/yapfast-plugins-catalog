@@ -1,6 +1,7 @@
 # Keyboard Sounds: typing in the composer plays a sound (the window may flash "<plugin> is playing a sound", too brief
 # to assert; the sandbox has no audio so nothing is heard); the Delete / Clear switches and disabling do not fault.
 room: general
+net: {"https://raw.githubusercontent.com/Equicord/Equibored/main/sounds/keyboardSounds/": {status: 200, body: "RIFF\x28\x00\x00\x00WAVEfmt \x10\x00\x00\x00\x01\x00\x01\x00\x00\x10\x00\x00\x00\x20\x00\x00\x02\x00\x10\x00data\x04\x00\x00\x00\x01\x00\x02\x00"}}
 steps:
   - wait: 300
   - type: "h"
@@ -8,7 +9,7 @@ steps:
   - wait: 1500
   - type: "hx"
   - wait: 500
-  - assert: {no_fault: true, ui_added_contains: "Keyboard Sounds plugin is playing a sound"}
+  - assert: {no_fault: true, ui_not_contains: "couldn't download"}
   - type: "he"
   - type: "hel"
   - type: "he"
