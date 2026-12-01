@@ -10,7 +10,7 @@ Plays a deep boom when a 🗿 is sent in the conversation you're looking at, or 
 
 | Setting | |
 | --- | --- |
-| Volume | slider, default 80. Volume of the boom |
+| Volume | slider, default 50. Volume of the boom |
 | Trigger when unfocused | Switch, on by default. Boom even when the window is unfocused |
 | Ignore bots | Switch, on by default. Messages and reactions from bots make no boom |
 | Ignore blocked | Switch, on by default. Ignore blocked users |
@@ -39,3 +39,4 @@ Plays a deep boom when a 🗿 is sent in the conversation you're looking at, or 
 - The original's switch for playing while the window isn't focused is here, on by default as there. Its quality choice isn't: there is one sound.
 - Its Volume is a 0 to 100 slider instead of 0 to 1.
 - Ignore Blocked looks at who sent the message, and for a reaction at who reacted (the original looks at the message's author, which a reaction event doesn't name here).
+- Volume defaults to 50 like the original's 0.5.

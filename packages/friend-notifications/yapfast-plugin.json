@@ -163,6 +163,15 @@
       "description": "Seconds before the same person is told about again."
     },
     {
+      "key": "toast_seconds",
+      "type": "integer",
+      "label": "Toast time",
+      "default": 5,
+      "min": 1,
+      "max": 60,
+      "description": "Seconds a toast stays on screen."
+    },
+    {
       "key": "people",
       "type": "list",
       "label": "People",

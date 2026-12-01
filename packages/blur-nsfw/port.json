@@ -25,8 +25,8 @@
     "media"
   ],
   "icon": {
-    "glyph": "◐",
-    "colour": "#475569"
+    "symbol": "eye-off",
+    "colour": "#c9962a"
   },
   "differs": [
     "Pictures are covered with Yapfast's spoiler cover and uncovered by a click, not blurred with an amount and uncovered by hovering, so Vencord's Blur Amount and BetterDiscord's Blur Size, Blur Time and Blur When Focused have no match: a plugin can't set the cover's blur, its speed, or keep it on an opened picture.",
@@ -38,7 +38,10 @@
   "import": {
     "settings": {
       "Vencord": {
-        "ignoredChannels": "ignored"
+        "ignoredChannels": "ignored",
+        "blurAmount": {
+          "note": "impossible: pictures get Yapfast's spoiler cover, not a blur. needs-host-API: blur decoration"
+        }
       },
       "BetterDiscord": {
         "settings.blurNSFW": {
@@ -47,6 +50,19 @@
           "map": {
             "true": "nsfw"
           }
+        },
+        "blurSize": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurTime": {
+          "note": "impossible: see Vencord blurAmount"
+        },
+        "blurOnFocus": {
+          "note": "impossible: the cover lifts on a click, not on hover. needs-host-API: blur decoration"
+        },
+        "blurNSFW": {
+          "to": "where",
+          "accept": "the on/off became where pictures are covered (age-restricted channels, listed ones, everywhere)"
         }
       }
     }

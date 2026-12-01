@@ -10,9 +10,9 @@ Shows how long everyone else in your voice call has been there, since you saw th
 
 | Setting | |
 | --- | --- |
-| Format | 30d 23:00:42 / 30:23:00:42 / 30d 23h 0m 42s (default: 30d 23:00:42). How a time is written. |
-| Show seconds | Switch, on by default. Off writes the time to the minute and redraws it every few seconds. |
-| Always show the time | Switch, on by default. Off shows a clock beside each name and the time when you point at it. |
+| Format | 30:23:00:42 / 30d 23h 0m 42s (default: 30:23:00:42). How a time is written. |
+| Show seconds | Switch, off by default. Off (as the original) writes the time to the minute and redraws it every few seconds. |
+| Always show the time | Switch, off by default. Off shows a clock beside each name and the time when you point at it. |
 
 ## Permissions
 
@@ -31,3 +31,4 @@ Shows how long everyone else in your voice call has been there, since you saw th
 - Show Without Hover off draws a clock icon with the time as its tooltip beside each name, as Equicord's tooltip icon does.
 - At most 24 people are listed (the account strip takes 64 cells).
 - Added: the format select has a third choice (Equicord's colon-only 30:23:00:42), the people list uses Yapfast's own list rows with the friends' avatars.
+- Format has the original's two forms (30:23:00:42 and 30d 23h 0m 42s); an earlier version of this port had a third '30d 23:00:42' form of its own, dropped for parity (a saved 'compact' still reads as 30:23:00:42). Show seconds and Always show the time default off like Equicord's.

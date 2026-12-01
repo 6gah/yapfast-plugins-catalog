@@ -21,6 +21,7 @@ A ghost button at the foot of the server rail counts the direct messages you hav
 | Count on the button | Switch, on by default. A badge with how many DMs are waiting. |
 | Dot for questions | Switch, on by default. The button's dot lights while a waiting message has a question mark, as the original's orange ghost does. |
 | Name them in the tooltip | Switch, on by default. Up to five names; more are counted. |
+| Ghost beside each waiting DM | Switch, on by default. A small hidden-eye badge after the name of every DM or group chat that is waiting on you, in the sidebar. A question lights it in the accent. |
 
 ## Permissions
 
@@ -28,12 +29,13 @@ A ghost button at the foot of the server rail counts the direct messages you hav
 - `servers.read`: reads server details
 - `storage`: keeps its own data
 - `ui.modify`: can change Yapfast's interface
+- `channels.decorate`: uses channels.decorate
 
 ## What differs from the original
 
 - Equicord puts the ghost at the top of the server list; Yapfast draws a plugin's rail button at the rail's foot. The button goes away when nobody is waiting, as the original's ghost does, and the Show indicator switch takes it away for good.
-- Equicord also draws a small ghost beside each unanswered DM in the sidebar, orange when the message asks something. Yapfast has no mark for a sidebar DM row (needs-host-API: ui.mark_place place=dm), so the waiting DMs are listed in the dialog the button opens (name, avatar, how long ago, Open and Clear per DM, Clear all), and a question lights the button's dot instead of the DM's ghost; Show ghost icons next to DMs is not there.
+- Equicord also draws a small ghost beside each unanswered DM in the sidebar, orange when the message asks something. Here a hidden-eye badge sits after the name of each waiting DM or group chat (ui.mark_row on DM rows; the accent when the message asks something; a switch turns it off); the ghost glyph is not among Yapfast's icons. The waiting DMs are also listed in the dialog the rail button opens (name, avatar, how long ago, Open and Clear per DM, Clear all).
 - A ghost is found when its message arrives while Yapfast is running (message_create) and kept in the plugin's storage across restarts; the original reads whatever messages Discord's client has loaded. A DM nobody wrote in since Yapfast started is not counted until it gets a new message.
 - Exclude group DMs is there: a group chat's message is not counted when it is on. Never ghost these people is a picker of people by name and picture instead of a list of channel ids you copy by hand (it also keeps their group-chat messages from counting).
-- The list's dates read as "3 hours ago" instead of mm/dd/yy; the dialog is Yapfast's own list rows and buttons, not Discord's modal. Added: Unghost in a DM's and a group chat's menu, a choice of button icon (Equicord has none: the ghost glyph is not among Yapfast's icons, so the default is the hidden eye), a count badge switch, a dot switch and a names-in-the-tooltip switch. At most 200 ghosts are kept (storage), the oldest drop first.
+- The list's dates read as "3 hours ago" instead of mm/dd/yy; the dialog is Yapfast's own list rows and buttons, not Discord's modal. Added: Unghost in a DM's and a group chat's menu, a choice of button icon (Equicord has none: the default is the hidden eye), a count badge switch, a dot switch and a names-in-the-tooltip switch. At most 200 ghosts are kept (storage), the oldest drop first.
 - Timer cost: while a time limit is set and ghosts exist, one local check a minute that calls nothing on Discord.

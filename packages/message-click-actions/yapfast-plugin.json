@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.message-click-actions",
   "name": "Message Click Actions",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Click and double-click a message, with the keys you choose held, to reply, edit, react, pin, delete, quote or copy its text, raw text, link or IDs. Double-click edits your message and replies to others' by default; every other click needs keys held. Yapfast's own message keys (R, E, Delete, C, F, P, Up to edit your last) already cover the keyboard half of MessageUtilities, so this adds only the clicks. A port of Vencord's and Equicord's MessageClickActions and BetterDiscord's MessageUtilities.",
   "authors": [
     "6gah"
@@ -32,7 +32,7 @@
       "key": "double_click_action",
       "type": "select",
       "label": "On double-click (your messages)",
-      "description": "Vencord and Equicord: double-click edits your own message. Reveal All Spoilers' 'double' switch uses the same double-click. Copy raw text keeps mentions as <@id>.",
+      "description": "Vencord and Equicord: double-click edits your own message. Reveal All Spoilers' 'double' switch uses the same double-click. Copy raw text keeps <@id> mentions.",
       "default": "edit",
       "options": [
         {
@@ -93,7 +93,7 @@
       "key": "double_click_others_action",
       "type": "select",
       "label": "On double-click (others' messages)",
-      "description": "Vencord and Equicord: double-click replies to theirs. Delete removes the message at once, with no question and no undo, so pick its key with care.",
+      "description": "Vencord and Equicord: double-click replies to theirs. Delete removes the message at once, with no question and no undo, so pick its key with care. Copy raw text keeps <@id> mentions.",
       "default": "reply",
       "options": [
         {
@@ -195,7 +195,7 @@
       "key": "single_click_action",
       "type": "select",
       "label": "On a click with keys held (your messages)",
-      "description": "Off by default. The originals delete on Backspace-click; Yapfast can't see a held Backspace or Delete, so a modifier key stands in for it. Delete removes the message at once, with no question and no undo, so pick its key with care.",
+      "description": "Off by default. The originals delete on Backspace-click; Yapfast can't see a held Backspace or Delete, so a modifier key stands in for it. Delete removes the message at once, with no question and no undo, so pick its key with care. Raw text keeps <@id>.",
       "default": "none",
       "options": [
         {
@@ -297,7 +297,7 @@
       "key": "single_click_others_action",
       "type": "select",
       "label": "On a click with keys held (others' messages)",
-      "description": "Delete removes the message at once, with no question and no undo, so pick its key with care.",
+      "description": "Delete removes the message at once, with no question and no undo, so pick its key with care. Copy raw text keeps <@id> mentions.",
       "default": "none",
       "options": [
         {
@@ -408,7 +408,7 @@
       "key": "extra",
       "type": "list",
       "label": "More click actions",
-      "description": "Each row maps one click and keys to an action on messages of yours, of others, or both. The first row that fits wins, before the settings above.",
+      "description": "Each row maps one click and keys to an action on messages of yours, of others, or both. The first row that fits wins, before the settings above. Copy raw text keeps <@id> mentions.",
       "max_rows": 32,
       "fields": [
         {

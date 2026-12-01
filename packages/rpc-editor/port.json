@@ -27,8 +27,8 @@
     "presence"
   ],
   "icon": {
-    "glyph": "RE",
-    "colour": "#5865f2"
+    "symbol": "square-pen",
+    "colour": "#d4559a"
   },
   "differs": [
     "Built in already: Yapfast has custom games and a never-show list (Settings > Games), but nothing edits the type or text of an activity it publishes; this port adds only that, through the activity_pre_publish hook.",

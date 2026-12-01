@@ -21,8 +21,8 @@
     "log"
   ],
   "icon": {
-    "glyph": "VC",
-    "colour": "#22c55e"
+    "symbol": "history",
+    "colour": "#2fa66a"
   },
   "differs": [
     "Not logged: soundboard sounds and embedded activities, which Yapfast does not tell plugins about, so Log Soundboard, Log Activity, Soundboard File Type and Soundboard Volume aren't offered.",
@@ -33,5 +33,23 @@
     "Times are in this computer's time zone, as Yapfast tells it; a switch turns that off for hours from UTC of your own.",
     "Added: logging people's own mutes and deafens apart from server ones, leaving out what you do yourself, and how many entries a channel keeps."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "logSoundboard": {
+          "note": "impossible: Yapfast sends no soundboard events. needs-host-API: soundboard_play event"
+        },
+        "logActivity": {
+          "note": "impossible: Yapfast sends no embedded-activity events. needs-host-API: voice activity_start event"
+        },
+        "soundboardFileType": {
+          "note": "impossible: see logSoundboard"
+        },
+        "soundboardVolume": {
+          "note": "impossible: see logSoundboard"
+        }
+      }
+    }
+  }
 }

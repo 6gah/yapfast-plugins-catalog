@@ -15,13 +15,13 @@
     "capabilities": ["servers.manage", "servers.read", "media.read", "messages.read", "files.save", "clipboard.write", "open.app", "storage"]
   },
   "menus": [
-    { "target": "emoji", "icon": "plus", "label": "Clone Emoji", "action": "emoji" },
-    { "target": "emoji", "icon": "link", "label": "Copy Emoji Link", "action": "emoji-copy" },
-    { "target": "sticker", "icon": "link", "label": "Copy Sticker Link", "action": "sticker-copy" },
-    { "target": "sticker", "icon": "globe", "label": "Open Sticker Link", "action": "sticker-open" },
-    { "target": "sticker", "icon": "sticker", "label": "Clone Sticker", "action": "sticker" },
-    { "target": "image", "icon": "smile", "label": "Upload as Emoji", "action": "image-emoji" },
-    { "target": "image", "icon": "sticker", "label": "Upload as Sticker", "action": "image-sticker" }
+    { "target": "emoji", "icon": "plus", "label": "Clone emoji", "action": "emoji" },
+    { "target": "emoji", "icon": "link", "label": "Copy emoji link", "action": "emoji-copy" },
+    { "target": "sticker", "icon": "link", "label": "Copy sticker link", "action": "sticker-copy" },
+    { "target": "sticker", "icon": "globe", "label": "Open sticker link", "action": "sticker-open" },
+    { "target": "sticker", "icon": "sticker", "label": "Clone sticker", "action": "sticker" },
+    { "target": "image", "icon": "smile", "label": "Upload as emoji", "action": "image-emoji" },
+    { "target": "image", "icon": "sticker", "label": "Upload as sticker", "action": "image-sticker" }
   ],
   "settings": [
     { "key": "links", "type": "bool", "label": "Copy and open buttons in the clone dialog", "default": true },

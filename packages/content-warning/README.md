@@ -15,7 +15,7 @@ Allows you to specify certain trigger words that will be covered by default. Cli
 | Whole words only | Switch, off by default. Off, a word is covered inside longer words too, as the original does. |
 | Match case | Switch, off by default |
 | What is covered | Only the trigger words / The whole message's text (default: Only the trigger words). Covered text shows when you click it. |
-| Line under the message | Content warning / Content warning, naming the words / None (default: Content warning) |
+| Line under the message | Content warning / Warning with the words / None (default: Content warning). Warning with the words names the matched words in the notice. |
 | Cover its pictures too | Switch, on by default. A message with a trigger word has its pictures blurred until clicked. |
 | Cover your own messages too | Switch, on by default |
 

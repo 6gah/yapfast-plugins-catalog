@@ -15,7 +15,7 @@
   "menus": [
     { "target": "user", "label": "Go to their voice channel", "icon": "volume", "action": "goto" },
     { "target": "channel", "label": "Ignore in User Voice Show", "icon": "eye-off", "action": "ignore_channel",
-      "when": { "setting": { "setting": "ignore_menus", "is": true } } },
+      "when": { "voice": true, "setting": { "setting": "ignore_menus", "is": true } } },
     { "target": "server", "label": "Ignore in User Voice Show", "icon": "eye-off", "action": "ignore_server",
       "when": { "setting": { "setting": "ignore_menus", "is": true } } }
   ],
@@ -51,7 +51,7 @@
       "when": { "show": { "setting": "show_time", "is": true } } },
     { "key": "time_unknown", "type": "bool", "label": "Count people who were already there", "description": "People already in a channel when the plugin first looked have no join time. This counts them from that first look and says \"at least\".", "default": false,
       "when": { "show": { "setting": "show_time", "is": true } } },
-    { "key": "ignore_menus", "type": "bool", "label": "Ignore options on menus", "description": "Adds Ignore in User Voice Show to the menus of voice channels and servers. It adds or takes off the list below.", "default": true },
+    { "key": "ignore_menus", "type": "bool", "label": "Ignore options on menus", "description": "Adds Ignore in User Voice Show to the menus of voice channels and servers. It adds or takes off the list below.", "default": false },
     { "key": "refresh", "type": "select", "label": "How often to look", "description": "Yapfast has no event for other people joining or leaving a voice channel, so the sidebar's voice lists are read again at this pace, and when a call or a conversation changes.", "default": "20",
       "options": [{ "value": "10", "label": "Every 10 seconds" }, { "value": "20", "label": "Every 20 seconds" }, { "value": "30", "label": "Every 30 seconds" }, { "value": "60", "label": "Every minute" }, { "value": "120", "label": "Every 2 minutes" }] }
   ]

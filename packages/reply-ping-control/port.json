@@ -33,8 +33,8 @@
     "mentions"
   ],
   "icon": {
-    "glyph": "@",
-    "colour": "#0891b2"
+    "symbol": "reply",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Yapfast already has the global switch: Settings > Messages 'Mention people you reply to' (reply_ping, default on) and the reply bar's @ On/Off for one reply. So this port has no 'always ping' / 'never ping' master switch of its own except 'Replies to everyone not listed', which defaults to Keep (Yapfast's own switch decides). It adds only the lists: people, roles, bots, your own messages, and where it works.",
@@ -58,6 +58,32 @@
         "ReplyPingControl"
       ]
     },
-    "settings": {}
+    "settings": {
+      "Vencord": {
+        "userList": {
+          "note": "page: Never ping / Always ping these people, picked by name"
+        },
+        "roleList": {
+          "note": "page: the role lists, picked by name"
+        },
+        "shouldPingListed": {
+          "note": "mapped: two lists (never, always) plus others (replies to everyone not listed)"
+        },
+        "inverseShiftReply": {
+          "note": "built in: Yapfast has no shift-click Reply; the reply bar's @ switch flips one reply"
+        }
+      },
+      "Equicord": {
+        "alwaysPingOnReply": {
+          "note": "impossible: forcing a ping on an incoming reply needs a hook that can add mentions; notification_pre_show can only keep a notification back. needs-host-API: message_pre_show hook with mentions"
+        },
+        "replyPingWhitelist": {
+          "note": "impossible: see alwaysPingOnReply"
+        },
+        "replyPingBlacklist": {
+          "note": "page: Don't notify me of their replies (people picked by name)"
+        }
+      }
+    }
   }
 }

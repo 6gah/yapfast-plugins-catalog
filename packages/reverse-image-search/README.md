@@ -12,9 +12,9 @@ A Search row on a picture's, a sticker's, a person's avatar's and a server's men
 | --- | --- |
 | What the Search row does | Pick from a list / Open every engine / Open Google Lens / Open Yandex / Open SauceNAO / Open IQDB / Open Bing / Open TinEye / Open ImgOps / Open Google Images / Open Baidu / Open Sogou / Open KarmaDecay / Open trace.moe / Open ascii2d (default: Pick from a list). Show the engines that are on to pick from, open every engine that is on, or go straight to one. |
 | Offer All in the list | Switch, on by default. Opens every engine that is on at once, each in its own tab, as Vencord's All does. |
-| User Avatars | Switch, on by default. Search Avatar on a person's menu, as ImageUtilities' switch. |
-| Server Icons | Switch, on by default. Search Server Icon on a server's menu. |
-| Custom Emojis | Switch, on by default. Search Emoji on a custom emoji's menu. |
+| User Avatars | Switch, on by default. Search avatar on a person's menu, as ImageUtilities' switch. |
+| Server Icons | Switch, on by default. Search server icon on a server's menu. |
+| Custom Emojis | Switch, on by default. Search emoji on a custom emoji's menu. |
 | Google | Switch, on by default. Google Lens. |
 | Yandex | Switch, on by default |
 | SauceNAO | Switch, on by default. Finds the source of anime art, manga and illustrations. |

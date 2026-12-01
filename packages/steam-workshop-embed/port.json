@@ -17,8 +17,8 @@
     "links"
   ],
   "icon": {
-    "glyph": "SW",
-    "colour": "#1b6a9c"
+    "symbol": "gamepad",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The original asks its author's web service (doggybootsy.com) for an embed of each item and pushes it into the message's embeds, and its one setting is that service's address. Here the item's own public page on steamcommunity.com is read instead, so no third party hears which items you look at; the address setting is not kept, since Yapfast only talks to the hosts the manifest names (steamcommunity.com, and images.steamusercontent.com for the pictures, which you confirm when you install).",

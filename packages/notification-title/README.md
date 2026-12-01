@@ -10,7 +10,7 @@ Makes desktop notifications more informative: the title says who wrote, who they
 
 | Setting | |
 | --- | --- |
-| Title layout | Name, then the place on a second line / Name and the place on one line (default: Name, then the place on a second line). Two lines puts the place under the name, as the original does. One line keeps the title short for notifications that cut off. |
+| Title layout | Name, then place below / Name and the place on one line (default: Name, then place below). Two lines puts the place under the name, as the original does. One line keeps the title short for notifications that cut off. |
 | Say where it was sent | Switch, on by default. The channel in a server, and the server's name. Direct messages have no place. |
 | Include the server's name | Switch, on by default. Off shows only the channel. |
 | Say who a reply answers | Switch, on by default. A reply's title reads "Ann replied to Bob" instead of only the author. Only for the conversation that is open; a notification from another one keeps just the author. |

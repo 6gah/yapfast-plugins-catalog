@@ -17,13 +17,13 @@ Translates the messages you read into your language, under each message, as they
 | Skip messages that are not worth translating | Switch, on by default. Links alone, emoji, single letters, slang like lol and tbh, repeated letters and the like. |
 | Longest message translated | integer, default 1500. Characters. Longer messages are left as they are. DeepL's keyless service takes 1500. |
 | Most requests a minute | integer, default 20. Messages wait their turn once this many were sent in the last minute. |
-| Service | Google Translate / DeepL (keyless, as the DeepL app) / DeepL API — key required (default: Google Translate) |
+| Service | Google Translate / DeepL (no key) / DeepL API (key) (default: Google Translate). DeepL (no key) works like the DeepL app and needs no key. DeepL API (key) needs a key. |
 | DeepL API key | string. From deepl.com/your-account. A key ending in :fx is the free API's. |
 | Minimum confidence to show a translation (percent) | slider, default 80. Google Translate says how sure it is of the language it detected; a translation it is less sure of is left out. |
 | Language to translate into | string, default en |
 | Languages listed below | Are not translated / Are the only ones translated (default: Are not translated). Skip: messages in these languages are left alone. Only: just messages in these languages are translated. |
 | Say which language it was translated from | Switch, on by default. A small line under the translation. |
-| Under the message | The translation / The translation, then the original (default: The translation) |
+| Under the message | The translation / Translation, original (default: The translation). Translation, original shows the translation first, then the original. |
 
 ## Permissions
 

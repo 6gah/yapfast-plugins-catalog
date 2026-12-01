@@ -37,13 +37,13 @@
     {
       "target": "user",
       "icon": "volume",
-      "label": "Set User Volume",
+      "label": "Set user volume",
       "action": "user"
     },
     {
       "target": "user",
       "icon": "headphones",
-      "label": "Set Stream Volume",
+      "label": "Set stream volume",
       "action": "stream"
     }
   ]

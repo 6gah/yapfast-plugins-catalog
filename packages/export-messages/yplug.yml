@@ -1,8 +1,8 @@
-# Export Messages: the message menu row and /export-messages ask the host for the message(s) and then save a file
+# Export messages: the message menu row and /export-messages ask the host for the message(s) and then save a file
 # (name and text go to files.save, which yplug drops: file dialogs are not in the sandbox).
 room: general
 steps:
-  - menu: {target: message, of: last-other, row: "Export Message"}
+  - menu: {target: message, of: last-other, row: "Export message"}
   - wait: 400
   - assert: {no_fault: true}
   - command: {name: export-messages, options: {count: "20"}}
@@ -10,7 +10,7 @@ steps:
   - setting: {key: format, value: json}
   - setting: {key: ids, value: true}
   - setting: {key: attachments, value: false}
-  - menu: {target: message, of: own, row: "Export Message"}
+  - menu: {target: message, of: own, row: "Export message"}
   - wait: 400
   - setting: {key: format, value: markdown}
   - disable

@@ -16,8 +16,8 @@
     "mentions"
   ],
   "icon": {
-    "glyph": "!@",
-    "colour": "#ef4444"
+    "symbol": "at-sign",
+    "colour": "#e0553f"
   },
   "differs": [
     "Yapfast already sends a desktop notification for DMs and mentions, with the author and the message's words, while Yapfast isn't in front (Settings > Notifications, crates/yapfast-iced/src/settings/pages/notifications.rs; a click opens the conversation, 'Show what messages say' turns the words off), so this port draws no system notification and shows its card only while you're in Yapfast. It adds only what Yapfast lacks: the in-app card (the original's look), the friends-in-servers option and the per-card rules below. 'Also while Yapfast isn't in front' shows the card then too.",

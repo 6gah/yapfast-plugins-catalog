@@ -27,7 +27,7 @@ steps:
   - assert: {ui_contains: "second words", ui_not_contains: "<@"}
   - assert: {ui_not_contains: "<:wave"}
   - key: escape
-  - menu: {target: message, of: last-other, row: Blacklist User}
+  - menu: {target: message, of: last-other, row: Blacklist user}
   - wait: 300
   - assert: {no_fault: true, ui_added_contains: "Put the user on the blacklist"}
   # Bob is blacklisted: his next deleted message is not logged.
@@ -54,12 +54,12 @@ steps:
   - wait: 500
   - assert: {ui_not_contains: "bob after blacklist"}
   - key: escape
-  - menu: {target: message, of: last-other, row: Open Logs For User}
+  - menu: {target: message, of: last-other, row: Open logs for user}
   - wait: 400
   - assert: {ui_not_contains: "<@", ui_contains: "second words"}
   - assert: {ui_not_contains: "user:discord"}
   - key: escape
-  - menu: {target: channel, row: Blacklist Channel}
+  - menu: {target: channel, row: Blacklist channel}
   - wait: 300
   - assert: {ui_added_contains: "Put the channel on the blacklist"}
   # the channel is blacklisted: nobody's deleted message there is logged any more.

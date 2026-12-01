@@ -18,8 +18,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "DC",
-    "colour": "#4f46e5"
+    "symbol": "copy-plus",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Checked against Yapfast's own features (a category's menu: Mark as read, Mute category, Notification settings, Edit category, Delete category, Create category): there is no duplicate or clone row, so the whole plugin is ported.",

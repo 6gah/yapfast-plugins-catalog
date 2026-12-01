@@ -15,8 +15,8 @@
   "menus": [{ "target": "message", "label": "Quick Mention", "icon": "at", "action": "mention" }],
   "settings": [
     { "key": "button", "type": "bool", "label": "Show the hover bar button", "default": true },
-    { "key": "format", "type": "select", "label": "Insert", "default": "mention",
-      "options": [{ "value": "mention", "label": "A mention (pings them)" }, { "value": "name", "label": "Their name as plain text" }, { "value": "quote", "label": "A mention and a quote of the message" }] },
+    { "key": "format", "type": "select", "label": "Insert", "description": "Mention and quote writes a mention of the author and a quote of the message.", "default": "mention",
+      "options": [{ "value": "mention", "label": "A mention (pings them)" }, { "value": "name", "label": "Their name as plain text" }, { "value": "quote", "label": "Mention and quote" }] },
     { "key": "reply", "type": "bool", "label": "Also start a reply to the message", "default": false },
     { "key": "space", "type": "bool", "label": "Add a space after it", "default": true },
     { "key": "skip_self", "type": "bool", "label": "Do nothing on your own messages", "default": true }

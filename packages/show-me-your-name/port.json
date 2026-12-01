@@ -5,26 +5,46 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/showMeYourName",
       "license": "GPL-3.0-or-later",
-      "authors": ["Rini", "TheKodeToad", "rae"]
+      "authors": [
+        "Rini",
+        "TheKodeToad",
+        "rae"
+      ]
     },
     {
       "name": "ShowMeYourName",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/showMeYourName",
       "license": "GPL-3.0-or-later",
-      "authors": ["Etorix", "Rini", "TheKodeToad", "sadan", "prism", "penguinwokrs"]
+      "authors": [
+        "Etorix",
+        "Rini",
+        "TheKodeToad",
+        "sadan",
+        "prism",
+        "penguinwokrs"
+      ]
     },
     {
       "name": "ShowMeYourName",
       "mod": "BetterDiscord",
       "url": "https://betterdiscord.app/plugin/ShowMeYourName",
       "license": "see the original",
-      "authors": ["KingGamingYT"]
+      "authors": [
+        "KingGamingYT"
+      ]
     }
   ],
   "category": "Appearance",
-  "tags": ["names", "nicknames", "usernames"],
-  "icon": { "glyph": "@", "colour": "#3b82a0" },
+  "tags": [
+    "names",
+    "nicknames",
+    "usernames"
+  ],
+  "icon": {
+    "symbol": "user",
+    "colour": "#d4559a"
+  },
   "differs": [
     "One name, drawn the way Yapfast draws any name. The originals draw the first name in the person's role colour and the others after it in the muted ink, each name in its own colour (Equicord's five name colour settings, with Role, Role+15 and the like), font and Nitro display name effect, glowing or animated. A plugin's answer is one plain line in one colour, so the names follow each other in Yapfast's own name ink, the brackets and the @ still in place: the colour settings, Ignore fonts, Ignore effects, Animate effects, Always animate effects and Gradient glow aren't here (needs-host-API: identity.display_name_parts, a name made of runs that each take a tone or colour).",
     "Equicord shows the whole format in messages, replies and mentions and only the first name in the typing strip, the member list, voice, profiles and reactions. Yapfast takes one name per person and server, so every place you switch on shows the whole format (needs-host-API: identity.names_per_place, a different name in each place).",
@@ -42,5 +62,108 @@
     "Yapfast asks once per person and server and keeps the answer for five minutes: a changed setting asks everyone again at once.",
     "It reads the member list at most once per 25 questions and asks about one person once, and only when an author's username isn't known; these stay inside the app. Tell nicknames from display names is the only setting that asks Discord."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "mode": {
+          "to": "format",
+          "map": {
+            "user-nick": "user_nick",
+            "nick-user": "nick_user",
+            "user": "user",
+            "nick": "nick"
+          },
+          "accept": "the default format is Equicord's (everything); Vencord's four modes are options"
+        },
+        "friendNicknames": {
+          "note": "mapped: friend_only_dms (on = Vencord's 'only in direct messages'; off = {friend} wherever Yapfast gives it)"
+        },
+        "displayNames": {
+          "note": "dropped: Yapfast gives one name per person (nickname else display name), so a format with {display} instead of {username} is the same switch"
+        },
+        "inReplies": {
+          "note": "impossible: Yapfast says nothing about a reply preview. needs-host-API: reply preview name slot"
+        }
+      },
+      "Equicord": {
+        "replies": {
+          "note": "impossible: see Vencord inReplies"
+        },
+        "typingIndicator": "typing",
+        "profilePopout": "profiles",
+        "voiceChannels": "voice",
+        "searchAutocomplete": {
+          "note": "impossible: no name slot in search suggestions. needs-host-API: search suggestion names"
+        },
+        "reactions": {
+          "note": "impossible: no name slot in the reactors list. needs-host-API: reactors list names"
+        },
+        "styleDirectMessagesList": {
+          "note": "impossible: a plugin gives one name, not styled parts; Yapfast draws it. needs-host-API: styled name parts"
+        },
+        "styleDirectMessagesMessages": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleFriendsList": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "styleActiveNow": {
+          "note": "impossible: see styleDirectMessagesList"
+        },
+        "discriminators": {
+          "note": "impossible: Yapfast sends no discriminator. needs-host-API: discriminator on people"
+        },
+        "hideDefaultAtSign": {
+          "note": "mapped: the formats without @ (user_nick, nick_user) and the template"
+        },
+        "truncateAllNamesWithStreamerMode": {
+          "to": "streamer",
+          "map": {
+            "True": "all",
+            "False": "usernames"
+          },
+          "accept": "a plugin cannot read streamer mode (needs-host-API: streamer mode state), so the cut is a switch of its own that defaults off"
+        },
+        "ignoreFonts": {
+          "note": "impossible: one plain name per person. needs-host-API: styled name parts"
+        },
+        "ignoreEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "animateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "alwaysAnimateEffects": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "gradientGlow": {
+          "note": "impossible: see ignoreFonts"
+        },
+        "nameSeparator": {
+          "note": "mapped: separator (a list) + separator_text (my own)"
+        },
+        "friendNameOnlyInDirectMessages": "friend_only_dms",
+        "customNameOnlyInDirectMessages": "custom_only_dms",
+        "includedNames": {
+          "note": "mapped: format (ready-made lists) + template (my own, Equicord's placeholders)"
+        },
+        "customNameColor": {
+          "note": "impossible: Yapfast draws the one name in its own colour. needs-host-API: name colour per part"
+        },
+        "friendNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "nicknameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "displayNameColor": {
+          "note": "impossible: see customNameColor"
+        },
+        "usernameColor": {
+          "note": "impossible: see customNameColor"
+        }
+      }
+    }
+  }
 }

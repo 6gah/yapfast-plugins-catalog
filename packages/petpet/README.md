@@ -22,7 +22,7 @@ Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture lin
 | Background | See-through / A colour (default: See-through). See-through is how Vencord's GIFs are. |
 | Background colour | color, default #2b2d31 |
 | Whose picture | heading |
-| With no user or link | Say no picture was given / Pet my own avatar / Pet the last picture in the chat (default: Say no picture was given). Vencord answers "No Image specified!". |
+| With no user or link | Say no picture was given / Pet my own avatar / Last picture in chat (default: Say no picture was given). Vencord answers "No Image specified!". |
 | Menu row on pictures | Switch, on by default. Petpet this picture, in a picture's right-click menu: Yapfast has no attachment option for a command. |
 | Menu row on people | Switch, on by default. Petpet their avatar, in a person's menu. |
 | When it is made | heading |

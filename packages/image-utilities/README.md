@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Adds what Yapfast's picture menu doesn't have: a View row on stickers and Copy Link, Open Link, View and Save As rows on custom emoji, and an Image Details and Gallery row on pictures that opens a window with the picture's details, a gallery through the conversation's pictures and a zoom. Yapfast already copies, opens and saves a message's pictures itself. Heads up: saving and viewing read the picture through Yapfast, which hands a plugin 768 KiB at most, so bigger pictures can be copied and opened but not saved here. A port of BetterDiscord's ImageUtilities, trimmed to what Yapfast doesn't do itself.
+Adds what Yapfast's picture menu doesn't have: a View row on stickers and Copy link, Open link, View and Save as rows on custom emoji, and an Image details and gallery row on pictures that opens a window with the picture's details, a gallery through the conversation's pictures and a zoom. Yapfast already copies, opens and saves a message's pictures itself. Heads up: saving and viewing read the picture through Yapfast, which hands a plugin 768 KiB at most, so bigger pictures can be copied and opened but not saved here. A port of BetterDiscord's ImageUtilities, trimmed to what Yapfast doesn't do itself.
 
 **Port of** [ImageUtilities](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/ImageUtilities) (BetterDiscord, by DevilBro, GPL-3.0). Re-implemented from the original's behaviour; no code of it is used.
 
@@ -12,9 +12,9 @@ Adds what Yapfast's picture menu doesn't have: a View row on stickers and Copy L
 | --- | --- |
 | Blur NSFW media | Switch, off by default. Covers pictures posted in age-restricted channels until you click them. Blur NSFW does the same with more choices. |
 | Say what happened | Switch, on by default. A short note when a link is copied, a picture is saved or something goes wrong. |
-| Image details and gallery | Switch, on by default. A row on a picture's menu that opens the picture in a window with its details and a gallery through the conversation's pictures. Clicking a picture still opens Yapfast's own viewer, with its Save, Copy Link and Open Link. |
-| Stickers | Switch, on by default. View Sticker on a sticker's menu. Yapfast's own sticker menu already has Copy Link, Open Link and Save Image. |
-| Custom Emojis/Emotes | Switch, on by default. Copy Emoji Link, Open Emoji Link, View Emoji and Save Emoji As on a custom emoji's menu (right-click a reaction). Yapfast's reaction menu has no rows for emoji pictures. |
+| Image details and gallery | Switch, on by default. A row on a picture's menu that opens the picture in a window with its details and a gallery through the conversation's pictures. Clicking a picture still opens Yapfast's own viewer, with its Save, Copy link and Open link. |
+| Stickers | Switch, on by default. View sticker on a sticker's menu. Yapfast's own sticker menu already has Copy link, Open link and Save Image. |
+| Custom Emojis/Emotes | Switch, on by default. Copy emoji link, Open emoji link, View emoji and Save emoji as on a custom emoji's menu (right-click a reaction). Yapfast's reaction menu has no rows for emoji pictures. |
 | Image details | Switch, on by default. Under the picture in the window: its name, address, size in pixels and bytes, and which one of the gallery it is. |
 | Gallery mode | Switch, on by default. Previous and next buttons in the window to go through the pictures of the conversation. |
 | Messages the gallery looks through | 25 / 50 / 100 / 200 / 500 (default: 100). How many of the conversation's latest messages are searched for pictures when the window opens. Outside the open conversation Discord answers at most 100. |

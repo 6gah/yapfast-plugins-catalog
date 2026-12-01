@@ -12,9 +12,10 @@
   "limits": { "memory_pages": 64 },
   "activation": { "on": ["identity", "menu"] },
   "permissions": { "capabilities": ["people.read", "storage"] },
-  "menus": [{ "target": "user", "icon": "pencil", "label": "Local User Settings", "action": "edit" }],
+  "menus": [{ "target": "user", "icon": "pencil", "label": "Local user settings", "action": "edit" }],
   "settings": [
     { "key": "servers", "type": "bool", "label": "Color in servers", "description": "If names, colors and pictures should be changed within servers. Off, only in DMs and on their profile.", "default": true },
+    { "key": "dms", "type": "bool", "label": "Color in direct messages", "description": "If names, colors and pictures should be changed in DMs and group DMs. Off, only in servers.", "default": true },
     { "key": "in_messages", "type": "bool", "label": "Messages", "description": "Change users in the author line of messages.", "default": true },
     { "key": "in_mentions", "type": "bool", "label": "Mentions", "description": "Change users when they are mentioned in a message.", "default": true },
     { "key": "in_members", "type": "bool", "label": "Member list", "description": "Change users in the member list.", "default": true },

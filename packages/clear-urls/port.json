@@ -46,8 +46,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "✂",
-    "colour": "#2f9e8f"
+    "symbol": "shield",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The rule list (ClearURLs' data.min.json, 205 sites, snapshot of 2026-11-29) is carried inside the plugin and not downloaded when the plugin starts, as Vencord and LinkCleaner do. It updates with the plugin.",

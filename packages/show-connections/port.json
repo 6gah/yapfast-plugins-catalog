@@ -35,8 +35,8 @@
     "friends"
   ],
   "icon": {
-    "glyph": "@",
-    "colour": "#5865f2"
+    "symbol": "link",
+    "colour": "#e08a3c"
   },
   "differs": [
     "The accounts are a section of the profile, titled Connections, drawn for the person whose profile opened: on the profile card and the profile beside a DM (Vencord's popout and sidebar). Yapfast has no slot inside the card's header, so it sits after Yapfast's own sections.",
@@ -49,7 +49,8 @@
     "needs-host-API: people.profile connection metadata (BetterDiscord's 'member since' line from each account's created date): Yapfast's profile answer gives only kind, name, verified and url.",
     "An Xbox account with no address opens its xbox.com page, as Equicord does; GitHub organisations are kept in one list of at most 64 accounts.",
     "Added: the logo size, the layout (logos or list), the order, at most N accounts with +N, naming the service on hover, verified marks on or off, opening or copying on a press, a services list that shows only the listed or all but them (BetterDiscord's per-service switches), GitHub organisations (Equicord) as GitHub logos that open them, cached for the same minutes, and a surface choice (card, DM panel, full profile).",
-    "Removed from the first port: the 'On the full profile' setting and its read choice, which drew a second Connections row where Yapfast already has one."
+    "Removed from the first port: the 'On the full profile' setting and its read choice, which drew a second Connections row where Yapfast already has one.",
+    "Space between logos defaults to Compact like Vencord's."
   ],
   "status": "ported",
   "import": {
@@ -78,10 +79,24 @@
           }
         },
         "showGithubOrgs": "show_github_orgs",
-        "showOnModal": "show_modal"
+        "showOnModal": {
+          "note": "built in: Yapfast's full profile lists connections already (profile/body.rs)"
+        }
       },
       "BetterDiscord": {
-        "general.showVerifiedBadge": "show_verified"
+        "general.showVerifiedBadge": "show_verified",
+        "general.useColoredIcons": {
+          "note": "dropped: the logos ship as light and dark single-colour marks (Simple Icons, CC0); no coloured set"
+        },
+        "general.useColoredTooltips": {
+          "note": "built in: tooltips take the theme's colours"
+        },
+        "general.showDetails": {
+          "note": "impossible: needs-host-API: people.profile connection metadata"
+        },
+        "general.openWebpage": {
+          "note": "mapped: click (open or copy)"
+        }
       }
     }
   }

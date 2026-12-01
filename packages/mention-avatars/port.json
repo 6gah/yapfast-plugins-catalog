@@ -18,8 +18,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "@",
-    "colour": "#5865f2"
+    "symbol": "at-sign",
+    "colour": "#d4559a"
   },
   "differs": [
     "A person's picture is whatever Yapfast knows of them (people.get: friends, the open member list, the people who write, you), so a mention of someone it has never seen gets no avatar, or Discord's default one if you choose that.",
@@ -29,5 +29,14 @@
     "Who is mentioned is read from the message's raw text (`<@id>`), not guessed from names, so two people with one name each get their own picture.",
     "Added: the avatar before or after the name, Discord's default avatar for people Yapfast has no picture of, the name on hover, and leaving out your own, bots' or mentions in your own messages. The settings are grouped under The avatar and Whose mentions."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "showAtSymbol": {
+          "note": "impossible: the @ is Yapfast's mention text. needs-host-API: replace-text decoration"
+        }
+      }
+    }
+  }
 }

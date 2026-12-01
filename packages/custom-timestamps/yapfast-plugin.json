@@ -15,11 +15,11 @@
     {"key": "preset", "type": "select", "label": "Start from", "description": "A ready-made set of patterns. The patterns below, when filled in, win over it.", "default": "yapfast",
       "options": [
         {"value": "yapfast", "label": "Yapfast's own times"},
-        {"value": "equicord", "label": "Equicord's own: Today at 14:30:05, Sat 29.11.2026 14:30:05"},
-        {"value": "calendar12", "label": "Today at 2:30 PM, Yesterday at 2:30 PM"},
-        {"value": "calendar24", "label": "Today at 14:30, Yesterday at 14:30"},
+        {"value": "equicord", "label": "Equicord's default"},
+        {"value": "calendar12", "label": "Today at 2:30 PM"},
+        {"value": "calendar24", "label": "Today at 14:30"},
         {"value": "iso", "label": "2026-11-29 14:30 on every day"},
-        {"value": "weekday", "label": "14:30, Yesterday 14:30, Sat 14:30, 29 Nov 2026 14:30"}
+        {"value": "weekday", "label": "Short, by age"}
       ]},
     {"key": "every_day", "type": "string", "label": "One pattern for every day", "description": "Used for any day below that is left empty. Words go in [brackets]. Tokens: YYYY YY MMMM MMM MM M Do DD D dddd ddd HH H hh h mm m ss s A a (moment.js).", "default": "", "max_length": 64},
     {"key": "same_day", "type": "string", "label": "Today", "description": "Messages sent today, for example [Today at] h:mm A", "default": "", "max_length": 64},

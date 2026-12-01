@@ -21,8 +21,8 @@ steps:
   - open: general
   - wait: 800
   - assert: {ui_contains: "  M\n", ui_not_contains: "  W\n"}
-  # the Set Avatar row opens the Custom Avatar window
-  - menu: {target: user, of: Marcus, row: "Set Avatar"}
+  # the Set avatar row opens the Custom Avatar window
+  - menu: {target: user, of: Marcus, row: "Set avatar"}
   - wait: 500
   - assert: {ui_contains: "ENTER PNG/GIF URL"}
   - key: escape

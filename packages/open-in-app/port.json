@@ -26,8 +26,8 @@
     "links"
   ],
   "icon": {
-    "glyph": "↗",
-    "colour": "#1db954"
+    "symbol": "external-link",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Vencord opens the app directly; Yapfast always shows its leaving dialog, and the plugin's offer is a button there beside Visit site.",

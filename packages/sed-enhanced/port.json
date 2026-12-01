@@ -18,8 +18,8 @@
     "editing"
   ],
   "icon": {
-    "glyph": "s/",
-    "colour": "#d1572f"
+    "symbol": "pencil",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Your recent messages are remembered from the events the plugin sees and one page of history when a conversation opens, because a send hook has 25 ms; a message older than that page can't be edited this way.",

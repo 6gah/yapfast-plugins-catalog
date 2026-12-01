@@ -18,8 +18,8 @@
     "risky"
   ],
   "icon": {
-    "glyph": "⏰",
-    "colour": "#d9822b"
+    "symbol": "calendar",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Scheduling is the calendar button beside the message box (the original's Schedule Message form: Delay in minutes or Specific Time in UTC, with its error line) or a /schedule command, with a delay, a UTC time, or a UTC date and time. /scheduled opens the Scheduled Messages list (each message with a red Remove, Clear All, Close, and the empty state); /unschedule is still the typed way to cancel one. The button is the original's calendar, but it isn't green while scheduling is on: there is no schedule mode, the form is one message. A card, and the form's \"Scheduling for\" line, name the kind of conversation (a channel or a direct message), not its name: a plugin can't read a channel's name without reading servers.",
@@ -31,5 +31,17 @@
   "notes": [
     "RISK: this sends messages as you while you are not at the keyboard. Discord's rules treat automated sending of that kind as a reason to act against an account, and the plugin asks for messages.send.background because of it. Yapfast keeps its own limit of five sends in ten seconds. Use it at your own discretion."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "checkIntervalSeconds": {
+          "note": "not needed: a timer fires at each message's time"
+        },
+        "showPhantomMessages": {
+          "note": "impossible: a plugin can't put a row in the timeline. needs-host-API: inject a message row"
+        }
+      }
+    }
+  }
 }

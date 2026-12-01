@@ -14,7 +14,7 @@
   "permissions": { "capabilities": ["clipboard.write", "people.read", "servers.read"] },
   "menus": [
     { "target": "user", "icon": "palette", "label": "Copy Profile Colors", "action": "main" },
-    { "target": "user", "icon": "palette", "label": "Copy Server Profile Colors", "action": "server", "when": { "dm": false } }
+    { "target": "user", "icon": "palette", "label": "Copy server profile colors", "action": "server", "when": { "dm": false } }
   ],
   "settings": [
     { "key": "format", "type": "select", "label": "Copy them as", "description": "Equicord's form is Primary-color #…, Secondary-Color #…, as the original copies them.", "default": "equicord",

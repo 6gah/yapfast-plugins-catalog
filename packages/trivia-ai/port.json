@@ -17,8 +17,8 @@
     "network"
   ],
   "icon": {
-    "glyph": "AI",
-    "colour": "#7b5cd6"
+    "symbol": "sparkles",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Yapfast lets a plugin reach only the hosts its manifest lists, so the original's free-form endpoint is a list of OpenAI-compatible services (OpenRouter, OpenAI, Groq, Google Gemini, Mistral, DeepSeek, Together). A service that isn't listed, or one on your own computer, can't be used.",
@@ -32,5 +32,21 @@
   "notes": [
     "PRIVACY: the text of the message, and of any earlier messages you ask to send as context, is sent to the AI service you pick, with your API key. Don't use it on messages you wouldn't share with that service."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "supportImages": {
+          "note": "dropped: pictures aren't sent to the model; leftover (media.get + base64 to the provider)"
+        },
+        "sendImagesAsBase64": {
+          "note": "dropped: see supportImages"
+        },
+        "mode": {
+          "to": "mode",
+          "accept": "Clyde (Discord's bot persona) has no meaning here; reply, draft or a dialog"
+        }
+      }
+    }
+  }
 }

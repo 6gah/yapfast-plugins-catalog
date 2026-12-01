@@ -20,8 +20,8 @@
     "automation"
   ],
   "icon": {
-    "glyph": "IS",
-    "colour": "#7c3aed"
+    "symbol": "screen-share",
+    "colour": "#2fa66a"
   },
   "differs": [
     "The original starts Discord's own stream with a source you pick in its settings (a screen, a window, or a camera or capture card). Here 'What to share' picks screen, window or camera and 'Name to look for' picks which by part of its title or name; 'Include audio' is All, the window's program, or none. On Wayland the system's own dialog still opens each time a share starts, whatever is named. 'The one you picked last' leaves it to Yapfast's Go Live menu.",
@@ -43,12 +43,20 @@
     },
     "settings": {
       "Equicord": {
-        "includeVideoDevices": "include_video_devices",
-        "autoMute": "auto_mute",
-        "autoDeafen": "auto_deafen",
+        "includeVideoDevices": {
+          "note": "mapped: source_kind = camera (What to share)"
+        },
+        "autoMute": {
+          "note": "impossible: no call mutes your own microphone. needs-host-API: voice.set_self_mute"
+        },
+        "autoDeafen": {
+          "note": "impossible: needs-host-API: voice.set_self_deafen"
+        },
         "instantScreenshare": "instant_screenshare",
         "keybindScreenshare": "keybind_screenshare",
-        "focusDiscord": "focus_discord"
+        "focusDiscord": {
+          "note": "impossible: a plugin can't read whether Yapfast is focused at a keybind. needs-host-API: app focus in keybind input"
+        }
       }
     }
   }

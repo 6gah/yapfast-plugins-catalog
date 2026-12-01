@@ -18,8 +18,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "☺",
-    "colour": "#e0a526"
+    "symbol": "smile",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Vencord's row is on the emoji picker's menu, which Yapfast doesn't give plugins; this one is on a reaction's right-click and on a message's menu, which lists the emoji in the message's text.",

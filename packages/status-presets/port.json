@@ -25,8 +25,8 @@
     "profile"
   ],
   "icon": {
-    "glyph": "☆",
-    "colour": "#3b82a0"
+    "symbol": "star",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Discord's own status editor can't be extended by a plugin, so presets are set with /status and from rows on the plugin's page in settings, each its emoji and status text as the original's submenu shows them. Yapfast has no slot over the account yet.",

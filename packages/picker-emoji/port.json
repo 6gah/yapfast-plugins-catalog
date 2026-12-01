@@ -49,8 +49,8 @@
     "favourites"
   ],
   "icon": {
-    "glyph": "😀",
-    "colour": "#f59e0b"
+    "symbol": "smile",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Checked: not built in. Yapfast's settings pages have no emoji option; it only has the plugin hooks for it (ui.picker_options with ui.modify, interface.md:655-670; crates/yapfast-iced/src/plugin_slots.rs filter_emoji and plugin_suggestions). This plugin only says which of them the person wants. When another plugin already set the same field, that plugin wins it; this one then does nothing for that field.",

@@ -30,7 +30,7 @@
       "when": { "enable": { "setting": "notify_new", "is": true } } },
     { "key": "show_new", "type": "bool", "label": "NEW mark", "description": "Mark devices you haven't seen in the list yet.", "default": true },
     { "key": "time_style", "type": "select", "label": "Last used", "description": "How a device's last-used time is written; the other form shows when you point at it.", "default": "both",
-      "options": [{ "value": "both", "label": "How long ago, exact time on hover" }, { "value": "exact", "label": "Exact date and time" }, { "value": "relative", "label": "How long ago only" }] },
+      "options": [{ "value": "both", "label": "Ago, exact on hover" }, { "value": "exact", "label": "Exact date and time" }, { "value": "relative", "label": "How long ago only" }] },
     { "key": "clock", "type": "select", "label": "Clock", "description": "The exact time as a 24-hour or a 12-hour clock.", "default": "24h",
       "options": [{ "value": "24h", "label": "24-hour" }, { "value": "12h", "label": "12-hour" }] },
     { "key": "show_location", "type": "bool", "label": "Location", "description": "Show where Discord says the device is.", "default": true },

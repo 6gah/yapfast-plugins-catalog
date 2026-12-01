@@ -34,12 +34,12 @@
       "key": "backend",
       "type": "select",
       "label": "Scrobbler Backend",
-      "description": "The scrobbler backend to use.",
+      "description": "The scrobbler backend to use. ListenBrainz-compatible is for a self-hosted server.",
       "default": "lastfm",
       "options": [
         { "value": "lastfm", "label": "Last.FM" },
         { "value": "listenbrainz", "label": "ListenBrainz" },
-        { "value": "listenbrainz_compatible", "label": "ListenBrainz Compatible (self-hosted)" }
+        { "value": "listenbrainz_compatible", "label": "ListenBrainz-compatible" }
       ]
     },
     {
@@ -117,16 +117,16 @@
       "key": "name_format",
       "type": "select",
       "label": "Status Name",
-      "description": "Show name of song and artist in status name.",
+      "description": "Show name of song and artist in status name. Music service name and Album name fall back to the custom status text when they are empty.",
       "default": "status_name",
       "options": [
         { "value": "status_name", "label": "Use custom status name" },
-        { "value": "service_name", "label": "Use music service name (falls back to custom status text)" },
+        { "value": "service_name", "label": "Music service name" },
         { "value": "artist_first", "label": "Use format 'artist - song'" },
         { "value": "song_first", "label": "Use format 'song - artist'" },
         { "value": "artist", "label": "Use artist name only" },
         { "value": "song", "label": "Use song name only" },
-        { "value": "album", "label": "Use album name (falls back to custom status text)" }
+        { "value": "album", "label": "Album name" }
       ]
     },
     {
@@ -152,7 +152,7 @@
       "default": "artist",
       "options": [
         { "value": "artist", "label": "The artist" },
-        { "value": "artist_album", "label": "The artist and the album (BetterDiscord)" },
+        { "value": "artist_album", "label": "Artist and album" },
         { "value": "album", "label": "The album" }
       ]
     },

@@ -16,8 +16,8 @@
     "attachments"
   ],
   "icon": {
-    "glyph": "▤",
-    "colour": "#c28a2e"
+    "symbol": "folder",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Yapfast reads the attachment through its own session (from what it already holds, or from Discord's CDN), and one answer carries about 750 KB, so a bigger archive says so instead of being listed.",

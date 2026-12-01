@@ -14,7 +14,7 @@
   "permissions": { "capabilities": ["messages.filter", "storage"] },
   "menus": [
     { "target": "message", "label": "Hide", "icon": "eye-off", "action": "hide" },
-    { "target": "channel", "label": "Hide Channel", "icon": "eye-off", "action": "hide_room" },
+    { "target": "channel", "label": "Hide channel", "icon": "eye-off", "action": "hide_room" },
     { "target": "group_dm", "label": "Hide DM", "icon": "eye-off", "action": "hide_room" }
   ],
   "commands": [

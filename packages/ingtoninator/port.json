@@ -17,8 +17,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "ing",
-    "colour": "#7c3aed"
+    "symbol": "text-case",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Added: how many words to change, the ending itself, and leaving code alone.",

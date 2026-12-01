@@ -15,8 +15,8 @@
   "permissions": { "capabilities": ["messages.filter", "servers.read"] },
   "settings": [
     { "key": "ignored", "type": "string", "label": "Ignored Channels", "description": "List of channel IDs to not blur attachments in, separated by a space or comma", "default": "", "max_length": 4000 },
-    { "key": "where", "type": "select", "label": "Cover pictures in", "default": "nsfw",
-      "options": [{ "value": "nsfw", "label": "Age-restricted channels" }, { "value": "listed", "label": "Age-restricted and the channels listed below" }, { "value": "all", "label": "Every channel" }] },
+    { "key": "where", "type": "select", "label": "Cover pictures in", "description": "Age-restricted + listed covers age-restricted channels and the channels listed below.", "default": "nsfw",
+      "options": [{ "value": "nsfw", "label": "Age-restricted channels" }, { "value": "listed", "label": "Age-restricted + listed" }, { "value": "all", "label": "Every channel" }] },
     { "key": "channels", "type": "string", "label": "Also these channels", "description": "Channel IDs, separated by commas.", "default": "", "max_length": 4000 },
     { "key": "dms", "type": "bool", "label": "In DMs too", "default": false },
     { "key": "own", "type": "bool", "label": "Your own pictures too", "default": false }

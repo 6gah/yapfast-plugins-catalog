@@ -2,9 +2,9 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Mod View: Discord's moderator panel on a member, beside the channel (Open in Mod View on a member's menu in a server you moderate). Message (their profile), Kick, Ban, Time out, one-click timeouts, Remove timeout, roles you may give or take, timeout time left, new-account flag, message, link and media counts, moderation permissions (with Server Owner), every permission with the roles that give it and what this channel's overwrites change. WARNING: Kick, Ban, Time out, quick timeouts and role changes ACT on the server as you, at once or after the same confirmation Yapfast's own member menu asks; a one-click timeout asks nothing. Discord's own permissions decide what works. A port of the owner's Yapfast pull request #345.
+Mod View: Discord's moderator panel on a member, beside the channel (Open in Mod View on a member's menu in a server you moderate). Message (their profile), Kick, Ban, Time out, one-click timeouts, Remove timeout, roles you may give or take, timeout time left, new-account flag, message, link and media counts, moderation permissions (with Server Owner), every permission with the roles that give it and what this channel's overwrites change. WARNING: Kick, Ban, Time out, quick timeouts and role changes ACT on the server as you, at once or after the same confirmation Yapfast's own member menu asks; a one-click timeout asks nothing. Discord's own permissions decide what works. A port of Yapfast's Mod View.
 
-**Port of** [Mod View (open mod view on a server member, pull request #345)](https://github.com/yapfast/yapfast/pull/345) (Yapfast (the owner's own pull request, modelled on Discord's Mod View), by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
+**Port of** [Mod View (open mod view on a server member)](https://github.com/yapfast/yapfast/pull/345) (Yapfast (after Discord's Mod View), by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
 ## Settings
 

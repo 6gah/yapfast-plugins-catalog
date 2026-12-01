@@ -18,8 +18,8 @@
     "keybind"
   ],
   "icon": {
-    "glyph": "V",
-    "colour": "#0891b2"
+    "symbol": "video",
+    "colour": "#2fa66a"
   },
   "differs": [
     "Checked: not built in (Yapfast's Keybinds page, docs/keybinds.md and the call dock have keys for mute, deafen and push to talk, none for the camera).",
@@ -36,6 +36,21 @@
         "ToggleVideoBind"
       ]
     },
-    "settings": {}
+    "settings": {
+      "Equicord": {
+        "keyBind": {
+          "note": "built in: the key is bound in Settings > Keybinds (a Yapfast keybind, with its own modifiers)"
+        },
+        "reqCtrl": {
+          "note": "built in: see keyBind"
+        },
+        "reqShift": {
+          "note": "built in: see keyBind"
+        },
+        "reqAlt": {
+          "note": "built in: see keyBind"
+        }
+      }
+    }
   }
 }

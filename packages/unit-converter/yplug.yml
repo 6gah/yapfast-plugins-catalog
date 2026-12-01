@@ -4,7 +4,7 @@
 room: general
 steps:
   - wait: 300
-  - menu: {target: message, of: "text:THE 1V4", row: "Convert Units"}
+  - menu: {target: message, of: "text:THE 1V4", row: "Convert units"}
   - wait: 400
   - assert: {ui_contains: "No units to convert", no_fault: true}
   - setting: {key: auto, value: true}

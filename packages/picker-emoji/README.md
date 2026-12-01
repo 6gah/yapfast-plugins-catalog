@@ -13,7 +13,7 @@ Keeps the emoji picker and the : suggestions to what you can use: hides emoji yo
 | Emoji picker | heading |
 | Hide emoji you can't use | Switch, on by default. HideDisabledEmojis. Emoji your account can't send where you are (Nitro-only, or from a server you aren't in) leave the picker, and so do servers left with none. (Yapfast's : suggestions already offer only emoji you can use.) |
 | The : suggestions | heading |
-| Emoji the : suggestions show | Unicode and all server emoji (Yapfast's own) / Unicode and the open server's emoji / Only Unicode emoji (default: Only Unicode emoji). NoServerEmojis. Yapfast shows every server's emoji; this keeps Unicode's alone, or Unicode's and the open server's. The picker is not changed. |
+| Emoji the : suggestions show | Unicode and all servers / Unicode and open server / Only Unicode emoji (default: Only Unicode emoji). NoServerEmojis. Yapfast shows every server's emoji; this keeps Unicode's alone, or Unicode's and the open server's. The picker is not changed. |
 | Favourite emoji first | Switch, on by default. FavoriteEmojiFirst. Your favourite emoji come first among the : suggestions Yapfast picked; a favourite outside those is not brought in. |
 
 ## Permissions

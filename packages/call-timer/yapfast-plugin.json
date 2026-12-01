@@ -20,12 +20,11 @@
       "description": "How a time is written.",
       "default": "stopwatch",
       "options": [
-        { "value": "stopwatch", "label": "30d 23:00:42" },
-        { "value": "compact", "label": "30:23:00:42" },
+        { "value": "stopwatch", "label": "30:23:00:42" },
         { "value": "human", "label": "30d 23h 0m 42s" }
       ]
     },
-    { "key": "show_seconds", "type": "bool", "label": "Show seconds", "description": "Off writes the time to the minute and redraws it every few seconds.", "default": true },
-    { "key": "show_without_hover", "type": "bool", "label": "Always show the time", "description": "Off shows a clock beside each name and the time when you point at it.", "default": true }
+    { "key": "show_seconds", "type": "bool", "label": "Show seconds", "description": "Off (as the original) writes the time to the minute and redraws it every few seconds.", "default": false },
+    { "key": "show_without_hover", "type": "bool", "label": "Always show the time", "description": "Off shows a clock beside each name and the time when you point at it.", "default": false }
   ]
 }

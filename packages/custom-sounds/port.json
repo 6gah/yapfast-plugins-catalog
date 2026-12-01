@@ -25,17 +25,33 @@
     "sounds"
   ],
   "icon": {
-    "glyph": "♬",
-    "colour": "#9333ea"
+    "symbol": "soundboard",
+    "colour": "#2a9da8"
   },
   "differs": [
     "A fixed pack: Yapfast's sounds.replace maps sound events to the package's own assets in the manifest, so you can't pick your own files or change the mapping in settings. Fork the folder and swap the WAVs to make your own pack.",
     "Twelve of Yapfast's sound events: message, mention, join, leave, mute, unmute, deafen, undeafen, stream start and stop, viewer join and leave.",
     "Not here, because the pack is fixed in the manifest and Yapfast offers no way to change a plugin's sounds while it runs: the original's Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
-    "The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does."
+    "The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does.",
+    "Volume defaults to 100 like NotificationSounds' global volume."
   ],
   "notes": [
     "The sounds are synthesised by make_sounds.py in this folder."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundpack": {
+          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: soundpack choice"
+        }
+      },
+      "BetterDiscord": {
+        "volumes.globalVolume": "volume",
+        "toggles.playIfMuted": {
+          "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
+        }
+      }
+    }
+  }
 }

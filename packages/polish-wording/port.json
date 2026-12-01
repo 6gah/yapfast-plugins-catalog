@@ -17,8 +17,8 @@
     "writing"
   ],
   "icon": {
-    "glyph": "Aa",
-    "colour": "#0f9d8a"
+    "symbol": "sparkles",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Words that are real words without their apostrophe (ill, shed, wed, its, lets, were, id) are never turned into contractions.",
@@ -27,5 +27,13 @@
   "notes": [
     "Code spans and links are left as they are in every step."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "fixCapitalization": "capitals",
+        "fixPunctuation": "punctuate"
+      }
+    }
+  }
 }

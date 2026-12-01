@@ -14,7 +14,7 @@ Shows a person's highest role beside their name in chat and in the member list, 
 | Use Role Color | Switch, on by default. Use the role's color for the icon. |
 | Beside names in chat | Switch, on by default |
 | In the member list | Switch, on by default |
-| Which roles | Their highest role / Their highest role with a colour / Their three highest roles (default: Their highest role) |
+| Which roles | Their highest role / Top role with a colour / Their three highest roles (default: Their highest role) |
 | The role's name | Switch, on by default |
 | Badge style | Quiet / Plain / Accent (default: Quiet) |
 | Show the server's owner as Owner | Switch, off by default. Known once the member list has shown them. |

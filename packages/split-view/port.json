@@ -1,16 +1,25 @@
 {
   "original": [
     {
-      "name": "Split view (Yapfast pull request #344)",
+      "name": "Split view (Yapfast)",
       "mod": "Yapfast",
       "url": "https://github.com/yapfast/yapfast/pull/344",
       "license": "GPL-3.0-or-later",
-      "authors": ["6gah"]
+      "authors": [
+        "6gah"
+      ]
     }
   ],
   "category": "Chat",
-  "tags": ["layout", "navigation", "sidebar"],
-  "icon": { "glyph": "◫", "colour": "#3f7fd0" },
+  "tags": [
+    "layout",
+    "navigation",
+    "sidebar"
+  ],
+  "icon": {
+    "symbol": "caption-restore",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "A plugin, not part of Yapfast: the pane is Yapfast's own room-beside panel (ui.open_beside), so it has history, replies, files, mentions and emoji, and it stays beside other channels, servers, DMs, friends and a call. Voice channels, forums, locked channels, message requests and Matrix rooms are refused by Yapfast (the menu row still shows for a voice channel and says so in a toast).",
     "The Split view switch is on by default here (the pull request's is off): installing and enabling the plugin is the opt-in. Turn it off and a split goes away, the menu rows hide and Ctrl+click opens a room as a plain click.",

@@ -4,7 +4,7 @@
 room: general
 steps:
   - wait: 800
-  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "View Members in Role"}
+  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "View members in role"}
   - assert: {ask_contains: "ServerDetails"}
   - key: escape
   - command: {name: inrole, options: {role: "<@&1500000000000000201>"}}
@@ -14,7 +14,7 @@ steps:
   - setting: {key: offline, value: false}
   - setting: {key: sort, value: name}
   - setting: {key: counts, value: true}
-  - menu: {target: server, row: "Role Members"}
+  - menu: {target: server, row: "Role members"}
   - assert: {ask_contains: "ServerDetails", no_fault: true}
   - key: escape
   - disable

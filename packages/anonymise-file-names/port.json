@@ -35,8 +35,8 @@
     "files"
   ],
   "icon": {
-    "glyph": "A",
-    "colour": "#5865f2"
+    "symbol": "file",
+    "colour": "#c9962a"
   },
   "differs": [
     "Yapfast's composer already has an eye on each attached file that names that one file SPOILER_; the Send files as spoilers switch and /spoiler are different, since they start every new name with SPOILER_.",
@@ -55,5 +55,56 @@
     "Only the file's name changes. What you type with it, and the file, go as they were.",
     "The names are not secret random numbers: they only have to be unlike each other. A timestamp or date name tells people when you sent it."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "method": {
+          "to": "method",
+          "map": {
+            "Methods.Random": "random",
+            "Methods.Consistent": "consistent",
+            "Methods.Timestamp": "timestamp",
+            "0": "random",
+            "1": "consistent",
+            "2": "timestamp"
+          }
+        }
+      },
+      "Equicord": {
+        "method": {
+          "to": "method",
+          "map": {
+            "Methods.Random": "random",
+            "Methods.Consistent": "consistent",
+            "Methods.Timestamp": "timestamp",
+            "Methods.Date": "date",
+            "0": "random",
+            "1": "consistent",
+            "2": "timestamp",
+            "3": "date"
+          }
+        }
+      },
+      "BetterDiscord": {
+        "useTimestamp": {
+          "note": "mapped: method = timestamp"
+        },
+        "customFormat": "pattern",
+        "preserveOriginalName": "keep_original",
+        "caseOption": {
+          "to": "case",
+          "accept": "a select (keep, lower, upper)"
+        },
+        "shouldIncognito": {
+          "to": "anonymise",
+          "accept": "Vencord's anonymise-by-default (on) wins over FileNameRandomization's off"
+        },
+        "randomLength": {
+          "to": "random_length",
+          "accept": "Vencord's 7 wins over FileNameRandomization's 10"
+        }
+      }
+    }
+  }
 }

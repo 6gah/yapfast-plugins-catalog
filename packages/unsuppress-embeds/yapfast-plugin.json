@@ -48,7 +48,8 @@
         "setting": {
           "setting": "show_suppress",
           "is": true
-        }
+        },
+        "has_embeds": true
       }
     },
     {
@@ -78,7 +79,8 @@
         "setting": {
           "setting": "show_suppress",
           "is": true
-        }
+        },
+        "has_embeds": true
       }
     }
   ],

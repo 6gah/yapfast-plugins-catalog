@@ -1,11 +1,37 @@
 {
   "original": [
-    { "name": "QuickReply", "mod": "Vencord", "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickReply", "license": "GPL-3.0-or-later", "authors": ["fawn", "Ven", "pylix"] },
-    { "name": "QuickReply", "mod": "Equicord", "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/quickReply", "license": "GPL-3.0-or-later", "authors": ["fawn", "Ven", "pylix"] }
+    {
+      "name": "QuickReply",
+      "mod": "Vencord",
+      "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/quickReply",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "fawn",
+        "Ven",
+        "pylix"
+      ]
+    },
+    {
+      "name": "QuickReply",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/quickReply",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "fawn",
+        "Ven",
+        "pylix"
+      ]
+    }
   ],
   "category": "Chat",
-  "tags": ["shortcuts", "composer"],
-  "icon": { "glyph": "↩", "colour": "#5865f2" },
+  "tags": [
+    "shortcuts",
+    "composer"
+  ],
+  "icon": {
+    "symbol": "arrows-up-down",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "Yapfast already edits your last message with Up in an empty composer and replies or edits with R / E after Alt+Up steps onto a message (crates/yapfast-iced/src/timeline/keys.rs, composer.rs UpFromEmpty). This port adds only what is missing: stepping a reply or an edit back and forth through the messages with one key each.",
     "Reply up and reply down start on Ctrl+Up and Ctrl+Down, as in Vencord (bound once, the first time the plugin is on; change them in Settings > Keybinds). The four actions are reply up, reply down, edit up and edit down; the edit ones have no key until you bind one.",
@@ -17,5 +43,21 @@
     "Messages of types a reply can't target (system messages) and channels you can't send in aren't filtered out: Yapfast's messages carry no type and there is no channel permission read; the host refuses the reply quietly.",
     "Added: skip bots, whether to reply to your own messages, wrap round at the ends. Skipping blocked people uses people.blocked; Discord's ignored list isn't readable (needs-host-API: people.ignored)."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "shouldMention": {
+          "note": "impossible: discord.start_reply takes no mention choice. needs-host-API: discord.start_reply ping option"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      },
+      "Equicord": {
+        "shouldMention": {
+          "note": "impossible: see Vencord"
+        },
+        "ignoreBlockedAndIgnored": "ignore_blocked"
+      }
+    }
+  }
 }

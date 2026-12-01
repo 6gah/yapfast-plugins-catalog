@@ -18,8 +18,8 @@
     "links"
   ],
   "icon": {
-    "glyph": "⤷",
-    "colour": "#0891b2"
+    "symbol": "link",
+    "colour": "#4f7be8"
   },
   "differs": [
     "No attachments or embeds in the preview: a plugin gets a message's text. So Prefer automod embeds is the same as Always here: everything the preview shows fits the automod look (the channel line, then the author's name and the words, without the avatar row).",
@@ -34,7 +34,13 @@
     "settings": {
       "Vencord": {
         "automodEmbeds": "automod_embeds",
-        "listMode": "list_mode"
+        "listMode": "list_mode",
+        "messageBackgroundColor": {
+          "note": "built in: the preview is a Yapfast card in the theme's colours"
+        },
+        "idList": {
+          "note": "page: servers, channels and people picked by name on the plugin's page (list_mode says block or allow)"
+        }
       },
       "Equicord": "Vencord"
     }

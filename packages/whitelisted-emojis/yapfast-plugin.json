@@ -33,19 +33,19 @@
   "menus": [
     {
       "target": "emoji",
-      "label": "Add to or Remove from Whitelist",
+      "label": "Add to or remove from whitelist",
       "icon": "smile",
       "action": "emoji"
     },
     {
       "target": "server",
-      "label": "Add All Guild Emojis",
+      "label": "Add all guild emojis",
       "icon": "plus",
       "action": "allow-server"
     },
     {
       "target": "server",
-      "label": "Remove All Guild Emojis",
+      "label": "Remove all guild emojis",
       "icon": "trash",
       "action": "remove-server"
     }

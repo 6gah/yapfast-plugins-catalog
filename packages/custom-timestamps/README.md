@@ -10,7 +10,7 @@ Show each message's time in a pattern of your own, different for today, yesterda
 
 | Setting | |
 | --- | --- |
-| Start from | Yapfast's own times / Equicord's own: Today at 14:30:05, Sat 29.11.2026 14:30:05 / Today at 2:30 PM, Yesterday at 2:30 PM / Today at 14:30, Yesterday at 14:30 / 2026-11-29 14:30 on every day / 14:30, Yesterday 14:30, Sat 14:30, 29 Nov 2026 14:30 (default: Yapfast's own times). A ready-made set of patterns. The patterns below, when filled in, win over it. |
+| Start from | Yapfast's own times / Equicord's default / Today at 2:30 PM / Today at 14:30 / 2026-11-29 14:30 on every day / Short, by age (default: Yapfast's own times). A ready-made set of patterns. The patterns below, when filled in, win over it. |
 | One pattern for every day | string. Used for any day below that is left empty. Words go in [brackets]. Tokens: YYYY YY MMMM MMM MM M Do DD D dddd ddd HH H hh h mm m ss s A a (moment.js). |
 | Today | string. Messages sent today, for example [Today at] h:mm A |
 | Yesterday | string. For example [Yesterday at] h:mm A |

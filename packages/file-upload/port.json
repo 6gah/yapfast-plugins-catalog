@@ -18,8 +18,8 @@
     "hosting"
   ],
   "icon": {
-    "glyph": "⇪",
-    "colour": "#2563eb"
+    "symbol": "globe",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Zipline, E-Z Host, Nest, Catbox (with your userhash), Litterbox, 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader (multipart, binary or JSON body; its URL and ErrorMessage templates), WebDAV (Nextcloud and ownCloud share links, or the plain file) and any other server you give, with a dotted path into its JSON answer.",
@@ -88,7 +88,10 @@
             "false": "always"
           }
         },
-        "uploadAllowedFileTypes": "allowed_types"
+        "uploadAllowedFileTypes": "allowed_types",
+        "autoUploadPastedFiles": {
+          "note": "dropped: uploading a pasted file to the service instead of Discord is a leftover (attachment_pre_upload hook + the upload chain)"
+        }
       }
     }
   }

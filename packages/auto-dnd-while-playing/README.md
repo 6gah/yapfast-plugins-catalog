@@ -17,7 +17,7 @@ Switches your status (Do Not Disturb by default) while a game runs and puts it b
 | Wait before switching back, in seconds | integer, default 10. How long after the last game closes your status stays as it is, so a game that restarts doesn't flip it twice. 0 switches back at once. |
 | Keep a status I changed myself | Switch, on by default. If you picked another status while the game ran, it isn't put back over yours. |
 | Put the status back after a restart | Switch, on by default. If Yapfast was closed while a game had switched your status, put it back when it starts and no game is running. |
-| Which games count | Every game / Every game except the ones on the list / Only the games on the list (default: Every game). The list is on the plugin's page, under this setting. |
+| Which games count | Every game / All except listed / Only the games on the list (default: Every game). The list is on the plugin's page, under this setting. |
 | Say when it changes your status | Switch, on by default. A line at the top when a game switches your status and when it goes back. |
 
 ## Permissions

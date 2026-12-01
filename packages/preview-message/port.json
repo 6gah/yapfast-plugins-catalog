@@ -15,8 +15,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "◉",
-    "colour": "#3a7bd5"
+    "symbol": "eye",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Vencord shows the preview as a message from Clyde in the channel; this shows it in a dialog or a banner, with the length, word count and how many messages it would take.",

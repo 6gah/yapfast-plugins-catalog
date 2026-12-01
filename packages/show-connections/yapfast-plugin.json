@@ -179,7 +179,7 @@
       "key": "icon_spacing",
       "type": "select",
       "label": "Space between logos",
-      "default": "cozy",
+      "default": "compact",
       "options": [
         {
           "value": "compact",

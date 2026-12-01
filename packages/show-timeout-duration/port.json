@@ -18,8 +18,8 @@
     "timeouts"
   ],
   "icon": {
-    "glyph": "⏳",
-    "colour": "#ca8a04"
+    "symbol": "timer",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "The original puts the countdown beside Discord's timeout icon on a message, or in that icon's tooltip. A plugin can't reach Yapfast's own icon, so the badge is its own, after the author's name, with the time on it or in its tooltip.",
@@ -37,10 +37,11 @@
       "Vencord": {
         "displayStyle": {
           "to": "style",
-          "how": "map",
           "map": {
+            "DisplayStyle.Tooltip": "tooltip",
+            "DisplayStyle.Inline": "inline",
             "tooltip": "tooltip",
-            "ssalggnikool": "inline"
+            "inline": "inline"
           }
         }
       },

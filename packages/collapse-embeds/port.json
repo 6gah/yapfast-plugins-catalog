@@ -17,8 +17,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "▾",
-    "colour": "#0ea5e9"
+    "symbol": "minimize",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Checked against Yapfast: Settings > Messages has Show link previews (hides every link preview for you, crates/yapfast-iced/src/settings/pages/messages.rs:59) and Collapse long messages (long text only, collapse_long), and the ports Unsuppress Embeds, Message Link Embeds, Rich Magnet Links and File Pills do not fold anything. None folds one message's embeds or attachments with a remembered state, so that part is ported.",

@@ -19,12 +19,9 @@ steps:
   - open: general
   - wait: 600
   - assert: {ui_contains: "LIVE"}
-  - menu: {target: channel, row: "Ignore in User Voice Show"}
-  - wait: 600
-  - assert: {ui_added_contains: "The voice icon is ignored for this channel"}
-  - menu: {target: channel, row: "Ignore in User Voice Show"}
-  - wait: 600
-  - assert: {ui_added_contains: "The voice icon shows for this channel"}
+  # Ignore in User Voice Show is on voice channels' menus only (menu when voice, host-r19): a text channel has none. The
+  # ignore / unignore toasts are covered by harness/tests/user_voice_show.rs.
+  - menu: {target: channel, row: "Ignore in User Voice Show", absent: true}
   # messages off. The badge's going (after the ignore, and here) is not asserted: a decoration the plugin takes back
   # stays on the row (HOST-BUGS "A decoration a plugin takes back stays on screen").
   - setting: {key: messages, value: false}

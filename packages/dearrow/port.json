@@ -16,8 +16,8 @@
     "embeds"
   ],
   "icon": {
-    "glyph": "DA",
-    "colour": "#0ea5e9"
+    "symbol": "tv",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Vencord swaps the title and picture inside the YouTube embed. A plugin can’t change an embed in Yapfast, so the DeArrow title and thumbnail are drawn in a card under the message and the embed above it stays as it is.",
@@ -36,8 +36,10 @@
         "hideButton": "hide_button",
         "replaceElements": {
           "to": "replace_elements",
-          "how": "map",
           "map": {
+            "ReplaceElements.ReplaceAllElements": "all",
+            "ReplaceElements.ReplaceTitlesOnly": "titles",
+            "ReplaceElements.ReplaceThumbnailsOnly": "thumbnails",
             "0": "all",
             "1": "titles",
             "2": "thumbnails"

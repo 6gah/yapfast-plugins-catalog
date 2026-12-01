@@ -5,28 +5,40 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/gameActivityToggle",
       "license": "GPL-3.0-or-later",
-      "authors": ["Nuckyz", "RuukuLada"]
+      "authors": [
+        "Nuckyz",
+        "RuukuLada"
+      ]
     },
     {
       "name": "GameActivityToggle",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/gameActivityToggle",
       "license": "GPL-3.0-or-later",
-      "authors": ["Nuckyz", "RuukuLada"]
+      "authors": [
+        "Nuckyz",
+        "RuukuLada"
+      ]
     },
     {
       "name": "GameActivityToggle",
       "mod": "BetterDiscord",
       "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/GameActivityToggle",
       "license": "GPL-3.0-or-later",
-      "authors": ["DevilBro"]
+      "authors": [
+        "DevilBro"
+      ]
     }
   ],
   "category": "Voice",
-  "tags": ["activity", "shortcuts", "games"],
+  "tags": [
+    "activity",
+    "shortcuts",
+    "games"
+  ],
   "icon": {
-    "glyph": "◉",
-    "colour": "#ed4245"
+    "symbol": "gamepad",
+    "colour": "#2fa66a"
   },
   "differs": [
     "needs-host-API: discord.get_activity (and a change event): Yapfast can set whether your game is shown (discord.set_activity) but a plugin can't read it, so the button draws the state this plugin last set, kept in storage. It starts as shown and follows only changes made here (button, key bindings, the menu row, the page's buttons); if you change it in Yapfast's own settings or on another device the button is out of step until you press Show my game or Hide my game on the plugin's page.",
@@ -46,18 +58,42 @@
       "Vencord": {
         "location": {
           "to": "place",
-          "how": "map",
-          "map": {
-            "PANEL": "account"
-          }
+          "accept": "Vencord's Toolbox has no match (needs-host-API: a toolbox); over the account, the voice panel or the call controls instead"
+        },
+        "oldIcon": {
+          "note": "mapped: icon (Yapfast's gamepad or eye); Discord's old glyph isn't in Yapfast's icon set"
         }
       },
-      "Equicord": "Vencord",
+      "Equicord": {
+        "location": {
+          "to": "place",
+          "accept": "see Vencord location"
+        },
+        "oldIcon": {
+          "note": "mapped: icon (see Vencord)"
+        }
+      },
       "BetterDiscord": {
         "general.showButton": "show_button",
         "general.showItem": "show_item",
         "general.playEnable": "play_enable",
-        "general.playDisable": "play_disable"
+        "general.playDisable": "play_disable",
+        "enableSound": {
+          "to": "enable_sound",
+          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+        },
+        "disableSound": {
+          "to": "disable_sound",
+          "accept": "see enableSound"
+        },
+        "selections.enableSound": {
+          "to": "enable_sound",
+          "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+        },
+        "selections.disableSound": {
+          "to": "disable_sound",
+          "accept": "see selections.enableSound"
+        }
       }
     }
   }

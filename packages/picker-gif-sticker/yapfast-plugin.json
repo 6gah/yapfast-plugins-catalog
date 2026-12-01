@@ -31,7 +31,7 @@
       "options": [
         {
           "value": "insert",
-          "label": "Put its link in the message box"
+          "label": "Link in message box"
         },
         {
           "value": "send",
@@ -48,7 +48,7 @@
       "options": [
         {
           "value": "insert",
-          "label": "Put its link in the message box"
+          "label": "Link in message box"
         },
         {
           "value": "send",

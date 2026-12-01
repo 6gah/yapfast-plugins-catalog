@@ -17,8 +17,8 @@
     "highlight"
   ],
   "icon": {
-    "glyph": "://",
-    "colour": "#db2777"
+    "symbol": "search",
+    "colour": "#4f7be8"
   },
   "differs": [
     "A matching link is recoloured in its pattern's colour, as the original's, and gets a line naming its pattern on hover. Under the message, the matching links can be named as one line (in the first one's colour) or a card with each in its own; both are off by default. Addresses written without http(s):// are coloured in the text too.",

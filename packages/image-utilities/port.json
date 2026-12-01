@@ -19,8 +19,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "▣",
-    "colour": "#2f6f9f"
+    "symbol": "image",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Yapfast already does most of the original's picture menu, so this port doesn't: right-clicking a picture in a message or in Yapfast's viewer already offers Copy Image, Save Image (or Video), Copy Link and Open Link (crates/yapfast-iced/src/image_viewer.rs media_rows; docs/chat-ui.md; every picture also has a Save button under the pointer, iced/message/attachments.rs), and clicking a picture opens Yapfast's viewer with its name, its place among the message's pictures, Save and the arrow keys to step through them (on Yapfast's main branch also a Zoom toggle). So Copy Link, Open Link, View Image and Save Image As rows are not added to a picture's menu, and their three switches are gone. It adds only what Yapfast doesn't have: View Sticker on a sticker's menu and the four rows on custom emoji (a sticker is a picture to Yapfast, so its own menu already has Copy Image, Save Image, Copy Link and Open Link: image_viewer.rs media_rows; a reaction's emoji menu has none, message/reaction_chips.rs), and one row on a picture, Image Details and Gallery, that opens the plugin's window with the picture's size in pixels and bytes and its address, a gallery through the conversation's pictures (Yapfast's viewer steps through one message's only), a zoom slider, pixel zoom and a resize choice.",
@@ -44,5 +44,84 @@
   "notes": [
     "Right-click a picture and pick Image Details and Gallery for the details and the gallery. Copy Image, Save Image, Copy Link and Open Link on a picture are Yapfast's own rows."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "zoomSettings.clickMode": {
+          "note": "impossible: Zoom is a slider in the plugin's window, not a lens on the picture (a picture cell is 512 px at most). needs-host-API: plugin picture viewer"
+        },
+        "zoomSettings.lensSize": {
+          "note": "impossible: see zoomSettings.clickMode"
+        },
+        "zoomSettings.zoomSpeed": {
+          "note": "impossible: see zoomSettings.clickMode"
+        },
+        "rescaleSettings.rescaleEmbeds": {
+          "note": "impossible: no hook on a message's embed pictures. needs-host-API: message media size"
+        },
+        "detailsSettings.tooltipDelay": {
+          "note": "impossible: a plugin can't put a tooltip on a message's picture. needs-host-API: tooltip on message media"
+        },
+        "places.userAvatars": {
+          "note": "mapped: the Reverse Image Search port's User Avatars (its Search row is on avatars)"
+        },
+        "places.guildIcons": {
+          "note": "mapped: the Reverse Image Search port's Server Icons"
+        },
+        "places.groupIcons": {
+          "note": "impossible: rooms.get has no group DM icon. needs-host-API: group DM icon"
+        },
+        "places.streamPreviews": {
+          "note": "impossible: stream menus aren't drawn for plugins. needs-host-API: stream preview menu"
+        },
+        "engines._all": {
+          "note": "mapped: the Reverse Image Search port (all_row)"
+        },
+        "engines.Baidu": {
+          "note": "mapped: the Reverse Image Search port (baidu)"
+        },
+        "engines.Bing": {
+          "note": "mapped: Reverse Image Search (bing)"
+        },
+        "engines.Google": {
+          "note": "mapped: Reverse Image Search (google)"
+        },
+        "engines.GoogleLens": {
+          "note": "mapped: Reverse Image Search (google_lens)"
+        },
+        "engines.ImgOps": {
+          "note": "mapped: Reverse Image Search (imgops)"
+        },
+        "engines.IQDB": {
+          "note": "mapped: Reverse Image Search (iqdb)"
+        },
+        "engines.Reddit": {
+          "note": "mapped: Reverse Image Search (karmadecay)"
+        },
+        "engines.SauceNAO": {
+          "note": "mapped: Reverse Image Search (saucenao)"
+        },
+        "engines.Sogou": {
+          "note": "mapped: Reverse Image Search (sogou)"
+        },
+        "engines.TinEye": {
+          "note": "mapped: Reverse Image Search (tineye)"
+        },
+        "engines.WhatAnime": {
+          "note": "mapped: Reverse Image Search (tracemoe)"
+        },
+        "engines.Yandex": {
+          "note": "mapped: Reverse Image Search (yandex)"
+        },
+        "viewerSettings.enabled": {
+          "to": "show_view",
+          "accept": "ImageUtilities turns its viewer parts on in code; the reader sees false"
+        },
+        "detailsSettings.tooltip": {
+          "note": "impossible: a plugin can't put a tooltip on a message's picture; Image details live in the plugin's window (show_view, details). needs-host-API: tooltip on message media"
+        }
+      }
+    }
+  }
 }

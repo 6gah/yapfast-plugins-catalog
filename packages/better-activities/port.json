@@ -29,8 +29,8 @@
     "profiles"
   ],
   "icon": {
-    "glyph": "▶",
-    "colour": "#16a34a"
+    "symbol": "play",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Yapfast already shows what people are doing: each member's activity icon (a controller, a music note or a screen), its name and '+N' for more under their name in the member list; a card of their first activity on the profile card, with the next peeking behind it; and every activity, with picture, details and time, in the Activity tab of the full profile (people.rs status_line, members.rs, profile/body.rs activity_tiles, profile/full.rs activity tab). So this port draws no profile section, carousel, list or dialog of activities, and has no User popout, All activities style, Pictures or Render GIFs settings; it adds only the per-kind mark beside the name and the filters.",
@@ -51,12 +51,39 @@
     "settings": {
       "Equicord": {
         "memberList": "member_list",
-        "specialFirst": "special_first"
+        "specialFirst": "special_first",
+        "iconSize": {
+          "note": "impossible: the member list's badge text is Yapfast's size. needs-host-API: member badge size"
+        },
+        "renderGifs": {
+          "note": "not needed: no activity pictures are drawn (Yapfast's profile has them)"
+        },
+        "removeGameActivityStatus": {
+          "note": "impossible: Yapfast's own activity line isn't a plugin's to remove. needs-host-API: hide native activity line"
+        },
+        "userPopout": {
+          "note": "built in: Yapfast's profile card lists every activity"
+        },
+        "hideTooltip": {
+          "note": "impossible: no hook on Yapfast's activity tooltips. needs-host-API: hide native activity line"
+        },
+        "allActivitiesStyle": {
+          "note": "built in: see userPopout (the carousel/list copy was removed from this port)"
+        }
       },
       "BetterDiscord": {
         "settings.normalActivityIcons": "playing",
         "settings.listeningIcons": "spotify",
-        "settings.watchingIcons": "watching"
+        "settings.watchingIcons": {
+          "to": "watching",
+          "accept": "on here because Yapfast draws no mark of its own for watching"
+        },
+        "settings.richPresenceIcons": {
+          "note": "mapped: playing (normal activity icons); Yapfast draws its own icon for rich presence"
+        },
+        "settings.platformIcons": {
+          "note": "impossible: presence carries no platform. needs-host-API: platform on presence"
+        }
       }
     }
   }

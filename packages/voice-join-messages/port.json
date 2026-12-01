@@ -18,8 +18,8 @@
     "notifications"
   ],
   "icon": {
-    "glyph": "📢",
-    "colour": "#16a34a"
+    "symbol": "bell",
+    "colour": "#2fa66a"
   },
   "differs": [
     "The message is a toast (a click opens the channel), a system notification or a line in the chat banner, not a client-side message in the friend's DM: a plugin can't write into a conversation, even only for you. The original's silent option is the notification switch here.",
@@ -41,7 +41,10 @@
         "friendDirectMessagesShowMembers": "members",
         "friendDirectMessagesShowMemberCount": "count",
         "friendDirectMessagesSelf": "same_channel",
-        "ignoreBlockedUsers": "ignore_blocked"
+        "ignoreBlockedUsers": "ignore_blocked",
+        "friendDirectMessagesSilent": {
+          "note": "mapped: notify off (the toast or banner line makes no sound; the system notification is its own switch)"
+        }
       }
     }
   }

@@ -28,7 +28,7 @@ Show any activity you like on your profile: playing, streaming, listening to, wa
 | Button1 URL | string |
 | Button2 Text | string |
 | Button2 URL | string |
-| Timestamp Mode | None / Since Yapfast started / Same as your current time (not reset after 24h) / Custom (default: None) |
+| Timestamp Mode | None / Since Yapfast started / Current time, no reset / Custom (default: None). Current time shows your current time and does not reset after 24 hours. |
 | Start Timestamp (in seconds) | integer, default 0 |
 | End Timestamp (in seconds) | integer, default 0. 0 for none. |
 

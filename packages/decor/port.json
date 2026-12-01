@@ -16,8 +16,8 @@
     "decorations"
   ],
   "icon": {
-    "glyph": "◎",
-    "colour": "#db2777"
+    "symbol": "sparkles",
+    "colour": "#d4559a"
   },
   "differs": [
     "Shows decorations only. Choosing or uploading your own needs Decor's sign-in through Discord OAuth, which a plugin can't do; set yours in a client that has Decor and it shows here."

@@ -48,11 +48,11 @@
       "options": [
         {
           "value": "all",
-          "label": "Unicode and all server emoji (Yapfast's own)"
+          "label": "Unicode and all servers"
         },
         {
           "value": "currentServer",
-          "label": "Unicode and the open server's emoji"
+          "label": "Unicode and open server"
         },
         {
           "value": "onlyUnicode",

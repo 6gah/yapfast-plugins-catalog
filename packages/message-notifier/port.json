@@ -17,8 +17,8 @@
     "people"
   ],
   "icon": {
-    "glyph": "✉",
-    "colour": "#2f9e8f"
+    "symbol": "bell",
+    "colour": "#e0553f"
   },
   "differs": [
     "The toast is Yapfast's, bottom right, drawn as Yapfast's own list row rather than Vencord's card: the sender's round avatar, “<Name> sent a message” in sentence case and “Click to jump to <place>” under it (the original's 4rem rounded picture and capitals are not drawn); Yapfast's frame has Dismiss in place of the X and progress bar. A click opens the message.",

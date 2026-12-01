@@ -5,7 +5,10 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/ff5810de5ac334c912321d7528d6d923d28c2db5/src/plugins/permissionsViewer",
       "license": "GPL-3.0-or-later",
-      "authors": ["Nuckyz", "Ven"],
+      "authors": [
+        "Nuckyz",
+        "Ven"
+      ],
       "commit": "ff5810de5ac334c912321d7528d6d923d28c2db5"
     },
     {
@@ -13,7 +16,10 @@
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c/src/plugins/permissionsViewer",
       "license": "GPL-3.0-or-later",
-      "authors": ["Nuckyz", "Ven"],
+      "authors": [
+        "Nuckyz",
+        "Ven"
+      ],
       "commit": "8d63e9694b2ef5195806b3f8b2e03135a4b4ea2c"
     },
     {
@@ -21,13 +27,23 @@
       "mod": "BetterDiscord",
       "url": "https://github.com/zerebos/BetterDiscordAddons/blob/49cdbe56ffc5d9d815663d83454cbe361af2b2cf/Plugins/PermissionsViewer/PermissionsViewer.plugin.js",
       "license": "see the original",
-      "authors": ["Zerebos"],
+      "authors": [
+        "Zerebos"
+      ],
       "commit": "49cdbe56ffc5d9d815663d83454cbe361af2b2cf"
     }
   ],
   "category": "Servers",
-  "tags": ["servers", "roles", "permissions", "menus"],
-  "icon": { "glyph": "⛨", "colour": "#059669" },
+  "tags": [
+    "servers",
+    "roles",
+    "permissions",
+    "menus"
+  ],
+  "icon": {
+    "symbol": "shield",
+    "colour": "#7c5cd6"
+  },
   "differs": [
     "Checked: not built in for everyone. Yapfast's own Roles page (server_settings/roles/editor.rs) and a channel's Permissions page (channel_settings.rs) show and edit permissions, but only to people who hold Manage Roles (application/server_settings/mod.rs: the Roles page; application/channel_settings/mod.rs `channel_sections`); a profile lists a member's role chips and no permissions. This port is the read-only view for anyone. Mod View (the mod-view-lite port) already shows one member's moderation permissions and every granted permission with its roles, to moderators, in a side panel; this one is for any member, channel, server or role, in one window, and adds the channel and server views.",
     "Where it opens: a View permissions row on a member's menu (a server channel must be open, as the original needs a server), a channel's menu, a server's menu and its header's menu, and a role's menu on a profile. The original's modal and BetterDiscord's Svelte window are one Yapfast dialog: a title, a drop-down of what to look at (with the role's icon or the member's picture), a search over the drop-down, the picked one's permissions in Discord's own groups with a tick for allowed and a cross for denied, a search over the permissions and a Show neutral permissions switch (BetterDiscord's setting, kept).",
@@ -45,13 +61,26 @@
   "status": "ported",
   "import": {
     "names": {
-      "Vencord": ["PermissionsViewer"],
-      "Equicord": ["PermissionsViewer"],
-      "BetterDiscord": ["PermissionsViewer"]
+      "Vencord": [
+        "PermissionsViewer"
+      ],
+      "Equicord": [
+        "PermissionsViewer"
+      ],
+      "BetterDiscord": [
+        "PermissionsViewer"
+      ]
     },
     "settings": {
       "Vencord": {
-        "permissionsSortOrder": { "to": "permissions_sort_order", "how": "map", "map": { "0": "highest", "1": "lowest" } }
+        "permissionsSortOrder": {
+          "to": "permissions_sort_order",
+          "how": "map",
+          "map": {
+            "0": "highest",
+            "1": "lowest"
+          }
+        }
       },
       "BetterDiscord": {
         "settings.contextMenus": "context_menus",

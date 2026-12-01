@@ -17,8 +17,8 @@
     "dm"
   ],
   "icon": {
-    "glyph": "✉",
-    "colour": "#4f46e5"
+    "symbol": "send-horizontal",
+    "colour": "#2fa66a"
   },
   "differs": [
     "No mute or deafen buttons: Yapfast's plugin API has no call that mutes or deafens another person for you (local mute, their soundboard, their video), none that mutes or deafens yourself (voice.set changes devices, volumes and noise suppression only), and no server mute or server deafen. Yapfast's own menu on a person in the call has all of those.",
@@ -32,5 +32,32 @@
     "A row's actions sit at its end, so the original's Button Position (the buttons before or after the name) isn't offered.",
     "The settings page groups the original's settings under Buttons and the port's own under Over your account and People dialog."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "showMuteButton": {
+          "note": "impossible: no host call mutes another person for you. needs-host-API: voice.set_person_mute"
+        },
+        "showDeafenButton": {
+          "note": "impossible: needs-host-API: voice.set_person_deafen"
+        },
+        "muteSoundboard": {
+          "note": "impossible: needs-host-API: voice.set_person_soundboard"
+        },
+        "disableVideo": {
+          "note": "impossible: needs-host-API: voice.set_person_video"
+        },
+        "useServer": {
+          "note": "impossible: needs-host-API: discord.moderate server mute/deafen from a voice row"
+        },
+        "serverSelf": {
+          "note": "impossible: see useServer"
+        },
+        "buttonPosition": {
+          "note": "impossible: a row's actions sit at its end in Yapfast's list rows"
+        }
+      }
+    }
+  }
 }

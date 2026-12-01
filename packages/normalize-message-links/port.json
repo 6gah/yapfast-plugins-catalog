@@ -16,8 +16,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "://",
-    "colour": "#0ea5e9"
+    "symbol": "check",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The original changes the link that Copy Message Link puts on the clipboard. Yapfast builds that link itself, so this port fixes message links you type or paste into a message instead: any discord.com/channels link on the ptb. or canary. host is sent on discord.com.",

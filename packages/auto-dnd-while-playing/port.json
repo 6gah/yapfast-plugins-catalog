@@ -5,35 +5,47 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/autoDndWhilePlaying.discordDesktop",
       "license": "GPL-3.0-or-later",
-      "authors": ["thororen"]
+      "authors": [
+        "thororen"
+      ]
     },
     {
       "name": "AutoDNDWhilePlaying",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/autoDndWhilePlaying.discordDesktop",
       "license": "GPL-3.0-or-later",
-      "authors": ["thororen"]
+      "authors": [
+        "thororen"
+      ]
     },
     {
       "name": "AutoDNDOnGame",
       "mod": "BetterDiscord",
       "url": "https://github.com/xenoncolt/AutoDNDOnGame",
       "license": "GPL-3.0-or-later",
-      "authors": ["Xenon Colt"]
+      "authors": [
+        "Xenon Colt"
+      ]
     },
     {
       "name": "GameZen",
       "mod": "BetterDiscord",
       "url": "https://github.com/TheoEwzZer/GameZen",
       "license": "GPL-3.0-or-later",
-      "authors": ["Theo EwzZer"]
+      "authors": [
+        "Theo EwzZer"
+      ]
     }
   ],
   "category": "Activity",
-  "tags": ["status", "games", "dnd"],
+  "tags": [
+    "status",
+    "games",
+    "dnd"
+  ],
   "icon": {
-    "glyph": "◉",
-    "colour": "#ed4245"
+    "symbol": "gamepad",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Reading your status uses account.me, which Yapfast documents only as 'the account signed in'; its status field is what Yapfast last knew. If it can't be read, the plugin takes it as Online (the original's own fallback), and with Keep a status I changed myself on, a change you made while the game ran is spotted only when that field is current.",
@@ -45,5 +57,20 @@
     "BetterDiscord's limit of five automatic changes in ten minutes isn't here; the waits stop the flicker, and the plugin changes your status twice per game session at most. Vencord's Invisible rule is the setting Leave Invisible alone, on by default.",
     "Added: the status to put back (the one before, or Online, Idle, Do Not Disturb, Invisible), Keep a status I changed myself, the toast switch (BetterDiscord's Show Notification) with Yapfast's own toast, and a settings page with the game list. The plugin sleeps with no game running and polls nothing; a restart while a game had switched the status is picked up after 20 seconds."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "BetterDiscord": {
+        "inGameStatus": "status",
+        "revertDelay": {
+          "to": "stop_delay",
+          "accept": "0 to 600 seconds here (the original 5 to 120)"
+        },
+        "showToasts": "toast",
+        "startupOnline": {
+          "note": "mapped: startup_restore (puts the status back after a restart instead of forcing Online)"
+        }
+      }
+    }
+  }
 }

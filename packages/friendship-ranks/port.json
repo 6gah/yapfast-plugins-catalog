@@ -18,8 +18,8 @@
     "profiles"
   ],
   "icon": {
-    "glyph": "♥",
-    "colour": "#ec4899"
+    "symbol": "trophy",
+    "colour": "#e08a3c"
   },
   "differs": [
     "The rank's pictures are the original's (equicord.org's 22 px icons, packed with the plugin); a rank you add or rename has no picture, so it shows as its mark and name.",

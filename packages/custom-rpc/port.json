@@ -19,8 +19,8 @@
     "presence"
   ],
   "icon": {
-    "glyph": "▶",
-    "colour": "#5865f2"
+    "symbol": "gamepad",
+    "colour": "#d4559a"
   },
   "differs": [
     "The timer starts when Yapfast started, or at times you give; a plugin has no clock of its own, so \"since now\" is the first event it sees.",

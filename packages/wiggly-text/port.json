@@ -17,8 +17,8 @@
     "animation"
   ],
   "icon": {
-    "glyph": "〰",
-    "colour": "#db2777"
+    "symbol": "noise-bars",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Yapfast shows each pair as just its words (a decoration's replace takes <~ and ~> off your screen only), as the original draws it. Nothing is rewritten before sending, as in the original, so people without the plugin see the delimiters; copy, reply and edit take the real text. Needs the messages.filter permission, which Yapfast words as able to change what messages say on your screen. Hide Delimiters turns it off.",
@@ -29,5 +29,14 @@
     "Markdown inside a pair (bold, italics) is split into its pieces, each moving on its own; links, mentions, emoji and code inside never move.",
     "Added: a style per syntax, a pair of delimiters of your own, hiding the delimiters, leaving your own messages still, and /wiggle, which writes the syntax into the composer."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "intensity": {
+          "note": "impossible: Yapfast draws the motion. needs-host-API: decoration animation amplitude"
+        }
+      }
+    }
+  }
 }

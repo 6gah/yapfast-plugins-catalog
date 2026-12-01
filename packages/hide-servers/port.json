@@ -28,13 +28,13 @@
     "menus"
   ],
   "icon": {
-    "glyph": "HS",
-    "colour": "#7c3aed"
+    "symbol": "eye-off",
+    "colour": "#7c5cd6"
   },
   "differs": [
-    "Yapfast already lets a plugin hide rail tiles but has no hide feature of its own (checked: no Hide Server in the rail menus, settings pages or docs), so this adds it: Hide Server and Hide Folder in the right-click menus, a Hidden Servers button and a settings page to bring them back.",
+    "Yapfast already lets a plugin hide rail tiles but has no hide feature of its own (checked: no Hide Server in the rail menus, settings pages or docs), so this adds it: Hide Server and Hide Folder in the right-click menus, a Hidden servers button and a settings page to bring them back.",
     "Hidden servers stay in the quick switcher and its search: needs-host-API: quick switcher result filter (ui.switcher_rank only reorders). Both originals take them out of it.",
-    "The Hidden Servers button at the foot of the rail goes away when nothing is hidden or when 'Show how many are hidden' is off. With it off, bring servers back from this plugin's settings page.",
+    "The Hidden servers button at the foot of the rail goes away when nothing is hidden or when 'Show how many are hidden' is off. With it off, bring servers back from this plugin's settings page.",
     "BetterDiscord's 'Only hide selected Servers while in Streamer Mode' is not ported: needs-host-API: streamer mode state (no plugin call or event tells a plugin it is on).",
     "BetterDiscord also clears a hidden server's mention counts and blocks opening it by link; Yapfast keeps the open server and the call's server on the rail (hiding the open one says so: it leaves the rail when you open another server), and a hidden server's unread dot is hidden with the tile (needs-host-API: none; the server stays reachable from search and links).",
     "The original's modal with a switch per server is a dialog and a settings page listing only what is hidden, each with Show, plus Show all (BetterDiscord's All button). Equicord's grouping by folder is a folder row per hidden folder.",
@@ -53,6 +53,12 @@
         "ServerHider"
       ]
     },
-    "settings": {}
+    "settings": {
+      "BetterDiscord": {
+        "general.onlyHideInStream": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
+    }
   }
 }

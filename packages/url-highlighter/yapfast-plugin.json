@@ -37,8 +37,8 @@
     { "key": "plain", "type": "bool", "label": "Highlight addresses written without http(s)://", "description": "Such as example.com/page, which neither Discord nor Yapfast makes a link: their words are coloured as a matching link would be.", "default": false },
     { "key": "bold", "type": "bool", "label": "Bold URLs", "description": "Make highlighted URLs bold.", "default": false },
     { "key": "own", "type": "bool", "label": "In your own messages too", "default": true },
-    { "key": "scope", "type": "select", "label": "Where", "default": "block",
-      "options": [{ "value": "block", "label": "Everywhere except the servers and channels listed" }, { "value": "allow", "label": "Only the servers and channels listed" }] },
+    { "key": "scope", "type": "select", "label": "Where", "description": "Everywhere except listed skips the servers and channels listed; Only listed highlights just those.", "default": "block",
+      "options": [{ "value": "block", "label": "Everywhere except listed" }, { "value": "allow", "label": "Only listed" }] },
     { "key": "dms", "type": "bool", "label": "In DMs and group DMs", "default": true }
   ]
 }

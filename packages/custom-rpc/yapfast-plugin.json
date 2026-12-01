@@ -230,6 +230,7 @@
       "key": "timer",
       "type": "select",
       "label": "Timestamp Mode",
+      "description": "Current time shows your current time and does not reset after 24 hours.",
       "default": "none",
       "options": [
         {
@@ -242,7 +243,7 @@
         },
         {
           "value": "time",
-          "label": "Same as your current time (not reset after 24h)"
+          "label": "Current time, no reset"
         },
         {
           "value": "custom",

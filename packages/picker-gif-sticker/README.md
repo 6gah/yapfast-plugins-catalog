@@ -10,8 +10,8 @@ Picking a GIF or a sticker puts its link in the message box instead of sending i
 
 | Setting | |
 | --- | --- |
-| When you pick a GIF | Put its link in the message box / Send it at once (default: Put its link in the message box). GifPaste. Yapfast sends a GIF at once, and puts its link in the message box when you hold Shift. |
-| When you pick a sticker | Put its link in the message box / Send it at once (default: Put its link in the message box). Like StickerPaste, but not the same: the box gets the sticker's picture link, not the sticker itself, so it posts a picture and animated stickers do not animate. |
+| When you pick a GIF | Link in message box / Send it at once (default: Link in message box). GifPaste. Yapfast sends a GIF at once, and puts its link in the message box when you hold Shift. |
+| When you pick a sticker | Link in message box / Send it at once (default: Link in message box). Like StickerPaste, but not the same: the box gets the sticker's picture link, not the sticker itself, so it posts a picture and animated stickers do not animate. |
 | The GIF tab opens on | Your favourites / Trending (default: Your favourites). BetterGifPicker. What shows before you search. |
 
 ## Permissions

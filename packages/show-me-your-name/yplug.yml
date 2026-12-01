@@ -25,7 +25,7 @@ steps:
   - open: "Lantern (open source)/dev"
   - open: general
   - assert: {ui_contains: "mvrcus [Marcus]"}
-  - menu: {target: user, of: "1400000000000000011", row: Set SMYN Nickname}
+  - menu: {target: user, of: "1400000000000000011", row: Set SMYN nickname}
   - assert: {ui_contains: "A nickname only you see", no_fault: true}
   - key: escape
   - disable

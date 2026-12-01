@@ -17,7 +17,7 @@ Shows the accounts someone has linked to their Discord (Steam, Spotify, GitHub a
 | Keep a profile's accounts for (minutes) | integer, default 10. A kept answer costs no request. |
 | Layout | Logos in a row / A list (default: Logos in a row). Logos in a row, as the original draws them, or one row for each account with its name and service. |
 | Logo size (pixels) | integer, default 32 |
-| Space between logos | Compact / Cozy / Roomy (default: Cozy) |
+| Space between logos | Compact / Cozy / Roomy (default: Compact) |
 | Most accounts shown | integer, default 0. 0 shows them all; the rest are named on a +N mark. |
 | Order | As their profile lists them / By service / By account name (default: As their profile lists them) |
 | Name the service on hover | Switch, on by default. Steam: ada instead of ada. |
@@ -49,3 +49,4 @@ Shows the accounts someone has linked to their Discord (Steam, Spotify, GitHub a
 - An Xbox account with no address opens its xbox.com page, as Equicord does; GitHub organisations are kept in one list of at most 64 accounts.
 - Added: the logo size, the layout (logos or list), the order, at most N accounts with +N, naming the service on hover, verified marks on or off, opening or copying on a press, a services list that shows only the listed or all but them (BetterDiscord's per-service switches), GitHub organisations (Equicord) as GitHub logos that open them, cached for the same minutes, and a surface choice (card, DM panel, full profile).
 - Removed from the first port: the 'On the full profile' setting and its read choice, which drew a second Connections row where Yapfast already has one.
+- Space between logos defaults to Compact like Vencord's.

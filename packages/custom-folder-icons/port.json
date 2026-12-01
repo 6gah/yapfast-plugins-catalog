@@ -19,8 +19,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "CF",
-    "colour": "#0891b2"
+    "symbol": "folder",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Checked, not built in: Yapfast shows a folder's name and colour as Discord has them and can't change either (renaming and recolouring folders is listed as Later; the server-list-undo port adds a folder settings dialog), and a closed folder shows its servers' icons; there is no picture for a folder. This adds a local picture and a local colour that only this computer sees.",
@@ -41,6 +41,12 @@
         "CustomFolderIcons"
       ]
     },
-    "settings": {}
+    "settings": {
+      "Equicord": {
+        "solidIcon": {
+          "note": "dropped: the folder's colour is its background while closed (Yapfast's folder mark); a solid-ground switch is a leftover"
+        }
+      }
+    }
   }
 }

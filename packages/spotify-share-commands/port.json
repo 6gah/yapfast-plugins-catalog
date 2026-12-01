@@ -16,8 +16,8 @@
     "commands"
   ],
   "icon": {
-    "glyph": "♪",
-    "colour": "#1db954"
+    "symbol": "send-horizontal",
+    "colour": "#2a9da8"
   },
   "differs": [
     "/album and /artist share a Spotify search link for the album or artist's name: Yapfast's Spotify answer carries the track's ID but not the album's or artist's.",

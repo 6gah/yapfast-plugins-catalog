@@ -17,8 +17,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "HT",
-    "colour": "#7c3aed"
+    "symbol": "ellipsis",
+    "colour": "#e0553f"
   },
   "differs": [
     "Yapfast already shows Discord's typing dots on a DM's own row in the sidebar (crates/yapfast-iced/src/sidebar/dms.rs) and a typing strip above the composer; only the Home button had no indicator, so this port adds just that.",

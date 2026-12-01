@@ -17,6 +17,7 @@ Shows the local time of users in profiles and message headers. Set someone's tim
 | Recipient Timezone In Dms | Switch, off by default. In DMs, show the recipient's timezone on your messages |
 | Show Profile Time | Switch, on by default. Show time in profiles |
 | Use Database | Switch, on by default. Enable database for getting user timezones |
+| Database URL | string, default https://timezone.creations.works. Database URL for timezone storage (its list is read at /list). |
 | Prefer Database Over Local | Switch, on by default. Prefer database over local storage for timezones |
 | Show Local Timezone | Switch, off by default. Show Local Timezone instead of just local |
 | Show seconds | Switch, off by default |
@@ -39,3 +40,4 @@ Shows the local time of users in profiles and message headers. Set someone's tim
 - The database is read from timezone.creations.works only: a plugin's manifest names its hosts exactly, so the original's Database URL setting isn't offered. Set Timezone on Database and Reset Database Timezone need the site's Discord sign-in, which keeps a session cookie; plugins can't hold cookies, so they are left out and the page says so, and the start-up notice asking to set yours isn't shown.
 - In DMs, the recipient's time on your messages needs one of their messages on screen first, because Yapfast doesn't name a DM's other person to a decoration.
 - Added: a list of everyone's local timezones on the plugin's page with Change and Delete, a friend picker, Their local time in a person's menu, seconds, and how often the database is read again.
+- Added Database URL (Equicord's database URL for timezone storage).

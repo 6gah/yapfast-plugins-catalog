@@ -27,8 +27,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "文A",
-    "colour": "#2563eb"
+    "symbol": "translate",
+    "colour": "#4f7be8"
   },
   "differs": [
     "No automatic translation of what you send: a send hook has 25 ms and a translation takes a request. The composer button (or its keybind) translates your draft in place before you send.",
@@ -61,26 +61,23 @@
         "receivedInput": "from",
         "receivedOutput": "to",
         "sentInput": "draft_from",
-        "sentOutput": "draft_to"
+        "sentOutput": "draft_to",
+        "autoTranslate": {
+          "note": "impossible: a send hook has 25 ms and a translation takes a request; the composer button translates the draft in place. needs-host-API: async message_pre_send"
+        },
+        "showAutoTranslateTooltip": {
+          "note": "impossible: see autoTranslate"
+        }
       },
       "Equicord": "Vencord",
       "BetterDiscord": {
         "engines.translator": {
           "to": "service",
-          "how": "map",
-          "map": {
-            "googleapi": "google",
-            "deepl": "deepl"
-          }
+          "accept": "BD's typed engine name became a select of the services this port speaks"
         },
         "engines.backup": {
           "to": "backup",
-          "how": "map",
-          "map": {
-            "----": "none",
-            "googleapi": "google",
-            "deepl": "deepl"
-          }
+          "accept": "see engines.translator"
         },
         "choices.received.input": "from",
         "choices.received.output": "to",
@@ -89,7 +86,10 @@
         "general.addTranslateButton": "button",
         "general.addQuickTranslateButton": "hover_button",
         "general.sendOriginalMessage": "send_original",
-        "general.showOriginalMessage": "original",
+        "general.showOriginalMessage": {
+          "to": "original",
+          "accept": "on here: the translation is a line under the message and the original stays as Vencord shows it"
+        },
         "general.useSpoilerInOriginal": "spoiler_original",
         "exceptions.wordStart": {
           "to": "exceptions",
@@ -99,6 +99,9 @@
         "prefixes.translationPrefixData": {
           "to": "prefixes",
           "how": "list"
+        },
+        "general.usePerChatTranslation": {
+          "note": "dropped: one language pair for every conversation; per-conversation languages are a leftover (storage per room + the page)"
         }
       }
     }

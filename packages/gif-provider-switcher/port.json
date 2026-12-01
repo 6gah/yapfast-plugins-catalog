@@ -17,8 +17,8 @@
     "picker"
   ],
   "icon": {
-    "glyph": "GIF",
-    "colour": "#d1457a"
+    "symbol": "gif",
+    "colour": "#4f7be8"
   },
   "differs": [
     "A plugin can't change the provider behind Yapfast's own GIF picker, so this is a GIFs tab of the picker of its own.",

@@ -19,8 +19,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "✍",
-    "colour": "#7c5cd6"
+    "symbol": "pen",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The composer switch is the same pen icon both ways, on a red wash while signing is on (the original strikes it through in red: Yapfast has no struck pen icon), and the menu row is on the composer's menu.",
@@ -29,5 +29,17 @@
     "The menu row is always there: Equicord's switch to leave it out of the chat input menu has no Yapfast equivalent, as a manifest's menu row can't depend on a setting."
   ],
   "notes": [],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "textHeader": "header",
+        "showIcon": "show_button",
+        "isEnabled": "start_on",
+        "contextMenu": {
+          "note": "impossible: a manifest's menu row can't depend on a setting. needs-host-API: menu row when setting"
+        }
+      }
+    }
+  }
 }

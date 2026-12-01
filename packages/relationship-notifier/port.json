@@ -15,8 +15,8 @@
     "friends"
   ],
   "icon": {
-    "glyph": "⚑",
-    "colour": "#b91c1c"
+    "symbol": "user-minus",
+    "colour": "#e0553f"
   },
   "differs": [
     "The notification is a Yapfast toast drawn as one of Yapfast's own list rows (Yapfast's frame already names the plugin, and the original's 4rem rounded picture is not drawn): the person's round avatar or the server's icon, 40 px, and the line; a click opens the person's profile. Or a system notification, or both, as you choose.",

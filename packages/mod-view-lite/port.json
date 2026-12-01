@@ -1,8 +1,8 @@
 {
   "original": [
     {
-      "name": "Mod View (open mod view on a server member, pull request #345)",
-      "mod": "Yapfast (the owner's own pull request, modelled on Discord's Mod View)",
+      "name": "Mod View (open mod view on a server member)",
+      "mod": "Yapfast (after Discord's Mod View)",
       "url": "https://github.com/yapfast/yapfast/pull/345",
       "license": "GPL-3.0-or-later",
       "authors": [
@@ -17,8 +17,8 @@
     "permissions"
   ],
   "icon": {
-    "glyph": "⛨",
-    "colour": "#4a6fd8"
+    "symbol": "gavel",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Name: the plugin's id and slug stay `mod-view-lite` so installs keep working; its display name is now `Mod View`, since it is no longer a read-only lite version.",

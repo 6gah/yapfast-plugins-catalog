@@ -15,7 +15,7 @@ Mark every server (and, if you like, your direct messages) read with one button 
 | Muted servers | Switch, on by default. Include servers you muted, as Vencord does. Off: they keep their unread marks. |
 | Direct messages | Switch, off by default. Mark your direct messages and group chats read too (the first 200 conversations of the sidebar). |
 | Which servers | heading. The original's Server Black List, with an allow list as well. |
-| Servers it works on | Every server / Every server except the ones listed / Only the servers listed (default: Every server) |
+| Servers it works on | Every server / All except listed / Only the servers listed (default: Every server). All except listed marks every server except the ones listed. |
 | Leave out these servers | server. Their unread marks stay when you press the button. |
 | Only these servers | server. The button marks only these servers read. |
 | The button | heading |
@@ -35,6 +35,6 @@ Mark every server (and, if you like, your direct messages) read with one button 
 
 - Yapfast draws a plugin's rail button with the Plugins glyph and ignores its icon (host bug: the manifest documents a rail item's icon but the rail tile never reads it), so the button shows as Plugins with a tooltip saying Read All; the icon is set to check (the nearest to Equicord's double check) for when that is fixed. Equicord's compact text button and BetterDiscord's text tile are not drawn. Vencord's button sits above the server list; Yapfast's rail items sit at its foot (needs-host-API: rail item position).
 - Yapfast gives a plugin no unread or mention counts, so the button asks Discord to mark each server read and a server with nothing new is left as it is. BetterDiscord's separate unread, pinged and muted choices become: Servers, Muted servers (on by default, as Vencord marks every server; off lets muted servers keep their marks) and Direct messages. Its right-click menu isn't possible on a rail button, so /read-all takes servers, dms or all for the same choices.
-- Direct messages: BetterDiscord marks only DMs with a mention; here every DM and group chat among the first 200 of the sidebar is marked read (needs-host-API: unread and mention counts on rooms.list).
+- Direct messages: BetterDiscord marks only DMs with a mention; here every DM and group chat among the first 200 of the sidebar is marked read Yapfast now says which rooms are unread (rooms.list unread and mentions, host-r19), but only for the server that is open and the DM home, so a server's other channels can't be told from the list, and a DM is marked read without asking whether it was unread..
 - Not here: BetterDiscord's Clear Mentions button in the Inbox's mentions popout, because a plugin can't add a button to Yapfast's inbox (needs-host-API: an inbox header slot, and a call that clears the mentions list).
 - Added: Server Black List is a picker of your servers by name and icon, with an allow list as well (Servers it works on), a note saying how many were marked, and /read-all.

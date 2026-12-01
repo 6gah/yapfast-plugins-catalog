@@ -18,8 +18,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "🔗",
-    "colour": "#4f9fd6"
+    "symbol": "link",
+    "colour": "#d4559a"
   },
   "differs": [
     "Not possible here: the original copies an activity button's address (right-click a button such as Watch or Join on someone's activity). Discord sends other people's buttons to a client as labels only and hands the addresses out through an activity metadata request, which Yapfast doesn't make for plugins, so no button address can be copied.",

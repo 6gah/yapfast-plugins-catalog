@@ -1,11 +1,11 @@
-# Reverse Image Search: the sticker row (Search Sticker) lists the engines that are on in a dialog; each one opens its
+# Reverse Image Search: the sticker row (Search sticker) lists the engines that are on in a dialog; each one opens its
 # own address with the sticker's picture address (https://media.discordapp.net/stickers/<id>.png?size=320) in
 # Yapfast's leave-the-app question (yplug prints it as OPEN-LINK ASK). The engine switches change the list, "all_row"
 # the All entry, and "row" skips the list for one engine or for all of them.
 room: memes
 steps:
   - wait: 300
-  - menu: {target: sticker, row: "Search Sticker"}
+  - menu: {target: sticker, row: "Search sticker"}
   - wait: 400
   - assert: {ui_contains: "this sticker"}
   - assert: {ui_contains: "  Yandex\n"}
@@ -22,7 +22,7 @@ steps:
   - setting: {key: saucenao, value: false}
   - setting: {key: all_row, value: false}
   - wait: 300
-  - menu: {target: sticker, row: "Search Sticker"}
+  - menu: {target: sticker, row: "Search sticker"}
   - wait: 400
   - assert: {ui_contains: "Search Image"}
   - assert: {ui_not_contains: "  Yandex\n", ui_contains: "  IQDB\n"}
@@ -33,13 +33,13 @@ steps:
   - setting: {key: tracemoe, value: true}
   - setting: {key: google, value: true}
   - wait: 300
-  - menu: {target: sticker, row: "Search Sticker"}
+  - menu: {target: sticker, row: "Search sticker"}
   - wait: 400
   - assert: {ui_contains: "  trace.moe (anime scenes)\n"}
   - key: escape
   # row = one engine: no list, straight to its question
   - setting: {key: row, value: tineye}
-  - menu: {target: sticker, row: "Search Sticker"}
+  - menu: {target: sticker, row: "Search sticker"}
   - wait: 400
   - assert: {ui_contains: "tineye.com", ui_not_contains: "Search Image"}
   - key: escape
@@ -48,10 +48,10 @@ steps:
   - wait: 300
   - menu: {target: image, of: picture, row: Search Image}
   - assert: {ui_contains: "no address a search engine could open"}
-  - menu: {target: server, of: "the hangout", row: Search Server Icon}
+  - menu: {target: server, of: "the hangout", row: Search server icon}
   - assert: {ask_contains: "Servers"}
   - setting: {key: row, value: bing}
-  - menu: {target: user, of: Marcus, row: Search Avatar}
+  - menu: {target: user, of: Marcus, row: Search avatar}
   - assert: {ui_contains: "no picture of", no_fault: true}
   - setting: {key: user_avatars, value: false}
   - setting: {key: server_icons, value: false}

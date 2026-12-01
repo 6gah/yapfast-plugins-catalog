@@ -23,8 +23,8 @@
     "roles"
   ],
   "icon": {
-    "glyph": "✦",
-    "colour": "#7c3aed"
+    "symbol": "star",
+    "colour": "#d4559a"
   },
   "differs": [
     "No badge pictures: the original's whole look is Discord's profile badge pictures after the name, and here they are text badges. Yapfast has no read of Discord's profile badges (Nitro, HypeSquad, early supporter) or the Equicord and Vencord donor and contributor badges, so it shows server badges (OWNER, ADMIN, MOD, BOT and the top role) as text badges after the name, at most three, in a fixed order rather than the original's drag-to-reorder row.",

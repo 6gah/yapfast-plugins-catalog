@@ -18,8 +18,8 @@
     "privacy"
   ],
   "icon": {
-    "glyph": "X",
-    "colour": "#0891b2"
+    "symbol": "video-off",
+    "colour": "#2fa66a"
   },
   "differs": [
     "The original patches Discord's voice state so the camera flag is always false. Yapfast has no flag to patch, so the port watches the call (voice_state) and turns your camera off with voice.set_camera whenever it comes on. The camera can flicker on for a moment before the host turns it off.",

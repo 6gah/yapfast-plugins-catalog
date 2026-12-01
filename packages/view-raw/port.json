@@ -32,8 +32,8 @@
     "developer"
   ],
   "icon": {
-    "glyph": "<>",
-    "colour": "#5865f2"
+    "symbol": "code",
+    "colour": "#5b6b85"
   },
   "differs": [
     "The raw data is what Yapfast holds for a message, person, profile, conversation, server or role (the answers of messages.get, people.get, people.profile, rooms.get, servers.list and servers.details), not Discord's own objects, so some of Discord's fields are not there.",
@@ -47,5 +47,35 @@
     "A message's raw data is written the way Discord does: bare ids, and the conversation as channel_id (and guild_id for a server), not Yapfast's d:/discord: ids."
   ],
   "notes": [],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "on by default here (off in the original): the menu is where the second action lives"
+        },
+        "sortKeys": {
+          "note": "not needed: the plugin's JSON library always writes keys alphabetically (the original's default)"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "a Yapfast hover button has one click: it views or copies; the other action is the menu row"
+        }
+      },
+      "Equicord": {
+        "messageContextMenu": {
+          "to": "message_menu",
+          "accept": "see Vencord"
+        },
+        "sortKeys": {
+          "note": "not needed: see Vencord"
+        },
+        "clickMethod": {
+          "to": "click_method",
+          "accept": "see Vencord"
+        }
+      }
+    }
+  }
 }

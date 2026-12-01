@@ -11,6 +11,7 @@ Custom avatars for people, from the shared UserPFP database and from a list of y
 | Setting | |
 | --- | --- |
 | Use the shared UserPFP database | Switch, on by default. Downloads its list (about half a megabyte) from userpfp.github.io now and then. |
+| Database address | string, default https://userpfp.github.io/UserPFP/source/data.json. Where the avatar list is read from. |
 | Hours before the database is fetched again | integer, default 24 |
 | Show your own database avatar too | Switch, on by default |
 | Avatars of your own (old) | A list: User ID, PNG/GIF URL. Moved to Avatars of your own on the plugin's page. |
@@ -30,6 +31,7 @@ Custom avatars for people, from the shared UserPFP database and from a list of y
 - The database is fetched by this plugin at most once every hours you choose and kept on this computer, the avatar addresses themselves are fetched by Yapfast as it draws a person.
 - Yapfast draws a plugin’s avatar for a person on their profile card today, and not yet on message rows or the member list; this port answers for every place a person is drawn, so more of them show it as Yapfast wires them.
 - The original's Override Server Avatars isn't there: a plugin isn't told whether someone has a server avatar, so your avatar and the database's are used in servers too (the original's default).
+- Added Database address (UserPFP's URL to load database from).
 
 ## Notes
 

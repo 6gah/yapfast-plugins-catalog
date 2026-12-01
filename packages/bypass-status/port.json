@@ -28,8 +28,8 @@
     "status"
   ],
   "icon": {
-    "glyph": "BS",
-    "colour": "#059669"
+    "symbol": "moon",
+    "colour": "#e0553f"
   },
   "differs": [
     "Checked against Yapfast's own features (Settings > Notifications, per-server and per-channel levels, the status menu): nothing lets a message notify while the status is Do Not Disturb (docs/discord/messages.md says nothing notifies then), so the whole plugin is ported.",
@@ -51,6 +51,28 @@
       "BetterDiscord": [
         "PriorityDM"
       ]
+    },
+    "settings": {
+      "Equicord": {
+        "guilds": {
+          "note": "page: servers picked by name on the plugin's page"
+        },
+        "channels": {
+          "note": "page: channels and group chats picked by name on the plugin's page"
+        },
+        "users": {
+          "note": "page: people picked by name on the plugin's page"
+        },
+        "allowOutsideOfDms": "people_in_servers",
+        "notificationSound": "play_sound",
+        "respectSilentPings": "respect_silent",
+        "statusToUse": "status_to_use"
+      },
+      "BetterDiscord": {
+        "overrideStreamerMode": {
+          "note": "impossible: a plugin can't read streamer mode. needs-host-API: streamer mode state"
+        }
+      }
     }
   }
 }

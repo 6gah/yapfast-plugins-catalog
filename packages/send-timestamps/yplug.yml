@@ -15,7 +15,7 @@ steps:
   - send: "meet at `18:30` ok"
   - assert: {wire_contains: "`18:30`"}
   # the picker: Copy gives <t:unix:f>, a relative format and Insert puts <t:unix:R> in the draft
-  - menu: {target: composer, row: "Insert Timestamp"}
+  - menu: {target: composer, row: "Insert timestamp"}
   - assert: {slot_contains: {dialog: "Timestamp Picker"}}
   - press: {slot: dialog, button: copy}
   - assert: {clipboard_contains: "<t:"}

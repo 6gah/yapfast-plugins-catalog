@@ -3,7 +3,7 @@
 room: general
 steps:
   - hover: {of: picture, button: toggle}
-  - assert: {slot_contains: {message.actions: "Hide Media"}, decoration_contains: "Media Hidden", ui_contains: "Media Hidden"}
+  - assert: {slot_contains: {message.actions: "Hide media"}, decoration_contains: "Media Hidden", ui_contains: "Media Hidden"}
   - setting: {key: placeholder, value: false}
   - assert: {ui_not_contains: "Media Hidden"}
   - setting: {key: button, value: false}

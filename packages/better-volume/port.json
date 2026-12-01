@@ -17,8 +17,8 @@
     "volume"
   ],
   "icon": {
-    "glyph": "%",
-    "colour": "#059669"
+    "symbol": "volume-2",
+    "colour": "#2fa66a"
   },
   "differs": [
     "Yapfast already has per-person volume: a person's menu in a call has User volume and Stream volume sliders that go up to 400 percent (crates/yapfast-iced/src/call/popups/person.rs:231-247, crates/yapfast-core/src/volume.rs:21). This port adds only what is missing: a number field, as the original's.",

@@ -5,33 +5,52 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/sendTimestamps",
       "license": "GPL-3.0-or-later",
-      "authors": ["Ven", "Tyler", "Grzesiek11"]
+      "authors": [
+        "Ven",
+        "Tyler",
+        "Grzesiek11"
+      ]
     },
     {
       "name": "SendTimestamps",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/sendTimestamps",
       "license": "GPL-3.0-or-later",
-      "authors": ["Ven", "Tyler", "Grzesiek11"]
+      "authors": [
+        "Ven",
+        "Tyler",
+        "Grzesiek11"
+      ]
     },
     {
       "name": "InsertTimestamps",
       "mod": "BetterDiscord",
       "url": "https://github.com/Vendicated/BetterDiscordPlugins/tree/main/Plugins/InsertTimestamps",
       "license": "GPL-3.0-or-later",
-      "authors": ["Vendicated"]
+      "authors": [
+        "Vendicated"
+      ]
     },
     {
       "name": "ReplaceTimestamps",
       "mod": "BetterDiscord",
       "url": "https://github.com/domi-btnr/BetterDiscordStuff/tree/development/src/plugins/ReplaceTimestamps",
       "license": "GPL-3.0-or-later",
-      "authors": ["domi.btnr"]
+      "authors": [
+        "domi.btnr"
+      ]
     }
   ],
   "category": "Chat",
-  "tags": ["composer", "commands", "time"],
-  "icon": { "glyph": "◷", "colour": "#5865f2" },
+  "tags": [
+    "composer",
+    "commands",
+    "time"
+  ],
+  "icon": {
+    "symbol": "timer",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "The format words follow Yapfast's language, not its own 12-hour clock and date-format settings. needs-host-API: app clock/date format read.",
     "The originals' picker is a native date-and-time control; Yapfast has none, so the dialog has a date field (2026-12-24, or the order the Date order setting says) and a time field (18:30 or 6:30 pm), with Now, +1 hour, +1 day and +1 week buttons to move them. A field that can't be read is replaced by today's date or the time now, and the dialog says so.",

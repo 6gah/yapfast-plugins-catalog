@@ -45,7 +45,7 @@ Keeps deleted messages on screen and remembers edits, with ghost-ping detection,
 | Sort Newest | Switch, on by default. Sort logs by newest. |
 | Show Where Message Is From | Switch, off by default. Show message channel/author name and server name |
 | Messages To Display At Once In Logs | integer, default 100. Number of messages to display at once in logs & number of messages to load when loading more messages in logs. |
-| Export Format | JSON / Plain text (default: JSON). What Export Logs writes. Import Logs reads the JSON file, Equicord's own format. |
+| Export Format | JSON / Plain text (default: JSON). What Export logs writes. Import logs reads the JSON file, Equicord's own format. |
 | Notify On Ghost Pings | Switch, off by default. Show a notification when a message that mentioned you is deleted. |
 
 ## Commands

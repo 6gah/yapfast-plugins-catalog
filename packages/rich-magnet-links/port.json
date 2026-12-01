@@ -19,8 +19,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "∩",
-    "colour": "#dc2626"
+    "symbol": "download",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The link is shown as the file's name in bold, as the original's pill shows the name, through a decoration's replace: on your screen only, and copying, replying or editing take the real link. The pill's magnet icon and its click are not possible in replaced text (replaced words are markdown, and a magnet address is not an autolink), so the card under the message carries the Open in torrent app button; Open asks first, as every link Yapfast opens does.",

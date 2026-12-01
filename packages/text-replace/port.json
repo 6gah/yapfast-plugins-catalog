@@ -17,8 +17,8 @@
     "automation"
   ],
   "icon": {
-    "glyph": "A→B",
-    "colour": "#4f7cff"
+    "symbol": "refresh-cw",
+    "colour": "#4f7be8"
   },
   "differs": [
     "One list instead of Vencord's two (string rules and regex rules): each rule has a Regular expression switch, and Export JSON writes Vencord's two lists back out.",

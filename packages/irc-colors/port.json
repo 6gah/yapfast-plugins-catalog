@@ -17,8 +17,8 @@
     "names"
   ],
   "icon": {
-    "glyph": "#",
-    "colour": "#5a9bd4"
+    "symbol": "brush",
+    "colour": "#d4559a"
   },
   "differs": [
     "Yapfast's identity answers colour a name wherever it shows a person (messages, mentions, the member list, the voice list), and a plugin isn't told where a name is drawn, so the original's Member list colors switch (leave the member list's role colours alone) isn't offered.",
@@ -34,7 +34,10 @@
         "saturation": "saturation",
         "seed": "seed",
         "applyColorOnlyToUsersWithoutColor": "only_uncoloured",
-        "applyColorOnlyInDms": "only_dms"
+        "applyColorOnlyInDms": "only_dms",
+        "memberListColors": {
+          "note": "mapped: the identity colour applies in the member list as everywhere else (Yapfast's identity has no per-place choice)"
+        }
       },
       "Equicord": "Vencord"
     }

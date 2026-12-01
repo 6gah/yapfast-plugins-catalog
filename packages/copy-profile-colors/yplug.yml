@@ -13,7 +13,7 @@ steps:
   - setting: {key: upper, value: true}
   - setting: {key: accent, value: false}
   - setting: {key: toast, value: false}
-  - menu: {target: user, of: Marcus, row: "Copy Server Profile Colors"}
+  - menu: {target: user, of: Marcus, row: "Copy server profile colors"}
   - wait: 300
   - assert: {ask_contains: "server: Some("}
   - disable

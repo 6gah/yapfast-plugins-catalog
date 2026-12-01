@@ -18,8 +18,8 @@
     "backup"
   ],
   "icon": {
-    "glyph": "◉",
-    "colour": "#8a5cd6"
+    "symbol": "history",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Yapfast can't read your servers' member lists or your server list, so the original's \"every member of every server you are in\" isn't possible: this remembers the people who write in what you open or receive, and the conversations.",

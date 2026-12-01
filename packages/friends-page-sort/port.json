@@ -39,8 +39,8 @@
     "sort"
   ],
   "icon": {
-    "glyph": "FS",
-    "colour": "#db2777"
+    "symbol": "filters-horizontal",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Checked against Yapfast's own friends page (crates/yapfast-iced/src/friends/mod.rs): it has the Online, All and Pending tabs and a search, and the profile already shows 'Friends Since' and the Mutual Friends and Mutual Servers tabs (profile/full.rs). Those are not repeated. It has no sort, no per-row dates, no mutual servers on rows, no favorites and no hiding: this port adds those.",
@@ -73,7 +73,33 @@
         "settings.general.addFavorizedCategory": "add_favorized_category",
         "settings.general.addHiddenCategory": "add_hidden_category",
         "settings.general.addRelationshipDate": "add_relationship_date",
-        "settings.general.addMutualGuild": "add_mutual_guild"
+        "settings.general.addMutualGuild": "add_mutual_guild",
+        "general.addTotalAmount": {
+          "note": "impossible: the friends page's tabs take no plugin text. needs-host-API: friends tab counts"
+        },
+        "general.addBlockedCategory": {
+          "note": "impossible: no plugin tabs on the friends page. needs-host-API: friends page tab"
+        },
+        "general.addIgnoredCategory": {
+          "note": "impossible: see general.addBlockedCategory"
+        },
+        "general.addSortOptions": {
+          "note": "mapped: sort_by and sort_reverse (the page has no clickable headers)"
+        },
+        "general.addMutualGuild": {
+          "to": "add_mutual_guild",
+          "accept": "off here: it costs one profile read per friend every few seconds"
+        }
+      },
+      "Vencord": {
+        "showDates": {
+          "note": "impossible: the Pending page takes no marks. needs-host-API: friend request row marks"
+        }
+      },
+      "Equicord": {
+        "showDates": {
+          "note": "impossible: see Vencord showDates"
+        }
       }
     }
   }

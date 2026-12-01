@@ -5,19 +5,31 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/betterSessions",
       "license": "GPL-3.0-or-later",
-      "authors": ["amia"]
+      "authors": [
+        "amia"
+      ]
     },
     {
       "name": "BetterSessions",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/betterSessions",
       "license": "GPL-3.0-or-later",
-      "authors": ["amia"]
+      "authors": [
+        "amia"
+      ]
     }
   ],
   "category": "Notifications",
-  "tags": ["sessions", "devices", "security", "notifications"],
-  "icon": { "glyph": "▣", "colour": "#5865f2" },
+  "tags": [
+    "sessions",
+    "devices",
+    "security",
+    "notifications"
+  ],
+  "icon": {
+    "symbol": "keyboard",
+    "colour": "#e0553f"
+  },
   "differs": [
     "The original changes Discord's own Settings > Devices page (a platform badge on the icon, your name, a Rename button, a NEW tag, exact time on hover). Yapfast has no such page, so the same list is drawn on the plugin's own settings page and in a dialog (/sessions), as Yapfast's own rows: an icon in a tone for the system, the name, a NEW badge, a Rename button, then the system, app, place and last-used time.",
     "The original's coloured platform logos (Chrome, Firefox, Edge, Safari...) and per-system colours are Yapfast icons (globe for browsers, message for Discord apps, headphones for Discord VR, id for unknown) in a tone per system (Windows accent, Linux warning, Android success, Mac and iOS normal, Horizon link): a plugin draws Yapfast's icons and tones, not its own pictures or colours.",

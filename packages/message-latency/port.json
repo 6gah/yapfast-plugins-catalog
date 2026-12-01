@@ -16,8 +16,8 @@
     "diagnostics"
   ],
   "icon": {
-    "glyph": "⏱",
-    "colour": "#8a6bd1"
+    "symbol": "triangle-alert",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The delay is a small badge after the author's name, with the delay in words and the original's tooltip, in place of the signal icon before it (a plugin's author-line badge holds words, not a drawing). Its colour follows the original's: gold over the threshold, red at twice the threshold, grey from two minutes. A line under the message is a setting.",
@@ -32,7 +32,13 @@
         "showMillis": "millis",
         "ignoreSelf": {
           "to": "own",
-          "how": "not"
+          "map": {
+            "True": false,
+            "False": true
+          }
+        },
+        "detectDiscordKotlin": {
+          "note": "impossible: a message carries no client information. needs-host-API: message nonce/client flags"
         }
       },
       "Equicord": "Vencord"

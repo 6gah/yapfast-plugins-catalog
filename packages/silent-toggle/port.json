@@ -17,8 +17,8 @@
     "notifications"
   ],
   "icon": {
-    "glyph": "⊘",
-    "colour": "#6b5bd6"
+    "symbol": "bell-off",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Added: a keybind, a per-conversation switch, start-on, and a toast when it changes.",
@@ -34,11 +34,7 @@
       "Vencord": {
         "persistState": {
           "to": "persist",
-          "how": "map",
-          "map": {
-            "true": "channels",
-            "false": "none"
-          }
+          "accept": "the on/off became none, per conversation or across restarts"
         },
         "autoDisable": "auto_disable"
       },

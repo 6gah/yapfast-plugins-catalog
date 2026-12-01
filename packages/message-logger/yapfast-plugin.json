@@ -40,11 +40,11 @@
       "notifications"
     ]
   },
-  "header_buttons": [{ "label": "Open Logs", "action": "open-logs", "icon": "history" }],
+  "header_buttons": [{ "label": "Open logs", "action": "open-logs", "icon": "history" }],
   "menus": [
     {
       "target": "message",
-      "label": "Message Edit History",
+      "label": "Message edit history",
       "icon": "history",
       "action": "history"
     },

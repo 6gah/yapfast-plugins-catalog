@@ -16,8 +16,8 @@
     "utility"
   ],
   "icon": {
-    "glyph": "⇆",
-    "colour": "#2d7fb8"
+    "symbol": "refresh-cw",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Convert Units is a row in the message's menu (the original's is a hover-bar button); the conversion shows under the message in muted italics with a Dismiss, as \"10 km = 6.21 mi\" pairs rather than the message rewritten, and without the original's icon. /convert and an optional line under every message with units are added.",

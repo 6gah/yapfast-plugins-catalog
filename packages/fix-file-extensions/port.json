@@ -16,8 +16,8 @@
     "uploads"
   ],
   "icon": {
-    "glyph": ".ext",
-    "colour": "#f59e0b"
+    "symbol": "file",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Added: your own rename rules, and a switch for the built-in list.",

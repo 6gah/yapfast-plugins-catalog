@@ -1,10 +1,24 @@
 {
   "original": [
-    { "name": "TalkInReverse", "mod": "Equicord", "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse", "license": "GPL-3.0-or-later", "authors": ["Tolgchu"] }
+    {
+      "name": "TalkInReverse",
+      "mod": "Equicord",
+      "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/talkInReverse",
+      "license": "GPL-3.0-or-later",
+      "authors": [
+        "Tolgchu"
+      ]
+    }
   ],
   "category": "Fun",
-  "tags": ["composer", "fun"],
-  "icon": { "glyph": "⇄", "colour": "#7b5cd6" },
+  "tags": [
+    "composer",
+    "fun"
+  ],
+  "icon": {
+    "symbol": "arrow-left",
+    "colour": "#e08a3c"
+  },
   "differs": [
     "Added: reversing the order of the words or each word alone as well as every letter, leaving code, links and mentions as written, a keybind, and a toast when the switch changes while the chat bar button is hidden.",
     "The switch is remembered between sessions; the original's lasts until the app closes.",

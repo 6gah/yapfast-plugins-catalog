@@ -7,7 +7,7 @@ steps:
   - hover: {of: "text:check out this clip", button: hide}
   - wait: 400
   - assert: {decoration_contains: "hide"}
-  - menu: {target: channel, row: Hide Channel}
+  - menu: {target: channel, row: Hide channel}
   - wait: 400
   - assert: {ui_not_contains: "THE 1V4????"}
   - setting: {key: hide_popover_button, value: true}

@@ -17,8 +17,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "⧉",
-    "colour": "#4f6bd6"
+    "symbol": "copy",
+    "colour": "#5b6b85"
   },
   "differs": [
     "One Copy row per menu opens a list of what can be copied, instead of a row for each; a click copies it.",
@@ -40,7 +40,38 @@
         "settings.guildCustom": "guild_custom",
         "settings.channelCustom": "channel_custom",
         "settings.voiceCustom": "voice_custom",
-        "settings.roleCustom": "role_custom"
+        "settings.roleCustom": "role_custom",
+        "categoryCustom": {
+          "note": "impossible: no category menu target. needs-host-API: category menu target"
+        },
+        "showButton": {
+          "to": "show_button",
+          "accept": "Copier's string choice became a switch for the message toolbar button"
+        },
+        "userCustom": {
+          "to": "user_custom",
+          "accept": "an empty format hides the Custom Format row; the samples show the replacements"
+        },
+        "messageCustom": {
+          "to": "message_custom",
+          "accept": "see userCustom"
+        },
+        "guildCustom": {
+          "to": "guild_custom",
+          "accept": "see userCustom"
+        },
+        "channelCustom": {
+          "to": "channel_custom",
+          "accept": "see userCustom"
+        },
+        "voiceCustom": {
+          "to": "voice_custom",
+          "accept": "see userCustom"
+        },
+        "roleCustom": {
+          "to": "role_custom",
+          "accept": "see userCustom"
+        }
       }
     }
   }

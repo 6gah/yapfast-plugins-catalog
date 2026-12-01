@@ -15,7 +15,7 @@
     "capabilities": ["network", "messages.read", "servers.read", "messages.send", "storage"],
     "network": ["openrouter.ai", "api.openai.com", "api.groq.com", "generativelanguage.googleapis.com", "api.mistral.ai", "api.deepseek.com", "api.together.xyz"]
   },
-  "menus": [{ "target": "message", "icon": "bot", "label": "Answer With AI", "action": "answer" }],
+  "menus": [{ "target": "message", "icon": "bot", "label": "Answer with AI", "action": "answer" }],
   "settings": [
     { "key": "api_key", "type": "string", "label": "Api Key", "description": "API Key. Kept with this plugin's settings and sent only to the endpoint below.", "default": "", "max_length": 300, "placeholder": "Enter API Key here for your AI endpoint." },
     { "key": "model", "type": "string", "label": "Model", "description": "AI Model to use. As the service names it, such as google/gemini-3-flash-preview on OpenRouter.", "default": "google/gemini-3-flash-preview", "max_length": 120, "placeholder": "e.g. google/gemini-3-flash-preview, openai/gpt-5.2-chat" },
@@ -23,7 +23,7 @@
     { "key": "provider", "type": "select", "label": "Endpoint", "description": "OpenAI Compatible AI Endpoint.", "default": "openrouter",
       "options": [
         { "value": "openrouter", "label": "OpenRouter" }, { "value": "openai", "label": "OpenAI" }, { "value": "groq", "label": "Groq" },
-        { "value": "gemini", "label": "Google Gemini (OpenAI-compatible)" }, { "value": "mistral", "label": "Mistral" },
+        { "value": "gemini", "label": "Google Gemini" }, { "value": "mistral", "label": "Mistral" },
         { "value": "deepseek", "label": "DeepSeek" }, { "value": "together", "label": "Together" }] },
     { "key": "context", "type": "integer", "label": "Context", "description": "Number of previous messages to include as context.", "default": 0, "min": 0, "max": 100 },
     { "key": "names", "type": "bool", "label": "Pass Message Author Name", "description": "Prepend the author's name to the message content when passing it to the AI. This can help the AI distinguish between different users in a conversation.", "default": true },

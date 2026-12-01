@@ -11,7 +11,7 @@ Shows people's pronouns beside their names in chat, from their Discord profile (
 | Setting | |
 | --- | --- |
 | Pronouns format | Lowercase / Capitalized / As the person wrote them (default: Lowercase). The format for pronouns to appear in chat |
-| Pronoun source | Discord / Prefer PronounDB, fall back to Discord / Prefer Discord, fall back to PronounDB / PronounDB (default: Discord). PronounDB (pronoundb.org) lets people set pronouns once for many apps; using it sends it the IDs of the people on screen. Discord's pronouns are read from each author's profile, one every 1.5 s; heavy use can hit Discord's limits. |
+| Pronoun source | Discord / PronounDB, then Discord / Discord, then PronounDB / PronounDB (default: Discord). PronounDB (pronoundb.org) lets people set pronouns once for many apps; using it sends it the IDs of the people on screen. Discord's pronouns are read from each author's profile, one every 1.5 s; heavy use can hit Discord's limits. |
 | Badge style | Quiet, as the time is / Plain / Accent (default: Quiet, as the time is) |
 | Show self | Switch, on by default. Enable or disable showing pronouns for yourself |
 | Show in messages | Switch, on by default. Show pronouns beside names in chat |

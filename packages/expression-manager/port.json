@@ -20,8 +20,8 @@
     "servers"
   ],
   "icon": {
-    "glyph": "+",
-    "colour": "#7c3aed"
+    "symbol": "sticker",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "The menus are a reaction's right-click for a custom emoji, a sticker's menu and a picture's menu in a message; Yapfast has no plugin rows in the expression picker's, a status emoji's or a forum tag's menu, so emoji are cloned from reactions (and a message's emoji through a reaction).",
@@ -31,5 +31,18 @@
     "Copy and open links are rows of the sticker's and emoji's menus, and buttons in the dialog that a setting hides; the original's setting hides its menu rows, which a plugin's fixed rows can't do.",
     "Added: save the emoji, sticker or picture to a file, upload a picture as a sticker as well as an emoji, the server you cloned to last listed first, and the related emoji a cloned sticker gets when its own isn't known."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "editAndDelete": {
+          "note": "impossible: Yapfast's picker takes no plugin edit/delete rows. needs-host-API: expression edit and delete calls"
+        },
+        "stickerCopyAndOpen": "links",
+        "recents": {
+          "note": "impossible: the picker's recents are Yapfast's. needs-host-API: picker recents"
+        }
+      }
+    }
+  }
 }

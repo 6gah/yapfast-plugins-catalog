@@ -17,8 +17,8 @@
     "reviews"
   ],
   "icon": {
-    "glyph": "❝",
-    "colour": "#4338ca"
+    "symbol": "message-square-text",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Reading only. Writing needs ReviewDB's sign-in, which is Discord OAuth with ReviewDB's own app redirecting to ReviewDB's server; Yapfast's oauth.login redirects to the computer itself (PKCE on 127.0.0.1), which ReviewDB's app doesn't allow, so a plugin can't get a ReviewDB token. So there is no Authorize with ReviewDB button, Notify about new reviews, Manage Blocked Users, voting, reporting, deleting or blocking, and the review box says you need to authorize.",
@@ -34,7 +34,10 @@
       "Vencord": {
         "showWarning": "notices",
         "hideTimestamps": "hide_timestamps",
-        "hideBlockedUsers": "hide_blocked"
+        "hideBlockedUsers": "hide_blocked",
+        "notifyReviews": {
+          "note": "dropped: a start-up check of your own new reviews is a leftover (one request at account_ready + a toast)"
+        }
       },
       "Equicord": "Vencord"
     }

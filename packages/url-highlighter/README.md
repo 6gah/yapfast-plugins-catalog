@@ -18,7 +18,7 @@ Points out the links in messages that match your patterns (wildcards, a domain, 
 | Highlight addresses written without http(s):// | Switch, off by default. Such as example.com/page, which neither Discord nor Yapfast makes a link: their words are coloured as a matching link would be. |
 | Bold URLs | Switch, off by default. Make highlighted URLs bold. |
 | In your own messages too | Switch, on by default |
-| Where | Everywhere except the servers and channels listed / Only the servers and channels listed (default: Everywhere except the servers and channels listed) |
+| Where | Everywhere except listed / Only listed (default: Everywhere except listed). Everywhere except listed skips the servers and channels listed; Only listed highlights just those. |
 | In DMs and group DMs | Switch, on by default |
 
 ## Permissions

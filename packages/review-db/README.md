@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Review other users: see what people wrote about someone on ReviewDB, from a User Reviews card on their profile or View Reviews in their menu, and a server's from its menu. A port of Vencord's ReviewDB (reading).
+Review other users: see what people wrote about someone on ReviewDB, from a User Reviews card on their profile or View reviews in their menu, and a server's from its menu. A port of Vencord's ReviewDB (reading).
 
 **Port of** [ReviewDB](https://github.com/Vendicated/Vencord/tree/main/src/plugins/reviewDB) (Vencord, by mantikafasi, Ven, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

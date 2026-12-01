@@ -11,9 +11,9 @@ Renames the files you upload so their names say nothing about you: random charac
 | Setting | |
 | --- | --- |
 | Anonymise file names | Switch, on by default. The master switch (Anonymise by default). Off, your files go up under their own names whatever else is set here. |
-| How a name is made | Random characters / Consistent: one name for every file / Timestamp: the Unix time in milliseconds / Date: the date and time in a format you write / Custom pattern with placeholders (default: Random characters) |
+| How a name is made | Random characters / One name for all files / Unix time (ms) / Date and time format / Custom pattern (default: Random characters). Random characters makes a new name each time. One name for all files reuses a single name. Unix time (ms) uses the time in milliseconds. Date and time format uses a format you write. Custom pattern fills in placeholders. |
 | Random characters length | integer, default 7. How many random characters a name has. |
-| Random characters from | Digits and consonants (Vencord) / Letters and digits, both cases (BetterDiscord) / Letters only / Digits only / Hexadecimal (default: Digits and consonants (Vencord)). Vencord's set is digits and consonants, which never spell a word. BetterDiscord's is every letter and digit. |
+| Random characters from | Digits, consonants / Letters and digits / Letters only / Digits only / Hexadecimal (default: Digits, consonants). Vencord's set is digits and consonants, which never spell a word. BetterDiscord's is every letter and digit. |
 | Consistent file name | string, default image. Every file is called this, then its own extension. |
 | Date format | string, default YYYY-MM-DD_HH-mm-ss-SSS. YYYY, MM, DD, HH, mm, ss and SSS are replaced, in your own time zone. Anything else stays as written. |
 | Pattern | string, default {prefix}{random}{suffix}. Placeholders: {prefix} {suffix} {random} {timestamp} {date} {original}. {date} uses the date format above. |
@@ -23,7 +23,7 @@ Renames the files you upload so their names say nothing about you: random charac
 | Letter case | Leave as generated / Lowercase / Uppercase (default: Leave as generated). Applied to the whole new name. |
 | Keep the original name in it | Switch, off by default. Adds the file's own name (without its extension) after the new one. Anonymising then hides nothing: it is for a tidy, unique name. A pattern places the original itself with {original}. |
 | File extension | Keep as it is / Make lowercase (default: Keep as it is) |
-| Which kinds of files | Every file / Only the extensions listed / Every file except the extensions listed (default: Every file) |
+| Which kinds of files | Every file / Only the extensions listed / All except listed (default: Every file). All except listed anonymises every file except the extensions in the list. |
 | Extensions | string, default png, jpg, jpeg, gif, webp. Separated by commas or spaces, with or without the dot: png, jpg, mp4. A .tar.gz counts as gz. |
 | Send files as spoilers | Switch, off by default. Starts every new name with SPOILER_, so Discord hides the picture until it is clicked (Equicord's Spoiler messages). Also /spoiler. For one file, use the eye on that file in the composer. |
 | Show the button beside the composer | Switch, on by default. The shield, which turns red while file names are not anonymised in this conversation. Its tooltip says why. A click turns anonymising on or off everywhere. |

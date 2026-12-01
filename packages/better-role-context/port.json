@@ -18,8 +18,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "◆",
-    "colour": "#5865f2"
+    "symbol": "crown",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Edit Role is in the menu and the details dialog: it opens the role in the server's settings. When Yapfast has read the server's permissions and they lack Manage Roles, it says so instead.",

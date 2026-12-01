@@ -29,10 +29,10 @@
       "options": ["16", "32", "48", "64", "96", "128", "256", "512", "1024", "2048", "4096"],
       "when": { "show": { "setting": "format", "is": "url" } } },
     { "key": "message_standard", "type": "bool", "label": "List standard emoji from a message too", "description": "Off, a message's menu row lists only its custom emoji.", "default": true },
-    { "key": "several", "type": "select", "label": "When a message has several emoji", "default": "pick",
+    { "key": "several", "type": "select", "label": "When a message has several emoji", "description": "Copy all, one by one copies every emoji after another.", "default": "pick",
       "options": [
         { "value": "pick", "label": "Show them to pick from" },
-        { "value": "all", "label": "Copy them all, one after another" }
+        { "value": "all", "label": "Copy all, one by one" }
       ] },
     { "key": "toast", "type": "bool", "label": "Say what was copied", "default": true }
   ]

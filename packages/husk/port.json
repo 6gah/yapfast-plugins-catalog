@@ -16,8 +16,8 @@
     "emoji"
   ],
   "icon": {
-    "glyph": "☺",
-    "colour": "#e0a526"
+    "symbol": "smile",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Find In Server looks for an emoji of the same name among the conversation's server's emoji, as the original does; the plugin's page also picks one from your servers' emoji by its picture, which fills Emoji Name and Emoji ID.",

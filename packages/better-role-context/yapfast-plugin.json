@@ -14,12 +14,12 @@
   "permissions": { "capabilities": ["servers.read", "people.read", "clipboard.write", "open.app"] },
   "menus": [
     { "target": "role", "icon": "pencil", "label": "Edit Role", "action": "edit" },
-    { "target": "role", "icon": "palette", "label": "Copy Role Color", "action": "copy-colour" },
+    { "target": "role", "icon": "palette", "label": "Copy role color", "action": "copy-colour" },
     { "target": "role", "icon": "copy", "label": "Copy Role ID", "action": "copy-id" },
-    { "target": "role", "icon": "image", "label": "View Role Icon", "action": "view-icon" },
-    { "target": "role", "icon": "users", "label": "View Role Members", "action": "members" },
-    { "target": "role", "icon": "at", "label": "Copy Role Mention", "action": "copy-mention" },
-    { "target": "role", "icon": "shield", "label": "Role Details", "action": "details" }
+    { "target": "role", "icon": "image", "label": "View role icon", "action": "view-icon" },
+    { "target": "role", "icon": "users", "label": "View role members", "action": "members" },
+    { "target": "role", "icon": "at", "label": "Copy role mention", "action": "copy-mention" },
+    { "target": "role", "icon": "shield", "label": "Role details", "action": "details" }
   ],
   "settings": [
     { "key": "icon_format", "type": "select", "label": "Role Icon File Format", "description": "File format to use when viewing role icons", "default": "png",

@@ -5,26 +5,53 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/musicRichPresence",
       "license": "GPL-3.0-or-later",
-      "authors": ["Rini", "Ven", "angelcube", "RuiNtD", "blahajZip", "archeruwu"]
+      "authors": [
+        "Rini",
+        "Ven",
+        "angelcube",
+        "RuiNtD",
+        "blahajZip",
+        "archeruwu"
+      ]
     },
     {
       "name": "MusicRichPresence",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/musicRichPresence",
       "license": "GPL-3.0-or-later",
-      "authors": ["Rini", "Ven", "angelcube", "RuiNtD", "blahajZip", "archeruwu"]
+      "authors": [
+        "Rini",
+        "Ven",
+        "angelcube",
+        "RuiNtD",
+        "blahajZip",
+        "archeruwu"
+      ]
     },
     {
       "name": "LastFMRichPresence",
       "mod": "BetterDiscord",
       "url": "https://betterdiscord.app/plugin/LastFMRichPresence",
       "license": "see the original",
-      "authors": ["dimden", "dzshn", "__snaake"]
+      "authors": [
+        "dimden",
+        "dzshn",
+        "__snaake"
+      ]
     }
   ],
   "category": "Music",
-  "tags": ["activity", "presence", "lastfm", "listenbrainz", "scrobbler"],
-  "icon": { "glyph": "♫", "colour": "#d51007" },
+  "tags": [
+    "activity",
+    "presence",
+    "lastfm",
+    "listenbrainz",
+    "scrobbler"
+  ],
+  "icon": {
+    "symbol": "music",
+    "colour": "#2a9da8"
+  },
   "differs": [
     "Equicord's MusicRichPresence is the same code as Vencord's; every option of Vencord's and BetterDiscord's is here except the two named below.",
     "Clickable links (the song, artist and album names as links) aren't here: needs-host-API: activity.set details_url, state_url and large_url. Its setting is left out rather than shown doing nothing.",
@@ -42,5 +69,49 @@
     "Requests: one a check, every 20 seconds by default (3 a minute), none while Spotify or a game hides the presence. A new ListenBrainz song without MusicBrainz ids costs up to a MusicBrainz search and two cover lookups, kept 15 minutes; Last.fm with the YouTube button costs one page.",
     "It reads whether Spotify is playing (Yapfast's linked Spotify) only to hide the presence, which the install review words as seeing and controlling your Spotify."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Vencord": {
+        "clickableLinks": {
+          "note": "impossible: needs-host-API: activity.set details_url, state_url and large_url"
+        },
+        "statusDisplayType": {
+          "note": "impossible: needs-host-API: activity.set status_display_type"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      },
+      "Equicord": {
+        "clickableLinks": {
+          "note": "impossible: see Vencord"
+        },
+        "statusDisplayType": {
+          "note": "impossible: see Vencord"
+        },
+        "nameFormat": {
+          "to": "name_format",
+          "map": {
+            "NameFormat.StatusName": "status_name",
+            "NameFormat.ServiceName": "service_name",
+            "NameFormat.ArtistFirst": "artist_first",
+            "NameFormat.SongFirst": "song_first",
+            "NameFormat.ArtistOnly": "artist",
+            "NameFormat.SongOnly": "song",
+            "NameFormat.AlbumName": "album"
+          }
+        }
+      }
+    }
+  }
 }

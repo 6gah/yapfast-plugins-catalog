@@ -17,8 +17,8 @@
     "spoilers"
   ],
   "icon": {
-    "glyph": "⚠",
-    "colour": "#b45309"
+    "symbol": "triangle-alert",
+    "colour": "#c9962a"
   },
   "differs": [
     "The original blurs the whole message until it is hovered or clicked. Here the trigger words are covered as spoilers are, each until it is clicked; Yapfast's covers have no reveal on hover, so the original's hover-or-click setting has no match and a click is always what shows them.",
@@ -28,5 +28,14 @@
     "Flagged Words is Yapfast's list editor (a row per word, with Add and Remove) rather than the original's column of text fields that always ends in an empty one.",
     "The page puts the original's Flagged Words first, then the port's rows in two sections (Matching, What is covered), then where it works and the tester."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "onClick": {
+          "note": "mapped: the cover always lifts on a click (Yapfast's spoiler cover has no hover reveal)"
+        }
+      }
+    }
+  }
 }

@@ -66,8 +66,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "🖼",
-    "colour": "#0ea5e9"
+    "symbol": "gif",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Already in Yapfast: holding Shift while you click a GIF puts its link in the message box (crates/yapfast-iced/src/picker/gifs.rs:4, 322; docs/chat-ui.md:241-326). A plain click still sends, and stickers always send at once; there is no setting for either. This plugin makes the link the default for GIFs and stickers, with a choice per kind.",

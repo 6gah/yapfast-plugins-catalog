@@ -16,8 +16,8 @@
     "calls"
   ],
   "icon": {
-    "glyph": "◐",
-    "colour": "#6a7bd6"
+    "symbol": "moon",
+    "colour": "#2fa66a"
   },
   "differs": [
     "The status you had is kept in storage, so it is put back even if the plugin was put to sleep during a long call."

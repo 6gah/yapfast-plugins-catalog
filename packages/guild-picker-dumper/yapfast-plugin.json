@@ -15,12 +15,12 @@
     "capabilities": ["servers.read", "media.read", "files.save"]
   },
   "menus": [
-    { "target": "server", "icon": "download", "label": "Download Emojis", "action": "emojis" },
-    { "target": "server", "icon": "download", "label": "Download Stickers", "action": "stickers" },
-    { "target": "server", "icon": "download", "label": "Download Emojis and Stickers", "action": "both" },
-    { "target": "server_header", "icon": "download", "label": "Download Emojis", "action": "emojis" },
-    { "target": "server_header", "icon": "download", "label": "Download Stickers", "action": "stickers" },
-    { "target": "server_header", "icon": "download", "label": "Download Emojis and Stickers", "action": "both" }
+    { "target": "server", "icon": "download", "label": "Download emojis", "action": "emojis" },
+    { "target": "server", "icon": "download", "label": "Download stickers", "action": "stickers" },
+    { "target": "server", "icon": "download", "label": "Download emojis and stickers", "action": "both" },
+    { "target": "server_header", "icon": "download", "label": "Download emojis", "action": "emojis" },
+    { "target": "server_header", "icon": "download", "label": "Download stickers", "action": "stickers" },
+    { "target": "server_header", "icon": "download", "label": "Download emojis and stickers", "action": "both" }
   ],
   "settings": [
     { "key": "packing", "type": "select", "label": "Save them as", "default": "zip",

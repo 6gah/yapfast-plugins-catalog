@@ -14,7 +14,7 @@ Copies an emoji as the text Discord writes for it, such as <:blobcatcozy:1026533
 | What to copy for a custom emoji | Markdown, <:name:id> / Its picture's link / Its ID / Its name, :name: (default: Markdown, <:name:id>) |
 | Picture size in the link | 16 / 32 / 48 / 64 / 96 / 128 / 256 / 512 / 1024 / 2048 / 4096 (default: 48) |
 | List standard emoji from a message too | Switch, on by default. Off, a message's menu row lists only its custom emoji. |
-| When a message has several emoji | Show them to pick from / Copy them all, one after another (default: Show them to pick from) |
+| When a message has several emoji | Show them to pick from / Copy all, one by one (default: Show them to pick from). Copy all, one by one copies every emoji after another. |
 | Say what was copied | Switch, on by default |
 
 ## Permissions

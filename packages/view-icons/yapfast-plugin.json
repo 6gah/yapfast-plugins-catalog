@@ -3,7 +3,7 @@
   "id": "io.github.yapfast-ports.view-icons",
   "name": "View Icons",
   "version": "1.0.0",
-  "description": "View Avatar, View Server Avatar and View Banner rows on a person's menu and View Icon on a server's: each opens the picture in a window, with a button for the full-size file and one to copy its link. Choose the file format and size, whether a row opens a window, the browser or just copies the link, and whether a banner's colour shows with it. A port of Vencord's and Equicord's ViewIcons and BetterDiscord's ViewProfilePicture.",
+  "description": "View avatar, View server avatar and View banner rows on a person's menu and View icon on a server's: each opens the picture in a window, with a button for the full-size file and one to copy its link. Choose the file format and size, whether a row opens a window, the browser or just copies the link, and whether a banner's colour shows with it. A port of Vencord's and Equicord's ViewIcons and BetterDiscord's ViewProfilePicture.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/view-icons",
@@ -13,11 +13,11 @@
   "activation": { "on": ["startup", "menu", "event:room_selected"] },
   "permissions": { "capabilities": ["people.read", "servers.read", "clipboard.write", "open.app"] },
   "menus": [
-    { "target": "user", "icon": "image", "label": "View Avatar", "action": "avatar", "when": { "setting": { "setting": "show_avatar", "is": true } } },
-    { "target": "user", "icon": "image", "label": "View Server Avatar", "action": "server_avatar", "when": { "dm": false, "setting": { "setting": "show_server_avatar", "is": true } } },
-    { "target": "user", "icon": "image", "label": "View Banner", "action": "banner", "when": { "setting": { "setting": "show_banner", "is": true } } },
-    { "target": "server", "icon": "image", "label": "View Icon", "action": "icon", "when": { "setting": { "setting": "show_icon", "is": true } } },
-    { "target": "server_header", "icon": "image", "label": "View Icon", "action": "icon", "when": { "setting": { "setting": "show_icon", "is": true } } }
+    { "target": "user", "icon": "image", "label": "View avatar", "action": "avatar", "when": { "setting": { "setting": "show_avatar", "is": true } } },
+    { "target": "user", "icon": "image", "label": "View server avatar", "action": "server_avatar", "when": { "dm": false, "setting": { "setting": "show_server_avatar", "is": true } } },
+    { "target": "user", "icon": "image", "label": "View banner", "action": "banner", "when": { "setting": { "setting": "show_banner", "is": true } } },
+    { "target": "server", "icon": "image", "label": "View icon", "action": "icon", "when": { "setting": { "setting": "show_icon", "is": true } } },
+    { "target": "server_header", "icon": "image", "label": "View icon", "action": "icon", "when": { "setting": { "setting": "show_icon", "is": true } } }
   ],
   "settings": [
     { "key": "format", "type": "select", "label": "Picture format", "description": "The file type of a picture that doesn't move. Discord can give any of the three.", "default": "webp",
@@ -42,14 +42,14 @@
       ] },
     { "key": "details", "type": "bool", "label": "Show the file's details", "description": "Under the picture in the window: its type and size.", "default": true },
     { "key": "toast", "type": "bool", "label": "Say what happened", "description": "A short note when a link is copied or a picture isn't there.", "default": true },
-    { "key": "show_avatar", "type": "bool", "label": "View Avatar", "description": "A row on a person's menu.", "default": true },
-    { "key": "show_server_avatar", "type": "bool", "label": "View Server Avatar", "description": "A row on a person's menu in a server. It says so when they have no server avatar.", "default": true },
-    { "key": "show_banner", "type": "bool", "label": "View Banner", "description": "A row on a person's menu.", "default": true },
-    { "key": "show_icon", "type": "bool", "label": "View Icon", "description": "A row on a server's menu.", "default": true },
+    { "key": "show_avatar", "type": "bool", "label": "View avatar", "description": "A row on a person's menu.", "default": true },
+    { "key": "show_server_avatar", "type": "bool", "label": "View server avatar", "description": "A row on a person's menu in a server. It says so when they have no server avatar.", "default": true },
+    { "key": "show_banner", "type": "bool", "label": "View banner", "description": "A row on a person's menu.", "default": true },
+    { "key": "show_icon", "type": "bool", "label": "View icon", "description": "A row on a server's menu.", "default": true },
     { "key": "banner_colour", "type": "select", "label": "Show the banner's colour", "description": "ViewProfilePicture's Include banner color: the colour of a profile's banner beside it.", "default": "no_banner",
       "options": [
         { "value": "never", "label": "Never" },
-        { "value": "no_banner", "label": "When there is no banner picture" },
+        { "value": "no_banner", "label": "No banner picture" },
         { "value": "always", "label": "Always" }
       ] }
   ]

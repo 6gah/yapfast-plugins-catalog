@@ -20,8 +20,8 @@
     { "key": "case", "type": "bool", "label": "Match case", "default": false },
     { "key": "cover", "type": "select", "label": "What is covered", "description": "Covered text shows when you click it.", "default": "words",
       "options": [{ "value": "words", "label": "Only the trigger words" }, { "value": "message", "label": "The whole message's text" }] },
-    { "key": "notice", "type": "select", "label": "Line under the message", "default": "warn",
-      "options": [{ "value": "warn", "label": "Content warning" }, { "value": "words", "label": "Content warning, naming the words" }, { "value": "off", "label": "None" }] },
+    { "key": "notice", "type": "select", "label": "Line under the message", "description": "Warning with the words names the matched words in the notice.", "default": "warn",
+      "options": [{ "value": "warn", "label": "Content warning" }, { "value": "words", "label": "Warning with the words" }, { "value": "off", "label": "None" }] },
     { "key": "blur_media", "type": "bool", "label": "Cover its pictures too", "description": "A message with a trigger word has its pictures blurred until clicked.", "default": true },
     { "key": "own", "type": "bool", "label": "Cover your own messages too", "default": true }
   ]

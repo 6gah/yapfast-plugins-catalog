@@ -16,8 +16,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "🖼",
-    "colour": "#2d7fb8"
+    "symbol": "image",
+    "colour": "#4f7be8"
   },
   "differs": [
     "A plugin can't add a tooltip to a picture, so the names are a line under the message, always shown, instead of on hover.",

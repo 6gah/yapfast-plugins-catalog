@@ -25,8 +25,8 @@
     "appearance"
   ],
   "icon": {
-    "glyph": "{ }",
-    "colour": "#22863a"
+    "symbol": "code",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Vencord runs Shiki with VS Code grammars and themes; this is a small tokenizer with a table per language (about thirty names: Rust, JS/TS, Python, Go, C/C++, C#, Java, Kotlin, Swift, Lua/Luau, shell, SQL, JSON, YAML/TOML, HTML/XML, CSS, PHP, Ruby, and more), coloured with your Yapfast theme's tones rather than a separate code theme.",
@@ -36,9 +36,47 @@
   "status": "ported",
   "import": {
     "settings": {
-      "Vencord": {},
+      "Vencord": {
+        "theme": {
+          "note": "impossible: Yapfast draws the code block itself and a plugin only colours the tokens; no theme or palette hook. needs-host-API: code block palette"
+        },
+        "customTheme": {
+          "note": "impossible: see theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: no Discord highlighter here (Yapfast's block)"
+        },
+        "useDevIcon": {
+          "note": "impossible: no slot on a code block for an icon. needs-host-API: code block header slot"
+        },
+        "bgOpacity": {
+          "note": "impossible: the block's ground is Yapfast's. needs-host-API: code block palette"
+        }
+      },
       "Equicord": {
-        "ignoredLanguages": "skip"
+        "ignoredLanguages": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        },
+        "theme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "customTheme": {
+          "note": "impossible: see Vencord theme"
+        },
+        "tryDiscordHighlighter": {
+          "note": "not needed: see Vencord"
+        },
+        "useDevIcon": {
+          "note": "impossible: see Vencord useDevIcon"
+        },
+        "bgOpacity": {
+          "note": "impossible: see Vencord bgOpacity"
+        },
+        "skip": {
+          "to": "skip",
+          "accept": "starts as ansi, txt, text, plain: a block with an unknown language is otherwise coloured as C-like code"
+        }
       }
     }
   }

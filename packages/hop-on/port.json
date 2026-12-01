@@ -16,8 +16,8 @@
     "links"
   ],
   "icon": {
-    "glyph": "↗",
-    "colour": "#2f6fd1"
+    "symbol": "reply",
+    "colour": "#5b6b85"
   },
   "differs": [
     "The original opens the address on its own. Yapfast hands an address to the system only after a click, so a toast (who said it, what the button opens) offers an Open button instead.",

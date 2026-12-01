@@ -28,8 +28,8 @@
     "sounds"
   ],
   "icon": {
-    "glyph": "SU",
-    "colour": "#db2777"
+    "symbol": "volume-x",
+    "colour": "#e0553f"
   },
   "differs": [
     "Checked against Yapfast's own features (Settings > Notifications: desktop notifications on or off and what they show; per-server and per-channel notification levels and mutes; a person's menu: Ignore, Block): none of them keeps one person's notifications back while their messages stay visible (Ignore hides the messages), so the whole plugin is ported.",
@@ -48,6 +48,25 @@
       "BetterDiscord": [
         "NotificationWhitelist"
       ]
+    },
+    "settings": {
+      "Equicord": {
+        "mutedUserIds": {
+          "note": "page: people picked by name and avatar on the plugin's page (and a person's menu row)"
+        }
+      },
+      "BetterDiscord": {
+        "enableWhitelisting": {
+          "note": "mapped: the picked people are the list; what (everything or mentions) says what is silenced"
+        },
+        "filterDMs": {
+          "to": "in_dms",
+          "accept": "on here: Equicord's SilenceUsers silences a person's DMs too"
+        },
+        "allowNonMessageNotifications": {
+          "note": "not needed: only message notifications pass through notification_pre_show; nothing else is touched"
+        }
+      }
     }
   }
 }

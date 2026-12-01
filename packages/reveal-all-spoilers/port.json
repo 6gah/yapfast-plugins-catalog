@@ -38,8 +38,8 @@
     "shortcuts"
   ],
   "icon": {
-    "glyph": "👁",
-    "colour": "#6366f1"
+    "symbol": "eye-plus",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Yapfast already uncovers a spoiler when you click it, keeps it open while that conversation is shown and covers it again when you switch (docs/discord/messages.md:435-447). This port adds only the reveal-all: a key-click uncovers every spoiler in a message, and key+Shift every spoiler of the messages on screen in that conversation.",

@@ -20,9 +20,9 @@ Send Discord timestamps easily: a calendar button beside the composer opens a pi
 | Apply to message edits | Switch, on by default. Also convert what you write when you edit a message. |
 | Date order | Day first (17.11.2003) / Month first (11/17/2003) (default: Day first (17.11.2003)). Whether the day or the month comes first in the dates you type. Dates starting with the year always work, and . / - all work as separators. Also read by the picker's date field. |
 | Dates without a year (17.11.) | Switch, on by default. Converts dates like 17.11. to this year. Turn it off if prices or versions like 12.05. get converted by mistake. |
-| How converted times show | Short (05:30, 17/11/2003) / Long (05:30:00, 17 November 2003) / Relative (in 2 hours) (default: Short (05:30, 17/11/2003)). Relative times like in 5 min are always shown relative. |
-| Show the Insert Timestamp button beside the composer | Switch, on by default |
-| Add Insert Timestamp to the composer's menu | Switch, on by default |
+| How converted times show | Short (05:30, 17/11/2003) / Long (17 November 2003) / Relative (in 2 hours) (default: Short (05:30, 17/11/2003)). Relative times like in 5 min are always shown relative. |
+| Show the Insert timestamp button beside the composer | Switch, on by default |
+| Add Insert timestamp to the composer's menu | Switch, on by default |
 | The picker starts at | Now / The next full hour / Tomorrow, at this time (default: Now) |
 | Offer the short date and time formats (s and S) | Switch, on by default. Vencord's picker offers nine formats; Discord's own documentation lists seven (R t T d D f F). |
 | The format the picker starts with | R: relative (in 2 hours) / t: short time / T: long time / d: short date / s: short date and time / S: short date, long time / D: long date / f: long date, short time / F: full date and time (default: f: long date, short time) |

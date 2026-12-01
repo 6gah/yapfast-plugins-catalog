@@ -18,8 +18,8 @@
     "keywords"
   ],
   "icon": {
-    "glyph": "!?",
-    "colour": "#d6455d"
+    "symbol": "text-select",
+    "colour": "#e0553f"
   },
   "differs": [
     "Matches are shown as a toast (the author's avatar, their name and the channel, and the message; a click opens it) and listed by /keyword-log; the original marks them as mentions, so Discord notifies, and lists them in an extra Keywords tab of the inbox, which Yapfast has no place for.",

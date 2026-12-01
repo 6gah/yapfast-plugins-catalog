@@ -49,8 +49,8 @@
     "appearance"
   ],
   "icon": {
-    "glyph": "◷",
-    "colour": "#dc2626"
+    "symbol": "clock",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Already in Yapfast, so not repeated: the 12/24-hour clock, seconds and the date order are Settings > Messages (crates/yapfast-iced/src/settings/pages/messages.rs). This plugin adds free patterns, and a pattern per day.",
@@ -82,7 +82,34 @@
         "settings.tooltips.edit": "edit",
         "settings.tooltips.markup": "markup",
         "settings.dates.timestampDate": "timestamp_date",
-        "settings.dates.tooltipDate": "tooltip_date"
+        "settings.dates.tooltipDate": "tooltip_date",
+        "places.chat": {
+          "note": "mapped: the four patterns (a message's time on its author line)"
+        },
+        "places.embed": {
+          "note": "impossible: no hook on embed times. needs-host-API: ui.time_options for embeds"
+        },
+        "places.markup": {
+          "note": "impossible: Discord's <t:...> stamps aren't reachable. needs-host-API: ui.time_options for markup stamps"
+        },
+        "places.auditLogs": {
+          "note": "impossible: no audit log hook. needs-host-API: audit log slot"
+        },
+        "tooltips.chat": {
+          "note": "impossible: needs-host-API: ui.time_options tooltip pattern"
+        },
+        "tooltips.edit": {
+          "note": "impossible: see tooltips.chat"
+        },
+        "tooltips.markup": {
+          "note": "impossible: see places.markup"
+        },
+        "dates.timestampDate": {
+          "note": "mapped: the four patterns (today, yesterday, the six days before, older)"
+        },
+        "dates.tooltipDate": {
+          "note": "impossible: see tooltips.chat"
+        }
       }
     }
   }

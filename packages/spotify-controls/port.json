@@ -30,8 +30,8 @@
     "player"
   ],
   "icon": {
-    "glyph": "♫",
-    "colour": "#1db954"
+    "symbol": "play",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Its player sits above the account panel as Vencord's does, with the same rows; Yapfast names the plugin in a tooltip beside it.",
@@ -51,13 +51,42 @@
     "settings": {
       "Vencord": {
         "useSpotifyUris": "use_spotify_uris",
-        "previousButtonRestartsTrack": "previous_button_restarts_track"
+        "previousButtonRestartsTrack": "previous_button_restarts_track",
+        "hoverControls": {
+          "note": "impossible: Yapfast can't show a part only while the pointer is over it. needs-host-API: hover-only cells"
+        }
       },
       "BetterDiscord": {
-        "general.addBy": "add_by",
+        "general.addBy": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides 'by' and 'on'"
+        },
         "general.addTimeline": "seek",
         "general.hideDisabled": "hide_disabled",
-        "general.doubleBack": "previous_button_restarts_track"
+        "general.doubleBack": "previous_button_restarts_track",
+        "general.addActivityButton": {
+          "note": "impossible: a plugin can't turn activity sharing on or off. needs-host-API: discord.set_activity_sharing"
+        },
+        "general.addByOn": {
+          "to": "add_by",
+          "accept": "off as Vencord's player hides them"
+        },
+        "buttons.share": {
+          "to": "share",
+          "accept": "BD's per-button string (small/big player) became a switch"
+        },
+        "buttons.shuffle": {
+          "to": "shuffle",
+          "accept": "see buttons.share"
+        },
+        "buttons.repeat": {
+          "to": "repeat",
+          "accept": "see buttons.share"
+        },
+        "buttons.volume": {
+          "to": "volume",
+          "accept": "see buttons.share"
+        }
       }
     }
   }

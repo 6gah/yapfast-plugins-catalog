@@ -16,8 +16,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "+😀",
-    "colour": "#f43f5e"
+    "symbol": "plus",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Messages are counted from the ones this plugin has seen in the open conversation (it reads the recent history when you open one), not from Discord’s own cache.",

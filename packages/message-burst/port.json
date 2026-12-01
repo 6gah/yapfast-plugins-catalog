@@ -16,8 +16,8 @@
     "automation"
   ],
   "icon": {
-    "glyph": "+¶",
-    "colour": "#3d8f7a"
+    "symbol": "message-circle-plus",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Yapfast shows the person a short line (\"Added to your last message\") when it blocks the send, because a hook can block a send but not hide that it did.",
@@ -28,5 +28,20 @@
   "notes": [
     "The edit is made for you, not on a click of yours, so Yapfast counts it as the plugin sending on its own (messages.send.background). Editing a message you sent a moment ago is ordinary Discord use, but Discord's rate limits for edits apply, and anyone watching sees the message grow."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "shouldMergeWithAttachment": "attachments",
+        "useSpace": {
+          "to": "separator",
+          "map": {
+            "True": "space",
+            "False": "newline"
+          },
+          "accept": "the on/off became newline, space or a blank line"
+        }
+      }
+    }
+  }
 }

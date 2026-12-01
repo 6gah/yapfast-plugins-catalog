@@ -25,7 +25,7 @@
     {
       "target": "user",
       "icon": "image",
-      "label": "Set Avatar",
+      "label": "Set avatar",
       "action": "set"
     }
   ],
@@ -47,6 +47,16 @@
       "label": "Use the shared UserPFP database",
       "description": "Downloads its list (about half a megabyte) from userpfp.github.io now and then.",
       "default": true
+    },
+    {
+      "key": "database_url",
+      "type": "string",
+      "label": "Database address",
+      "description": "Where the avatar list is read from.",
+      "default": "https://userpfp.github.io/UserPFP/source/data.json",
+      "max_length": 512,
+      "pattern": "https://.+",
+      "pattern_message": "An https:// address."
     },
     {
       "key": "hours",

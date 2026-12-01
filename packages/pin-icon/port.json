@@ -16,8 +16,8 @@
     "pins"
   ],
   "icon": {
-    "glyph": "📌",
-    "colour": "#dc2626"
+    "symbol": "pin",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The original draws a pin icon in the top right corner of a pinned message. A plugin can't draw in a message's corner, so the pin is a small badge after the author's name (or a small card under the message), drawn in Yapfast's own style and saying which plugin put it there on hover.",

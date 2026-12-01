@@ -13,7 +13,7 @@ A message's menu row, Answer with AI, that sends the message (and as many before
 | Api Key | string. API Key. Kept with this plugin's settings and sent only to the endpoint below. |
 | Model | string, default google/gemini-3-flash-preview. AI Model to use. As the service names it, such as google/gemini-3-flash-preview on OpenRouter. |
 | Max Tokens | integer, default 500. Maximum number of tokens in the response. |
-| Endpoint | OpenRouter / OpenAI / Groq / Google Gemini (OpenAI-compatible) / Mistral / DeepSeek / Together (default: OpenRouter). OpenAI Compatible AI Endpoint. |
+| Endpoint | OpenRouter / OpenAI / Groq / Google Gemini / Mistral / DeepSeek / Together (default: OpenRouter). OpenAI Compatible AI Endpoint. |
 | Context | integer, default 0. Number of previous messages to include as context. |
 | Pass Message Author Name | Switch, on by default. Prepend the author's name to the message content when passing it to the AI. This can help the AI distinguish between different users in a conversation. |
 | Treat Self As Assistant | Switch, off by default. When enabled, your own messages will be treated as assistant messages in the context. This causes some models to start generating fanfic. |

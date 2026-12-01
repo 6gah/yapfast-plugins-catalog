@@ -2,9 +2,9 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Opens a channel, thread or DM beside the open one, with its own messages and composer: from its menu, with Ctrl+click or a middle click on its row, or from a message notification. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split stays beside other rooms and comes back on the next start. A port of the Split view in Yapfast's own pull request #344 (not a Vencord plugin).
+Opens a channel, thread or DM beside the open one, with its own messages and composer: from its menu, with Ctrl+click or a middle click on its row, or from a message notification. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split stays beside other rooms and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin).
 
-**Port of** [Split view (Yapfast pull request #344)](https://github.com/yapfast/yapfast/pull/344) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
+**Port of** [Split view (Yapfast)](https://github.com/yapfast/yapfast/pull/344) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
 ## Settings
 

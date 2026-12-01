@@ -11,7 +11,7 @@ A Mention button on every message's hover bar that puts the author's mention in 
 | Setting | |
 | --- | --- |
 | Show the hover bar button | Switch, on by default |
-| Insert | A mention (pings them) / Their name as plain text / A mention and a quote of the message (default: A mention (pings them)) |
+| Insert | A mention (pings them) / Their name as plain text / Mention and quote (default: A mention (pings them)). Mention and quote writes a mention of the author and a quote of the message. |
 | Also start a reply to the message | Switch, off by default |
 | Add a space after it | Switch, on by default |
 | Do nothing on your own messages | Switch, on by default |

@@ -49,3 +49,4 @@ Small tags beside names in chat and the member list: Owner (in chat; the member 
 - StaffTag's Ignore Myself is here; its crown icon, role colour and black font aren't (a plugin's tag has a tone, not a colour or an icon), nor its group owner, thread and forum creator tags or its voice list place.
 - Roles and people with a tag of their own are picked by name (a server, then its role; a person with their avatar), each with its words and colour; the role and person IDs typed in the old lists moved into them once.
 - Added: tags for people you pick, a tag for yourself, and whether role and people tags show in chat too.
+- StaffTag's tag texts default empty (its code fills OWNER, ADMIN ...); here the words are the defaults themselves.

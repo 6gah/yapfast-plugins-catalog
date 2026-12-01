@@ -10,15 +10,15 @@ Translate any message from its menu, and your own draft before you send it, with
 
 | Setting | |
 | --- | --- |
-| Service | Google Translate / DeepL Free — API key required / DeepL Pro — API key required / Kagi Translate — API key required (default: Google Translate). Translation provider |
+| Service | Google Translate / DeepL Free (key) / DeepL Pro (key) / Kagi (key) (default: Google Translate). Translation provider |
 | DeepL API key | string. Your DeepL API key (from deepl.com/your-account) |
 | Kagi session token | string. Your Kagi session token (from kagi.com/settings?p=user_details) |
-| Backup translator | None / Google Translate / DeepL Free — API key required / DeepL Pro — API key required / Kagi Translate — API key required (default: None). Asked once when the service fails (a quota, a wrong key, no answer). |
+| Backup translator | None / Google Translate / DeepL Free (key) / DeepL Pro (key) / Kagi (key) (default: None). Asked once when the service fails (a quota, a wrong key, no answer). |
 | Language incoming messages are translated from | string, default auto. Detect language (auto) works it out for each message. |
 | Language incoming messages are translated to | string, default en |
 | Language your messages are translated from | string, default auto. Detect language (auto) works it out for each draft. |
 | Language your messages are translated to | string, default en |
-| Show a translation | Under the message / Under the message and in a dialog / In a dialog (default: Under the message) |
+| Show a translation | Under the message / Under message and dialog / In a dialog (default: Under the message). Under message and dialog shows it under the message and in a dialog. |
 | Also show the original when translating a received message | Switch, on by default. In the dialog, under the translation. |
 | Show the Translate button on the message hover bar | Switch, on by default. Adds a quick Translate button to the message actions bar. |
 | Show the Translate button beside the composer | Switch, on by default. Translates your draft in place before you send it. |

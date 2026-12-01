@@ -15,14 +15,14 @@
     {
       "target": "server",
       "icon": "pause",
-      "label": "Pause Invites Indefinitely",
+      "label": "Pause invites indefinitely",
       "action": "pause",
       "when": {"permission": "manage_guild"}
     },
     {
       "target": "server_header",
       "icon": "pause",
-      "label": "Pause Invites Indefinitely",
+      "label": "Pause invites indefinitely",
       "action": "pause",
       "when": {"permission": "manage_guild"}
     },

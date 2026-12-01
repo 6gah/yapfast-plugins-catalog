@@ -18,7 +18,7 @@ Your signed-in devices with their exact last-used time, your own name for each, 
 | Notification words | string, default New session: $os · $platform · $location. $os, $platform, $location and $name stand for the new device's. |
 | Tell me about every device the first time | Switch, off by default. The original tells you about all your current devices the first time it runs. Off, the first look only learns them. |
 | NEW mark | Switch, on by default. Mark devices you haven't seen in the list yet. |
-| Last used | How long ago, exact time on hover / Exact date and time / How long ago only (default: How long ago, exact time on hover). How a device's last-used time is written; the other form shows when you point at it. |
+| Last used | Ago, exact on hover / Exact date and time / How long ago only (default: Ago, exact on hover). How a device's last-used time is written; the other form shows when you point at it. |
 | Clock | 24-hour / 12-hour (default: 24-hour). The exact time as a 24-hour or a 12-hour clock. |
 | Location | Switch, on by default. Show where Discord says the device is. |
 | Icons | Switch, on by default. An icon for the kind of app or browser, in a tone for its system. |

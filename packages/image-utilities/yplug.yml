@@ -1,15 +1,15 @@
-# Image Utilities: View Sticker on the sticker message in #memes opens a window with the sticker's picture (Discord's
-# media proxy address built from its id), a zoom slider, Source and Size lines and Copy Link / Open Link / Save As; the
+# Image Utilities: View sticker on the sticker message in #memes opens a window with the sticker's picture (Discord's
+# media proxy address built from its id), a zoom slider, Source and Size lines and Copy link / Open link / Save as; the
 # window asks media.get for the picture (the ask is seen, yplug never delivers its answer). The details setting takes (not asserted away: yplug cannot assert a slot lacks a line)
 # the Source / Size lines out. Then, in #general, the custom emoji rows and the picture row.
 room: memes
 steps:
   - wait: 300
-  - menu: {target: sticker, row: "View Sticker"}
+  - menu: {target: sticker, row: "View sticker"}
   - wait: 500
   - assert: {ask_contains: "https://media.discordapp.net/stickers/1600000000000000042.png?size=320", ui_contains: "sticker-1600000000000000042.png"}
   - assert: {slot_contains: {dialog: "**Source:** https://media.discordapp.net/stickers/1600000000000000042.png"}}
-  - assert: {slot_contains: {dialog: "Save As"}}
+  - assert: {slot_contains: {dialog: "Save as"}}
   - press: {slot: dialog, button: copy}
   - assert: {clipboard_contains: "https://media.discordapp.net/stickers/1600000000000000042.png"}
   - press: {slot: dialog, button: open}
@@ -19,23 +19,23 @@ steps:
   - key: escape
   - setting: {key: details, value: false}
   - wait: 300
-  - menu: {target: sticker, row: "View Sticker"}
+  - menu: {target: sticker, row: "View sticker"}
   - wait: 500
-  - assert: {slot_contains: {dialog: "Copy Link"}}
+  - assert: {slot_contains: {dialog: "Copy link"}}
   - key: escape
   # --- the picture/emoji/person rows, in #general (the earlier group scenario) ---
   - open: general
-  - menu: {target: emoji, of: "wave:1500000000000000009", row: Copy Emoji Link}
+  - menu: {target: emoji, of: "wave:1500000000000000009", row: Copy emoji link}
   - wait: 300
   - assert: {clipboard_contains: "https://cdn.discordapp.com/emojis/1500000000000000009.png"}
   # An animated emoji: the host's menu input carries `emoji { animated, url }`, so the link is the .gif.
-  - menu: {target: emoji, of: "<a:dance:1500000000000000010>", row: Copy Emoji Link}
+  - menu: {target: emoji, of: "<a:dance:1500000000000000010>", row: Copy emoji link}
   - wait: 300
   - assert: {clipboard_contains: "emojis/1500000000000000010.gif"}
   - assert: {ui_not_contains: "discord:"}
-  - menu: {target: emoji, of: "wave:1500000000000000009", row: Open Emoji Link}
+  - menu: {target: emoji, of: "wave:1500000000000000009", row: Open emoji link}
   - wait: 300
-  - menu: {target: image, of: picture, row: Image Details and Gallery}
+  - menu: {target: image, of: picture, row: Image details and gallery}
   - wait: 300
   - key: escape
   - setting: {key: toast, value: false}

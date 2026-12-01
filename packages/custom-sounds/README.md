@@ -10,7 +10,7 @@ A soft sound pack in place of Yapfast's own sounds: new messages, mentions, join
 
 | Setting | |
 | --- | --- |
-| Volume | slider, default 80. Volume of the sounds Preview and /sounds play. |
+| Volume | slider, default 100. Volume of the sounds Preview and /sounds play. |
 
 ## Commands
 
@@ -27,6 +27,7 @@ A soft sound pack in place of Yapfast's own sounds: new messages, mentions, join
 - Twelve of Yapfast's sound events: message, mention, join, leave, mute, unmute, deafen, undeafen, stream start and stop, viewer join and leave.
 - Not here, because the pack is fixed in the manifest and Yapfast offers no way to change a plugin's sounds while it runs: the original's Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.
 - The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does.
+- Volume defaults to 100 like NotificationSounds' global volume.
 
 ## Notes
 

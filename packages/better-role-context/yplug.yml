@@ -4,18 +4,18 @@
 room: general
 steps:
   - wait: 800
-  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Copy Role Mention"}
+  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Copy role mention"}
   - assert: {ask_contains: "ServerDetails { server: \\\"1500000000000000100\\\" }", no_fault: true}
   - key: escape
   - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Copy Role ID"}
   - assert: {no_fault: true}
   - key: escape
   - setting: {key: colour_format, value: rgb}
-  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Copy Role Color"}
+  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Copy role color"}
   - key: escape
-  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Role Details"}
+  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "Role details"}
   - key: escape
-  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "View Role Members"}
+  - menu: {target: role, of: "1500000000000000100:1500000000000000201", row: "View role members"}
   - key: escape
   - disable
   - assert: {no_fault: true, no_leftovers: true}

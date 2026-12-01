@@ -17,8 +17,8 @@
     "servers"
   ],
   "icon": {
-    "glyph": "PI",
-    "colour": "#059669"
+    "symbol": "pause",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Already in Yapfast: Server Settings > Invites > Security Actions (Pause Invites / Enable Invites) pauses invites for 1, 2, 4, 6, 12 or 24 hours (core/application/server_settings/invites.rs PAUSE_HOURS) but its Enable Invites button lifts only that timed pause, never an indefinite one (it does not remove the INVITES_DISABLED feature). This port adds what is missing: a pause with no end, and Resume Invites, the only way back in Yapfast.",

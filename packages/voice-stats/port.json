@@ -16,8 +16,8 @@
     "stats"
   ],
   "icon": {
-    "glyph": "⏱",
-    "colour": "#3f9aa8"
+    "symbol": "chart-bar",
+    "colour": "#2fa66a"
   },
   "differs": [
     "A profile that opens shows the time you have spent with that person as a line of its own (drawn for them alone); the user menu has a row that opens it in a dialog, and /voicestats lists the most time.",

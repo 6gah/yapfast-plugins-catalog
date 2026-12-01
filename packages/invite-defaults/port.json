@@ -16,8 +16,8 @@
     "servers"
   ],
   "icon": {
-    "glyph": "ID",
-    "colour": "#d97706"
+    "symbol": "user-plus",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Already in Yapfast: the Invite People dialog (crates/yapfast-iced/src/server_dialogs.rs) offers expiry and number of uses, but starts from the same values every time. This port adds only what is missing: your own remembered defaults, used by a Quick Invite row.",

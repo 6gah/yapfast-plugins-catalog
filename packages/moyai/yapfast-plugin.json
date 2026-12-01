@@ -15,7 +15,7 @@
   "assets": { "moyai": "sounds/moyai.wav" },
   "commands": [{ "name": "moyai", "description": "Play the moyai sound" }],
   "settings": [
-    { "key": "volume", "type": "slider", "label": "Volume", "description": "Volume of the boom", "default": 80, "min": 0, "max": 100, "step": 10 },
+    { "key": "volume", "type": "slider", "label": "Volume", "description": "Volume of the boom", "default": 50, "min": 0, "max": 100, "step": 10 },
     { "key": "unfocused", "type": "bool", "label": "Trigger when unfocused", "description": "Boom even when the window is unfocused", "default": true },
     { "key": "ignore_bots", "type": "bool", "label": "Ignore bots", "description": "Messages and reactions from bots make no boom", "default": true },
     { "key": "ignore_blocked", "type": "bool", "label": "Ignore blocked", "description": "Ignore blocked users", "default": true },

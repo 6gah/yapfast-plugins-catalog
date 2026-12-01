@@ -5,26 +5,46 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/viewIcons",
       "license": "GPL-3.0-or-later",
-      "authors": ["Ven", "TheKodeToad", "Nuckyz", "nyx"]
+      "authors": [
+        "Ven",
+        "TheKodeToad",
+        "Nuckyz",
+        "nyx"
+      ]
     },
     {
       "name": "ViewIcons",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/viewIcons",
       "license": "GPL-3.0-or-later",
-      "authors": ["Ven", "TheKodeToad", "Nuckyz", "nyx"]
+      "authors": [
+        "Ven",
+        "TheKodeToad",
+        "Nuckyz",
+        "nyx"
+      ]
     },
     {
       "name": "ViewProfilePicture",
       "mod": "BetterDiscord",
       "url": "https://github.com/Skamt/BDAddons/tree/main/ViewProfilePicture",
       "license": "see the original",
-      "authors": ["Skamt"]
+      "authors": [
+        "Skamt"
+      ]
     }
   ],
   "category": "Profile",
-  "tags": ["avatars", "banners", "images", "menus"],
-  "icon": { "glyph": "▣", "colour": "#3f8f7a" },
+  "tags": [
+    "avatars",
+    "banners",
+    "images",
+    "menus"
+  ],
+  "icon": {
+    "symbol": "eye",
+    "colour": "#d4559a"
+  },
   "differs": [
     "The originals make the avatar, banner and icon pictures themselves clickable and ViewProfilePicture adds a button on the profile; Yapfast's profile and server icons can't take a plugin's click, so each is a row on the person's or server's menu instead (View Avatar, View Banner, View Icon).",
     "The window shows the picture at 512 px a side (a banner at 512 x 205), the most a picture cell takes, in the format you chose; the originals' viewer shows the chosen size itself, which can be up to 4096 px. Its Open full size button opens the file at the chosen format and size through Yapfast's leaving-link window.",
@@ -41,9 +61,18 @@
     "settings": {
       "Vencord": {
         "format": "format",
-        "imgSize": "size"
+        "imgSize": {
+          "to": "size",
+          "accept": "a select of Discord's sizes instead of a typed number; 1024 is the original's choice"
+        }
       },
-      "Equicord": "Vencord",
+      "Equicord": {
+        "format": "format",
+        "imgSize": {
+          "to": "size",
+          "accept": "see Vencord"
+        }
+      },
       "BetterDiscord": {
         "bannerColor": {
           "to": "banner_colour",

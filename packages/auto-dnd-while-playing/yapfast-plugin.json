@@ -23,7 +23,7 @@
     { "key": "keep_manual", "type": "bool", "label": "Keep a status I changed myself", "description": "If you picked another status while the game ran, it isn't put back over yours.", "default": true },
     { "key": "startup_restore", "type": "bool", "label": "Put the status back after a restart", "description": "If Yapfast was closed while a game had switched your status, put it back when it starts and no game is running.", "default": true },
     { "key": "games_mode", "type": "select", "label": "Which games count", "description": "The list is on the plugin's page, under this setting.", "default": "all",
-      "options": [{ "value": "all", "label": "Every game" }, { "value": "block", "label": "Every game except the ones on the list" }, { "value": "allow", "label": "Only the games on the list" }] },
+      "options": [{ "value": "all", "label": "Every game" }, { "value": "block", "label": "All except listed" }, { "value": "allow", "label": "Only the games on the list" }] },
     { "key": "toast", "type": "bool", "label": "Say when it changes your status", "description": "A line at the top when a game switches your status and when it goes back.", "default": true }
   ]
 }

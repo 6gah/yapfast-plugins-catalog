@@ -12,11 +12,11 @@
   "limits": { "memory_pages": 48 },
   "activation": { "on": ["identity", "menu"] },
   "permissions": { "capabilities": ["people.read", "storage"] },
-  "menus": [{ "target": "user", "icon": "id", "label": "Set SMYN Nickname", "action": "nickname" }],
+  "menus": [{ "target": "user", "icon": "id", "label": "Set SMYN nickname", "action": "nickname" }],
   "settings": [
     { "key": "format", "type": "select", "label": "Name format", "description": "What a name is made of. The first name that exists is shown as it is; the others follow in the order given, with their brackets.", "default": "everything",
       "options": [
-        { "value": "everything", "label": "Nickname [display name] (@username)" },
+        { "value": "everything", "label": "Nickname [name] (@user)" },
         { "value": "user_nick", "label": "Username (nickname)" },
         { "value": "nick_user", "label": "Nickname (username)" },
         { "value": "nick_at_user", "label": "Nickname (@username)" },

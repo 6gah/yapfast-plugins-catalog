@@ -5,26 +5,38 @@
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageTranslate",
       "license": "GPL-3.0-or-later",
-      "authors": ["creations"]
+      "authors": [
+        "creations"
+      ]
     },
     {
       "name": "AutoTranslate",
       "mod": "BetterDiscord",
       "url": "https://betterdiscord.app/plugin/AutoTranslate",
       "license": "see the original",
-      "authors": ["Snues"]
+      "authors": [
+        "Snues"
+      ]
     },
     {
       "name": "DeepTranslate",
       "mod": "BetterDiscord",
       "url": "https://betterdiscord.app/plugin/DeepTranslate",
       "license": "see the original",
-      "authors": ["kaan"]
+      "authors": [
+        "kaan"
+      ]
     }
   ],
   "category": "Chat",
-  "tags": ["language", "messages"],
-  "icon": { "glyph": "文A", "colour": "#0f766e" },
+  "tags": [
+    "language",
+    "messages"
+  ],
+  "icon": {
+    "symbol": "message-square-text",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "needs-host-API: decoration.replace_text. Equicord swaps the message's own words for the translation. Yapfast cannot change a message's words, so the translation is drawn under the message, the original stays where it is, and its three \"show original\" choices become two: the translation, or the translation and then the original.",
     "The translation line is Yapfast's translate icon and a muted line, with a small \"translated from French\" line under it (the Show indicator setting). It is not Discord's italic \"(translated)\" tag.",
@@ -44,5 +56,27 @@
     "Cost: one request per message that is worth translating, at most the \"Most requests a minute\" setting (20 by default), one at a time. Nothing is asked while it is off.",
     "Using it together with the Translate plugin can double-translate a message (that one adds its own line under a message you translate from its menu)."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "excludedLanguages": {
+          "note": "page: Languages listed below (language_filter) with a list added from a searchable dropdown on the plugin's page"
+        },
+        "ignoredGuilds": {
+          "note": "page: servers picked by name and icon on the plugin's page"
+        },
+        "ignoredChannels": {
+          "note": "page: channels picked by name and icon on the plugin's page"
+        },
+        "ignoredUsers": {
+          "note": "page: people picked by name and avatar on the plugin's page"
+        },
+        "showOriginal": {
+          "to": "show_original",
+          "accept": "Equicord swaps the message's words (needs-host-API: decoration.replace_text); here the translation is a line under the message, alone or with the original"
+        }
+      }
+    }
+  }
 }

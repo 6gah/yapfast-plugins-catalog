@@ -18,8 +18,8 @@
     "line"
   ],
   "icon": {
-    "glyph": "✿",
-    "colour": "#06c755"
+    "symbol": "sticker",
+    "colour": "#4f7be8"
   },
   "differs": [
     "A pack's stickers come from LINE's own product files on its CDN (and an emoji pack's name from its store page): the store pages are now an app that no longer carries the sticker list the original reads from them. Add from HTML reads which pack a pasted store page is about and adds it from the CDN, whose files aren't region-locked (what pasting HTML worked around).",
@@ -34,5 +34,14 @@
   "notes": [
     "Packs and pictures are fetched from LINE's servers (store.line.me and stickershop.line-scdn.net), which see your IP address."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "promptToUpload": {
+          "note": "dropped: when_picked (send, link or insert) decides without a prompt"
+        }
+      }
+    }
+  }
 }

@@ -29,8 +29,8 @@
     "invites"
   ],
   "icon": {
-    "glyph": "FI",
-    "colour": "#16a34a"
+    "symbol": "user-plus",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Checked against Yapfast's own features: Yapfast has no way to make, list or revoke friend invites (docs/discord/servers.md:221 only says that opening a friend invite in Join a Server is refused, which is the other direction), so the whole plugin is ported.",

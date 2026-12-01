@@ -11,7 +11,7 @@ Covers the pictures and videos in age-restricted channels until you click them, 
 | Setting | |
 | --- | --- |
 | Ignored Channels | string. List of channel IDs to not blur attachments in, separated by a space or comma |
-| Cover pictures in | Age-restricted channels / Age-restricted and the channels listed below / Every channel (default: Age-restricted channels) |
+| Cover pictures in | Age-restricted channels / Age-restricted + listed / Every channel (default: Age-restricted channels). Age-restricted + listed covers age-restricted channels and the channels listed below. |
 | Also these channels | string. Channel IDs, separated by commas. |
 | In DMs too | Switch, off by default |
 | Your own pictures too | Switch, off by default |

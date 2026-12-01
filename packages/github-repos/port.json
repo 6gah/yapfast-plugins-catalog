@@ -19,8 +19,8 @@
     "developers"
   ],
   "icon": {
-    "glyph": "</>",
-    "colour": "#24292f"
+    "symbol": "github",
+    "colour": "#e08a3c"
   },
   "differs": [
     "The GitHub Repositories card and the list are a section of the profile drawn for the person whose profile opened: the card on a profile card, the list (the original's GitHub tab) on the full profile, and the original's modal as a dialog from the card or the person's menu. Each lookup is 3 of GitHub's 60 hourly requests, so a setting says when they load; until then the card waits for a press.",

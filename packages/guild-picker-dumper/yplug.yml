@@ -8,11 +8,11 @@ discord_answers:
   "stickers/1500000000000000401": {bytes: 64, bytes_base64: "iVBORw0KGgoHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBw=="}
 steps:
   - wait: 800   # an Idle command/menu-only plugin can miss its first trigger under load (HOST-BUGS g01)
-  - menu: {target: server, row: Download Emojis}
+  - menu: {target: server, row: Download emojis}
   - assert: {ask_contains: "ServerDetails { server: \\\"1500000000000000100", wire_not_contains: "discord:", ui_contains: "1 of 1 read"}
   - assert: {ui_contains: "Save server-1500000000000000100-emojis.zip"}
   - key: escape
-  - menu: {target: server_header, row: Download Stickers}
+  - menu: {target: server_header, row: Download stickers}
   - assert: {ui_contains: "Save server-1500000000000000100-stickers.zip"}
   - click: "Skip it"
   - assert: {ui_not_contains: "Save server-1500000000000000100"}

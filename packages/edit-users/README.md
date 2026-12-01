@@ -11,6 +11,7 @@ Change how anyone looks to you alone: their name, name colour, avatar, banner an
 | Setting | |
 | --- | --- |
 | Color in servers | Switch, on by default. If names, colors and pictures should be changed within servers. Off, only in DMs and on their profile. |
+| Color in direct messages | Switch, on by default. If names, colors and pictures should be changed in DMs and group DMs. Off, only in servers. |
 | Messages | Switch, on by default. Change users in the author line of messages. |
 | Mentions | Switch, on by default. Change users when they are mentioned in a message. |
 | Member list | Switch, on by default. Change users in the member list. |
@@ -32,6 +33,7 @@ Change how anyone looks to you alone: their name, name colour, avatar, banner an
 - Edit from a person's menu, or pick them by name on the plugin's page, where Changed Users lists everyone edited (avatar, name, what changed, Edit and Remove) with Reset all, which asks first, as BetterDiscord's settings. The old typed User ID list moved into it once.
 - BetterDiscord's "Change Users in" has six places here, not its 23: messages, mentions, member list, voice list, typing strip and profile (the places Yapfast draws a person in), each a switch on the page and all on by default; Direct Messages and Equicord's Dm List have no switch of their own. Color in servers is Equicord's.
 - The name colour is Yapfast's colour field (swatch, code and a row of colours) rather than Discord's colour picker; only a whole #rrggbb or #rgb is kept.
+- Added Color in direct messages beside Color in servers (EditUsers' two 'Change Users in' types).
 
 ## Notes
 

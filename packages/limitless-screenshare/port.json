@@ -17,8 +17,8 @@
     "screenshare"
   ],
   "icon": {
-    "glyph": "LS",
-    "colour": "#4f46e5"
+    "symbol": "trending-up",
+    "colour": "#2fa66a"
   },
   "differs": [
     "Yapfast's own share menu already offers 480p, 720p, 1080p, 1440p and Source at 15, 30 or 60 fps, with no Nitro check (go-live.md; call/popups/share.rs), so the original's unlocking of Nitro-only 1080p/60 isn't needed. This port adds what that menu lacks: any frame rate from 1 to 120 (a typed number and presets of your own).",
@@ -39,7 +39,13 @@
     },
     "settings": {
       "Equicord": {
-        "maxFPS": "max_fps"
+        "maxFPS": "max_fps",
+        "maxResolution": {
+          "note": "mapped: the Offer 480p..1440p and Offer Source switches; Yapfast's quality picker has presets, not a slider"
+        },
+        "roundResolution": {
+          "note": "not needed: presets only"
+        }
       }
     }
   }

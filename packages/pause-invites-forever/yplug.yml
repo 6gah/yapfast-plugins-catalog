@@ -5,7 +5,7 @@
 room: general
 steps:
   - wait: 500
-  - menu: {target: server, row: "Pause Invites Indefinitely", optional: true}
+  - menu: {target: server, row: "Pause invites indefinitely", optional: true}
   - menu: {target: server_header, row: "Resume Invites", optional: true}
   - assert: {no_fault: true}
   - setting: {key: say_done, value: false}

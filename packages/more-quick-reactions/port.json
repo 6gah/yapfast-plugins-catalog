@@ -16,8 +16,8 @@
     "hover bar"
   ],
   "icon": {
-    "glyph": "👍+",
-    "colour": "#e0a100"
+    "symbol": "smile-plus",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Vencord widens the quick reactions Discord already shows. Yapfast has no such strip to widen, so this offers reactions of your own choosing instead: two on the hover bar and four in the message's menu, which is what a plugin's slots hold.",

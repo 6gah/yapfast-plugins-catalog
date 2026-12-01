@@ -25,8 +25,8 @@
     "names"
   ],
   "icon": {
-    "glyph": "♛",
-    "colour": "#d97706"
+    "symbol": "crown",
+    "colour": "#d4559a"
   },
   "differs": [
     "The role's colour is the badge's words, in Yapfast's own chip, where the original draws the role's icon in that colour; the role's icon can't be drawn there. TopRoleEverywhere's BotTag style and black font have no equivalent.",
@@ -53,11 +53,26 @@
         "places.memberList": "member_list",
         "general.includeColorless": {
           "to": "which",
-          "how": "map",
-          "map": {
-            "true": "top",
-            "false": "top_coloured"
-          }
+          "accept": "the on/off became top, top coloured or all roles"
+        },
+        "general.useOtherStyle": {
+          "note": "mapped: tone (badge style)"
+        },
+        "general.useBlackFont": {
+          "note": "impossible: a badge has a tone, not a text colour. needs-host-API: badge text colour"
+        },
+        "general.addUserId": {
+          "note": "mapped: user_id (off, after, before)"
+        },
+        "general.userIdFirst": {
+          "note": "mapped: user_id = before"
+        },
+        "places.voiceList": {
+          "note": "impossible: the voice list has no plugin badges. needs-host-API: voice list badges"
+        },
+        "general.showAllRoles": {
+          "to": "which",
+          "accept": "the on/off became top, top coloured or all roles"
         }
       }
     }

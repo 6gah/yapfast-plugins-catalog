@@ -24,6 +24,7 @@ Tells you when the people you pick come online, go idle, go do-not-disturb or go
 | Offline message | string. Empty uses Message. |
 | Adds the Timestamp | Switch, off by default. The time of the change before the line. |
 | Quiet time per person | integer, default 60. Seconds before the same person is told about again. |
+| Toast time | integer, default 5. Seconds a toast stays on screen. |
 | People | A list: User ID, Name to use, On. Kept for older versions: moved once into People on the plugin's page. |
 
 ## Commands
@@ -44,3 +45,4 @@ Tells you when the people you pick come online, go idle, go do-not-disturb or go
 - Added: notify about everyone, and a quiet time per person; a person's menu adds or removes them.
 - People are picked by name with their avatars (from your friends, the open conversation's members and the people seen), or added from a person's menu, not typed as ids; older versions' rows and menu picks are moved into the list once. The message takes BetterDiscord's $user and $status ({user} and {status} work too), and Adds the Timestamp puts the time before it.
 - The toast's line is plain text: the name and the status aren't bold as in the original's (a quote round $user or $status goes, as the original's). The timelog shows the time of day under each line rather than the date and time in a column before it.
+- Added Toast time (FriendNotifications' seconds a toast stays), 5 by default; the toast is one of Yapfast's corner toasts with the person's avatar and, with the timestamp on, the time small under the line.

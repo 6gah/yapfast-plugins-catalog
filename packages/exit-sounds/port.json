@@ -16,8 +16,8 @@
     "sounds"
   ],
   "icon": {
-    "glyph": "👋",
-    "colour": "#db2777"
+    "symbol": "log-out",
+    "colour": "#2a9da8"
   },
   "differs": [
     "Yapfast already plays a leaving sound when you leave a call (the \"Someone leaves the call\" sound in Settings > Sounds, which can be one of its six sound sets or a file of your own, with its own volume), so this port isn't a single-leaving-sound picker. It adds only what Yapfast lacks: several sounds picked at random or in turn, a different sound or silence per server and per voice channel, a sound when you switch channel, and DM calls on or off. Yapfast's sound is one slot shared with other people leaving the call, so to hear only this port's sound on your own exit, turn \"Someone leaves the call\" off in Settings > Sounds (Adjust each sound), which also silences it for others leaving.",

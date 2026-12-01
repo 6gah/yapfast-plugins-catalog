@@ -27,8 +27,8 @@
     "members"
   ],
   "icon": {
-    "glyph": "◌",
-    "colour": "#d97706"
+    "symbol": "eye",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Already in Yapfast: the timeout clock before a message author's name, shown only when the account may time that member out (iced/message/mod.rs:183, 1302-1323), which is the Discord client's own rule. Yapfast's member list already draws the clock beside every timed-out member's name, for everyone (members.rs:2439), so this plugin adds nothing there. On messages it shows the clock to everyone else; where Yapfast draws its own, nothing is added unless Also where Yapfast shows it is on, so the clock is not doubled. Whether you may time out is read from the server's permissions in servers.list (Administrator or Moderate Members), not from whether you outrank that member, so a moderator who does not outrank them still sees only Yapfast's own rule (nothing).",

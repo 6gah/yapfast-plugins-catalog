@@ -26,13 +26,29 @@
     "text"
   ],
   "icon": {
-    "glyph": "Aa",
-    "colour": "#5a6bd8"
+    "symbol": "arrow-up",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Added: leave code alone (on) and also capitalise after a line break.",
     "Words to leave alone are matched at the start of a sentence without regard to case, as in the original.",
     "From BetterDiscord's WriteUppercase: the quick toggle (off or on per conversation; an Aa icon, selected while on), and Normal messages and Edited messages as switches. Its upload prompt and profile-popout quick message places aren't separate: Yapfast's send hook doesn't say which box a message came from, so Normal messages covers them."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "blockedWords": "blocked"
+      },
+      "BetterDiscord": {
+        "places.edit": "edits",
+        "places.form": {
+          "note": "mapped: normal (a message sent with a file is the same draft)"
+        },
+        "places.user_profile": {
+          "note": "impossible: Yapfast has no quick message box on a profile card"
+        }
+      }
+    }
+  }
 }

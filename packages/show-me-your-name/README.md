@@ -10,7 +10,7 @@ Shows any mix of a person's custom nickname, friend nickname, server nickname, d
 
 | Setting | |
 | --- | --- |
-| Name format | Nickname [display name] (@username) / Username (nickname) / Nickname (username) / Nickname (@username) / Username only / Nickname only / My own template (default: Nickname [display name] (@username)). What a name is made of. The first name that exists is shown as it is; the others follow in the order given, with their brackets. |
+| Name format | Nickname [name] (@user) / Username (nickname) / Nickname (username) / Nickname (@username) / Username only / Nickname only / My own template (default: Nickname [name] (@user)). What a name is made of. The first name that exists is shown as it is; the others follow in the order given, with their brackets. |
 | Template | string, default {custom, friend, nick} [{display}] (@{user}). Up to four parts, each one name or several to fall back on, in braces: {custom}, {friend}, {nick}, {display}, {user}. Put up to three symbols before or after a part, as [{display}] or (@{user}). Example: {custom, friend, nick} [{display}] (@{user}). |
 | Between the names | A space / Nothing / A dot / A dash / A bar / A slash / A comma / My own (default: A space) |
 | My own separator | string. Put between the names, as typed. |

@@ -13,9 +13,9 @@
   "activation": { "on": ["menu", "command"] },
   "permissions": { "capabilities": ["servers.read", "people.read", "messages.read", "clipboard.write"] },
   "menus": [
-    { "target": "role", "icon": "users", "label": "View Members in Role", "action": "members" },
-    { "target": "server", "icon": "users", "label": "Role Members", "action": "server" },
-    { "target": "message", "icon": "users", "label": "View Members in Role", "action": "message" }
+    { "target": "role", "icon": "users", "label": "View members in role", "action": "members" },
+    { "target": "server", "icon": "users", "label": "Role members", "action": "server" },
+    { "target": "message", "icon": "users", "label": "View members in role", "action": "message" }
   ],
   "commands": [
     { "name": "inrole", "description": "Know who is in a role",

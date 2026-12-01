@@ -16,8 +16,8 @@
     "filter"
   ],
   "icon": {
-    "glyph": "🚫",
-    "colour": "#c2410c"
+    "symbol": "ban",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Hiding a sticker hides that message's pictures and files too: Yapfast hides a message's media together (`hide_media`), so a message that carries a blocked sticker and a picture loses both until you press Show once or unblock it.",

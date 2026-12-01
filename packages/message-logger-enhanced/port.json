@@ -34,8 +34,8 @@
     "logging"
   ],
   "icon": {
-    "glyph": "⌦",
-    "colour": "#b45309"
+    "symbol": "restore",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Built-in check (Yapfast round 13): Yapfast keeps a deleted row on screen and draws it, but only for a plugin that holds messages.retain (crates/yapfast-core/src/plugins/retention.rs:1-12, state in application.rs:709-712, drawn at yapfast-iced/src/message/mod.rs:207-247); it keeps no edit history, no ghost-ping record, no log window and no whitelist, so nothing is dropped from this port. Its own Hide this deleted message row (menus.rs:1122) is used as it is.",
@@ -62,5 +62,48 @@
     "Yapfast hands over a deleted message as it was when it had it loaded, so deletions in conversations you were watching are logged.",
     "It costs: one messages.history call each time you open a conversation, servers.list at start and at most every 5 minutes with a muted rule on, and a write of the log when something is logged (one per burst). It runs no timer while idle."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "ignoreMutedCategories": {
+          "note": "impossible: a channel does not say which category it is in. needs-host-API: rooms.list category of a channel"
+        },
+        "ShowLogsButton": {
+          "note": "impossible: the header's Open Logs button is always there. needs-host-API: a header button that follows a setting"
+        },
+        "whitelistedIds": {
+          "note": "page: the Whitelist picked by name (servers, channels, DMs, people) on the plugin's page"
+        },
+        "blacklistedIds": {
+          "note": "page: the Blacklist picked by name on the plugin's page"
+        },
+        "attachmentSizeLimitInMegabytes": {
+          "to": "attachment_size_limit_kb",
+          "accept": "kilobytes, at most 700 per file: files live in the plugin's storage, not on disk"
+        },
+        "logDeletedAttachments": {
+          "to": "save_images",
+          "accept": "Enhanced's Save Images default (off) wins over MessageLogger's; this port stands in for Enhanced"
+        },
+        "ignoreUsers": {
+          "note": "page: the Blacklist (people) on the plugin's page"
+        },
+        "ignoreChannels": {
+          "note": "page: the Blacklist (channels) on the plugin's page"
+        },
+        "ignoreGuilds": {
+          "note": "page: the Blacklist (servers) on the plugin's page"
+        },
+        "ignoreBots": {
+          "to": "ignore_bots",
+          "accept": "Enhanced's default (off) wins over MessageLogger's (on): this port stands in for Enhanced"
+        },
+        "inlineEdits": {
+          "to": "inline_edits",
+          "accept": "Vencord's on/off became four ways to show earlier versions (inline, a line, a card, menu only); inline is the default"
+        }
+      }
+    }
+  }
 }

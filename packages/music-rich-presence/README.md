@@ -10,7 +10,7 @@ Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-comp
 
 | Setting | |
 | --- | --- |
-| Scrobbler Backend | Last.FM / ListenBrainz / ListenBrainz Compatible (self-hosted) (default: Last.FM). The scrobbler backend to use. |
+| Scrobbler Backend | Last.FM / ListenBrainz / ListenBrainz-compatible (default: Last.FM). The scrobbler backend to use. ListenBrainz-compatible is for a self-hosted server. |
 | Username | string |
 | API Key | string. Last.fm API key. Not required but highly recommended to avoid rate limiting with the shared key. |
 | Instance Base URL | string. The base address of your ListenBrainz instance. |
@@ -18,10 +18,10 @@ Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-comp
 | SoundCloud Authorization Key | string. Optional (BetterDiscord's LastFMRichPresence). With it, a Listen on Soundcloud button is looked up for each new song. |
 | Check For A New Song Every (seconds) | integer, default 20. Vencord checks every 16 seconds and BetterDiscord every 20. A song that goes on playing costs one request each time. |
 | Count A Scrobble As Playing For (minutes) | integer, default 0. For a service that never says what is playing now, such as Deezer through Last.fm (BetterDiscord uses 7). 0 follows only the now playing mark. |
-| Status Name | Use custom status name / Use music service name (falls back to custom status text) / Use format 'artist - song' / Use format 'song - artist' / Use artist name only / Use song name only / Use album name (falls back to custom status text) (default: Use custom status name). Show name of song and artist in status name. |
+| Status Name | Use custom status name / Music service name / Use format 'artist - song' / Use format 'song - artist' / Use artist name only / Use song name only / Album name (default: Use custom status name). Show name of song and artist in status name. Music service name and Album name fall back to the custom status text when they are empty. |
 | Custom Status Text | string, default some music. You can use the following variables: {artist} | {album} | {title} |
 | Use "Listening To" | Switch, off by default. Show "Listening to" status instead of "Playing". |
-| Second Line | The artist / The artist and the album (BetterDiscord) / The album (default: The artist). What the line under the song's name says. |
+| Second Line | The artist / Artist and album / The album (default: The artist). What the line under the song's name says. |
 | Show Time Played | Switch, off by default. Counts up from when this plugin first saw the song (BetterDiscord does; Vencord doesn't). |
 | Show Album Cover | Switch, on by default. Disabling this will display a placeholder. Useful if your music has inappropriate art. |
 | When Album Or Album Art Is Missing | Use large scrobbler logo / Use generic placeholder (default: Use large scrobbler logo) |

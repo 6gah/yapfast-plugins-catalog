@@ -16,8 +16,8 @@
     "filter"
   ],
   "icon": {
-    "glyph": "☺",
-    "colour": "#ca8a04"
+    "symbol": "filters-horizontal",
+    "colour": "#4f7be8"
   },
   "differs": [
     "It hides emoji in messages' text, as its description says. The original's code filters the composer's emoji autocomplete instead; Yapfast's autocomplete, emoji picker and reactions are its own and a plugin can't filter them.",

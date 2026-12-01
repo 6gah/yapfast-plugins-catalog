@@ -5,12 +5,21 @@
       "mod": "Yapfast",
       "url": "https://github.com/yapfast/yapfast/pull/342",
       "license": "GPL-3.0-or-later",
-      "authors": ["6gah"]
+      "authors": [
+        "6gah"
+      ]
     }
   ],
   "category": "Chat",
-  "tags": ["links", "files", "messages"],
-  "icon": { "glyph": "@", "colour": "#6366f1" },
+  "tags": [
+    "links",
+    "files",
+    "messages"
+  ],
+  "icon": {
+    "symbol": "file",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "The PR draws the link as a pill of the mention colour with Discord's outline paperclip (Lucide's) and the file name. A plugin can't set a link's look: this port shows the file's name as a link of its own, in the colour and style of any masked link. needs-host-API: link pill (a link run drawn as a mention-style pill with a kit icon before it, or `marks` that may dress a link).",
     "No paperclip: the decoration `pictures` take Discord CDN addresses or custom emoji only, so Yapfast's own icon cannot sit before the name, and a typed emoji would break the native look, so the clip is left out. needs-host-API: native icon in decoration pictures.",

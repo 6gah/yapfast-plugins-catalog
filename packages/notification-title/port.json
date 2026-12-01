@@ -17,8 +17,8 @@
     "appearance"
   ],
   "icon": {
-    "glyph": "NT",
-    "colour": "#4f46e5"
+    "symbol": "message-square-text",
+    "colour": "#e0553f"
   },
   "differs": [
     "Checked against Yapfast's own features (Settings > Notifications: desktop notifications on or off and what they show; per-server and per-channel levels): its notification title already reads 'Name in #channel (Server)' and nothing lets you change its layout or add who a reply answers, so the plugin is ported whole.",

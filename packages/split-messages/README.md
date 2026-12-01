@@ -16,7 +16,7 @@ Sends a message that is over Discord's length limit as several, split at lines, 
 | Close and reopen code blocks across parts | Switch, on by default |
 | Number the parts (1/3) | Switch, off by default |
 | Seconds between parts | slider, default 1. Minimum delay between each chunk. Discord takes five messages in five seconds. |
-| Most parts | integer, default 10. 0 for no limit. |
+| Most parts | integer, default 0. 0 for no limit, as the original. |
 | A message that needs more parts | Send it whole / Send the first parts (default: Send it whole). Sent whole, and Yapfast says it is too long; or the first parts are sent and the rest is dropped. |
 | Send as a .txt file after this many characters | integer, default 0. 0 for never. A longer message goes as one message.txt file instead of parts. |
 
@@ -34,6 +34,7 @@ Sends a message that is over Discord's length limit as several, split at lines, 
 - From BetterDiscord's SplitLargeMessages: Leave gaps, Most parts (0 for no limit) and sending a long message as a .txt file.
 - No part counter on the message box: Yapfast gives plugins no place on it, so the original's red overflow counter and "3 Messages" tooltip aren't drawn.
 - Not carried over: Equicord's splitting in slowmode and its slowmode maximum. Yapfast doesn't tell a plugin a channel's slowmode.
+- Most parts defaults to 0 (no limit) like BetterDiscord's SplitLargeMessages.
 
 ## Notes
 

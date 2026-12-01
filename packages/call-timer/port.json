@@ -48,8 +48,8 @@
     "timer"
   ],
   "icon": {
-    "glyph": "⏱",
-    "colour": "#5b8def"
+    "symbol": "clock",
+    "colour": "#2fa66a"
   },
   "differs": [
     "Yapfast already shows your own time in the call: the voice dock has a live clock beside the call's status, from connecting until you leave (0:42, 12:05, 1:02:03; crates/yapfast-iced/src/call/dock.rs), so this port doesn't draw your time, and drops Show your time in the call, Say \"Time elapsed\", Also track yourself and the switch for the people's times. It adds only what Yapfast lacks: a time for everyone else in the call, in your format (Format and Show seconds now apply to these).",
@@ -61,7 +61,8 @@
     "The people are listed again over your account because Yapfast's sidebar voice rows take no plugin drawing on this host, so the times can't hang on the sidebar's own rows as Equicord's do (needs-host-API: ui.mark_row on the sidebar voice rows). The times are therefore always shown by default, since a grey clock alone adds nothing at a glance.",
     "Show Without Hover off draws a clock icon with the time as its tooltip beside each name, as Equicord's tooltip icon does.",
     "At most 24 people are listed (the account strip takes 64 cells).",
-    "Added: the format select has a third choice (Equicord's colon-only 30:23:00:42), the people list uses Yapfast's own list rows with the friends' avatars."
+    "Added: the format select has a third choice (Equicord's colon-only 30:23:00:42), the people list uses Yapfast's own list rows with the friends' avatars.",
+    "Format has the original's two forms (30:23:00:42 and 30d 23h 0m 42s); an earlier version of this port had a third '30d 23:00:42' form of its own, dropped for parity (a saved 'compact' still reads as 30:23:00:42). Show seconds and Always show the time default off like Equicord's."
   ],
   "notes": [],
   "status": "ported",
@@ -73,29 +74,51 @@
       "Equicord": {
         "format": {
           "to": "format",
-          "how": "map",
           "map": {
-            "stopwatch": "compact",
+            "stopwatch": "stopwatch",
             "human": "human"
           }
         },
-        "allCallTimers": "all_timers",
+        "allCallTimers": {
+          "note": "impossible: no slot on the sidebar's voice user list, so only the people in your own call are timed; needs-host-API: voice.member slot"
+        },
         "showWithoutHover": "show_without_hover",
-        "trackSelf": "track_self",
-        "showSeconds": "show_seconds"
+        "trackSelf": {
+          "note": "built in: Yapfast's voice dock shows your own time in the call (crates/yapfast-iced/src/call/dock.rs)"
+        },
+        "showSeconds": "show_seconds",
+        "watchLargeGuilds": {
+          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+        },
+        "showRoleColor": {
+          "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
+        }
       },
       "BetterDiscord": {
         "format": {
           "to": "format",
-          "how": "map",
           "map": {
-            "human": "human",
-            "true": "compact"
+            "True": "stopwatch",
+            "human": "human"
           }
         },
-        "showWithoutHover": "show_without_hover",
-        "trackSelf": "track_self",
-        "showSeconds": "show_seconds"
+        "showWithoutHover": {
+          "to": "show_without_hover",
+          "accept": "Equicord's default (off) wins over AllCallTimeCounter's"
+        },
+        "trackSelf": {
+          "note": "built in: Yapfast's voice dock shows your own time in the call (crates/yapfast-iced/src/call/dock.rs)"
+        },
+        "showSeconds": {
+          "to": "show_seconds",
+          "accept": "Equicord's default (off) wins over AllCallTimeCounter's"
+        },
+        "watchLargeGuilds": {
+          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+        },
+        "showRoleColor": {
+          "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
+        }
       }
     }
   }

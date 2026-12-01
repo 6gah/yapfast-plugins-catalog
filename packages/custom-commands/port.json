@@ -17,8 +17,8 @@
     "composer"
   ],
   "icon": {
-    "glyph": "/",
-    "colour": "#8d5cf6"
+    "symbol": "slash",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Yapfast's commands are the manifest's, so the tags are sent with one command, `/tag name`, instead of each tag being a command of its own; `args:who=Ada; mood=ok` fills its arguments.",

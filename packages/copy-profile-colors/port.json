@@ -20,8 +20,8 @@
     "menus"
   ],
   "icon": {
-    "glyph": "◐",
-    "colour": "#b05bd6"
+    "symbol": "eyedropper",
+    "colour": "#d4559a"
   },
   "differs": [
     "Equicord shows Copy Server Profile Colors only when the server profile has colours of its own; a Yapfast menu row can't be shown on that, so it shows in every server, and copies the main profile's colours when the server profile has none.",

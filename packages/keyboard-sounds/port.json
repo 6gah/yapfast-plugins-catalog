@@ -17,8 +17,8 @@
     "typing"
   ],
   "icon": {
-    "glyph": "⌨",
-    "colour": "#475569"
+    "symbol": "keyboard",
+    "colour": "#e08a3c"
   },
   "differs": [
     "The original has the OperaGX and osu! sound packs. Those are other people’s recordings, so this port carries three small clicks made for it, which are tiny synthesized sounds, not those packs.",
@@ -28,5 +28,15 @@
   "notes": [
     "This reads what you type in the message box (the drafts permission) to know when to click; it keeps none of it."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundPack": {
+          "to": "sound",
+          "accept": "the OperaGX and osu! packs aren't shipped (their files aren't the plugin's to carry); three packs of its own"
+        }
+      }
+    }
+  }
 }

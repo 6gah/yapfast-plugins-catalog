@@ -17,8 +17,8 @@
     "profiles"
   ],
   "icon": {
-    "glyph": "◈",
-    "colour": "#5865f2"
+    "symbol": "community",
+    "colour": "#7c5cd6"
   },
   "differs": [
     "Yapfast already lists mutual servers: a '2 Mutual Servers' line with their icons on the profile card, and a 'Mutual Servers' tab on the full profile with each server's icon, name and the person's nickname there, a click opening the server's card (profile/body.rs mutual_line, profile/full.rs servers tab). So this port draws no second list on the profile and no nickname; it adds only what that list lacks: when they joined each server, their roles in it, and the order.",

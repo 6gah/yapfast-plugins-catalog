@@ -17,8 +17,8 @@
     "menu"
   ],
   "icon": {
-    "glyph": "↻",
-    "colour": "#0891b2"
+    "symbol": "repeat",
+    "colour": "#4f7be8"
   },
   "differs": [
     "The original repeats as a reply when Shift is held. A menu row can’t read modifier keys, so there are two rows, Repeat and Repeat as reply.",

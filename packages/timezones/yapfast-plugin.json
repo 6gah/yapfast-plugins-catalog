@@ -28,6 +28,7 @@
     { "key": "recipient_in_dms", "type": "bool", "label": "Recipient Timezone In Dms", "description": "In DMs, show the recipient's timezone on your messages", "default": false },
     { "key": "profile_time", "type": "bool", "label": "Show Profile Time", "description": "Show time in profiles", "default": true },
     { "key": "use_database", "type": "bool", "label": "Use Database", "description": "Enable database for getting user timezones", "default": true },
+    { "key": "database_url", "type": "string", "label": "Database URL", "description": "Database URL for timezone storage (its list is read at /list).", "default": "https://timezone.creations.works", "max_length": 512, "pattern": "https://.+", "pattern_message": "An https:// address." },
     { "key": "prefer_database", "type": "bool", "label": "Prefer Database Over Local", "description": "Prefer database over local storage for timezones", "default": true },
     { "key": "show_local_name", "type": "bool", "label": "Show Local Timezone", "description": "Show Local Timezone instead of just local", "default": false },
     { "key": "seconds", "type": "bool", "label": "Show seconds", "default": false },

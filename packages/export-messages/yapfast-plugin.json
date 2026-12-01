@@ -33,7 +33,7 @@
   "menus": [
     {
       "target": "message",
-      "label": "Export Message",
+      "label": "Export message",
       "icon": "download",
       "action": "export"
     }

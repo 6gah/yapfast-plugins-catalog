@@ -12,7 +12,7 @@
   "limits": { "memory_pages": 64 },
   "activation": { "on": ["startup", "menu", "command", "event:room_selected", "decorate"] },
   "permissions": { "capabilities": ["messages.read", "servers.read", "storage"] },
-  "menus": [{ "target": "message", "label": "Convert Units", "icon": "refresh", "action": "convert" }],
+  "menus": [{ "target": "message", "label": "Convert units", "icon": "refresh", "action": "convert" }],
   "commands": [
     { "name": "convert", "description": "Convert the units in some text",
       "options": [{ "name": "text", "type": "string", "required": true, "description": "For example: 5 km, 20 C, 3 lb" }] }

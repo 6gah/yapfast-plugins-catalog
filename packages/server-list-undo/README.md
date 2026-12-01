@@ -2,9 +2,9 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-After your server list changes (a drag on the rail) a line offers Undo for six seconds, which puts the list back as it was. A folder's menu gets Folder settings: its name and one of Discord's 21 colours. A new folder can take a colour you pick. A port of the owner's Yapfast pull request #347.
+After your server list changes (a drag on the rail) a line offers Undo for six seconds, which puts the list back as it was. A folder's menu gets Folder settings: its name and one of Discord's 21 colours. A new folder can take a colour you pick. A port of Yapfast's server list undo and folder settings.
 
-**Port of** [Server list undo and folder settings (owner's PR #347)](https://github.com/yapfast/yapfast/pull/347) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
+**Port of** [Server list undo and folder settings](https://github.com/yapfast/yapfast/pull/347) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
 ## Settings
 
@@ -21,7 +21,7 @@ After your server list changes (a drag on the rail) a line offers Undo for six s
 
 ## What differs from the original
 
-- Not a Vencord plugin: it is the owner's own Yapfast feature, so this follows pull request #347. Its Undo line says 'Your server list changed.' with Undo and Dismiss, gone after six seconds, and Undo sends the whole list as it was back once.
+- Not a Vencord plugin: it is a Yapfast feature of its own, so this follows its pull request. Its Undo line says 'Your server list changed.' with Undo and Dismiss, gone after six seconds, and Undo sends the whole list as it was back once.
 - The line is a banner over the conversation (Yapfast's banner strip) with Undo and Dismiss, gone after six seconds, as in the pull request. Undo checks the list first: it is refused, with a note, when a server was joined or left, or when another client changed the list since the one remembered. The pull request's line appears only after the person's own drop on the rail; a plugin hears only that the list changed, so it appears after any change of arrangement, also one made on another device or by Folder settings of another client. A server joined or left is not offered for Undo, and Undo is refused once the set of servers differs.
 - Folder settings is a row on a folder's menu, after Yapfast's rows (the pull request puts it after the folder's servers). Its dialog is Yapfast's plugin dialog: Folder name, Folder colour with Discord's 21 swatches (the first is the default and is sent as none), Cancel and Done. A colour another client picked that is none of the swatches shows as a swatch line under them and is kept until one is chosen. Enter in the name field does not save (a plugin gets no submit key); Done does.
 - The swatches are small coloured pictures in the plugin's package, drawn as tiles, because a widget can't be filled with a colour. Their colours are Discord's own fixed palette, not the theme's.

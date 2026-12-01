@@ -5,26 +5,40 @@
       "mod": "Vencord",
       "url": "https://github.com/Vendicated/Vencord/tree/main/src/plugins/characterCounter",
       "license": "GPL-3.0-or-later",
-      "authors": ["thororen", "creations"]
+      "authors": [
+        "thororen",
+        "creations"
+      ]
     },
     {
       "name": "CharacterCounter",
       "mod": "Equicord",
       "url": "https://github.com/Equicord/Equicord/tree/main/src/plugins/characterCounter",
       "license": "GPL-3.0-or-later",
-      "authors": ["thororen", "creations"]
+      "authors": [
+        "thororen",
+        "creations"
+      ]
     },
     {
       "name": "CharCounter",
       "mod": "BetterDiscord",
       "url": "https://github.com/mwittrien/BetterDiscordAddons/tree/master/Plugins/CharCounter",
       "license": "GPL-3.0-or-later",
-      "authors": ["DevilBro"]
+      "authors": [
+        "DevilBro"
+      ]
     }
   ],
   "category": "Chat",
-  "tags": ["composer", "utility"],
-  "icon": { "glyph": "#", "colour": "#d97706" },
+  "tags": [
+    "composer",
+    "utility"
+  ],
+  "icon": {
+    "symbol": "text-case",
+    "colour": "#4f7be8"
+  },
   "differs": [
     "The originals draw the counter inside the message box's bottom-right corner; this draws it beside the composer's buttons (or in a banner over the chat), as Yapfast's own controls there look, because a plugin can't draw inside the box.",
     "Words beside the composer can't take a colour, so the yellow and red are carried by a small glyph in front of the count that shows from the warning level up (nothing but the count shows below it, as the original draws no icon); the originals colour the number itself. needs-host-API: tone on composer word buttons. Yapfast has one warning and one danger tone, so Vencord's separate yellow and orange steps are one yellow step here; where each starts is a setting.",

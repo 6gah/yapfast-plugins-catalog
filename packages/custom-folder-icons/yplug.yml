@@ -1,5 +1,5 @@
 # Custom Folder Icons: the plugin's page names the folders and the switch is accepted. The sandbox's menu has no
-# folder target, so the folder menu rows (Change Folder Icon, Reset Folder Icon) and the window are covered by the
+# folder target, so the folder menu rows (Change folder icon, Reset folder icon) and the window are covered by the
 # harness test, not here.
 room: general
 steps:

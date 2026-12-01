@@ -33,7 +33,7 @@
       "options": [
         {
           "value": "two_lines",
-          "label": "Name, then the place on a second line"
+          "label": "Name, then place below"
         },
         {
           "value": "one_line",

@@ -87,7 +87,7 @@
       "type": "slider",
       "label": "Volume",
       "description": "Volume of the sounds Preview and /sounds play.",
-      "default": 80,
+      "default": 100,
       "min": 0,
       "max": 100
     }

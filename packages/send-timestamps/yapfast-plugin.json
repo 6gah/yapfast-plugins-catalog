@@ -14,7 +14,7 @@
   "permissions": { "capabilities": ["messages.intercept", "clipboard.write", "keybinds", "servers.read"] },
   "keybinds": [{ "action": "picker", "label": "Open the timestamp picker" }],
   "menus": [
-    { "target": "composer", "label": "Insert Timestamp", "action": "picker", "icon": "calendar",
+    { "target": "composer", "label": "Insert timestamp", "action": "picker", "icon": "calendar",
       "when": { "setting": { "setting": "composer_menu", "is": true } } }
   ],
   "settings": [
@@ -48,12 +48,12 @@
       "description": "Relative times like in 5 min are always shown relative.",
       "options": [
         { "value": "short", "label": "Short (05:30, 17/11/2003)" },
-        { "value": "long", "label": "Long (05:30:00, 17 November 2003)" },
+        { "value": "long", "label": "Long (17 November 2003)" },
         { "value": "relative", "label": "Relative (in 2 hours)" }
       ] },
 
-    { "key": "show_button", "type": "bool", "label": "Show the Insert Timestamp button beside the composer", "default": true },
-    { "key": "composer_menu", "type": "bool", "label": "Add Insert Timestamp to the composer's menu", "default": true },
+    { "key": "show_button", "type": "bool", "label": "Show the Insert timestamp button beside the composer", "default": true },
+    { "key": "composer_menu", "type": "bool", "label": "Add Insert timestamp to the composer's menu", "default": true },
     { "key": "start_at", "type": "select", "label": "The picker starts at", "default": "now",
       "options": [
         { "value": "now", "label": "Now" },

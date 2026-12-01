@@ -16,8 +16,8 @@
     "messages"
   ],
   "icon": {
-    "glyph": "▦",
-    "colour": "#14b8a6"
+    "symbol": "chart-bar",
+    "colour": "#4f7be8"
   },
   "differs": [
     "Yapfast draws a message's words itself, and a plugin can only show words as other words (a decoration's replace). So the table is not drawn where it stood: by default its pipes text is shown as nothing and a Yapfast table widget goes in a card under the message (Settings: Draw tables as). The other choice, Aligned text in place, shows the table where it stood as aligned columns in a code block.",

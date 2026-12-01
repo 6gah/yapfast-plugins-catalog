@@ -17,8 +17,8 @@
     "search"
   ],
   "icon": {
-    "glyph": "▦",
-    "colour": "#3ba55d"
+    "symbol": "calendar",
+    "colour": "#d4559a"
   },
   "differs": [
     "The date defaults to Mar 13, 2024, the style of Yapfast's own Member Since line on the same profile; the other styles are a choice.",

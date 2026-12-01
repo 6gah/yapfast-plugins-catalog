@@ -27,13 +27,13 @@
   "settings": [
     { "key": "anonymise", "type": "bool", "label": "Anonymise file names", "description": "The master switch (Anonymise by default). Off, your files go up under their own names whatever else is set here.", "default": true },
     {
-      "key": "method", "type": "select", "label": "How a name is made", "default": "random",
+      "key": "method", "type": "select", "label": "How a name is made", "description": "Random characters makes a new name each time. One name for all files reuses a single name. Unix time (ms) uses the time in milliseconds. Date and time format uses a format you write. Custom pattern fills in placeholders.", "default": "random",
       "options": [
         { "value": "random", "label": "Random characters" },
-        { "value": "consistent", "label": "Consistent: one name for every file" },
-        { "value": "timestamp", "label": "Timestamp: the Unix time in milliseconds" },
-        { "value": "date", "label": "Date: the date and time in a format you write" },
-        { "value": "pattern", "label": "Custom pattern with placeholders" }
+        { "value": "consistent", "label": "One name for all files" },
+        { "value": "timestamp", "label": "Unix time (ms)" },
+        { "value": "date", "label": "Date and time format" },
+        { "value": "pattern", "label": "Custom pattern" }
       ]
     },
     { "key": "random_length", "type": "integer", "label": "Random characters length", "description": "How many random characters a name has.", "default": 7, "min": 1, "max": 64, "step": 1, "when": { "show": { "setting": "method", "in": ["random", "pattern"] } } },
@@ -41,8 +41,8 @@
       "key": "random_chars", "type": "select", "label": "Random characters from", "default": "readable",
       "description": "Vencord's set is digits and consonants, which never spell a word. BetterDiscord's is every letter and digit.",
       "options": [
-        { "value": "readable", "label": "Digits and consonants (Vencord)" },
-        { "value": "mixed", "label": "Letters and digits, both cases (BetterDiscord)" },
+        { "value": "readable", "label": "Digits, consonants" },
+        { "value": "mixed", "label": "Letters and digits" },
         { "value": "letters", "label": "Letters only" },
         { "value": "digits", "label": "Digits only" },
         { "value": "hex", "label": "Hexadecimal" }
@@ -72,11 +72,11 @@
       ]
     },
     {
-      "key": "extension_mode", "type": "select", "label": "Which kinds of files", "default": "all",
+      "key": "extension_mode", "type": "select", "label": "Which kinds of files", "description": "All except listed anonymises every file except the extensions in the list.", "default": "all",
       "options": [
         { "value": "all", "label": "Every file" },
         { "value": "only", "label": "Only the extensions listed" },
-        { "value": "except", "label": "Every file except the extensions listed" }
+        { "value": "except", "label": "All except listed" }
       ]
     },
     { "key": "extensions", "type": "string", "label": "Extensions", "description": "Separated by commas or spaces, with or without the dot: png, jpg, mp4. A .tar.gz counts as gz.", "default": "png, jpg, jpeg, gif, webp", "max_length": 500, "when": { "show": { "setting": "extension_mode", "in": ["only", "except"] } } },

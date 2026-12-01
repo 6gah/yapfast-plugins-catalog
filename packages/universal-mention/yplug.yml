@@ -2,6 +2,7 @@
 # a typed @<snowflake> is sent as <@snowflake>; with raw_ids off it is sent as typed.
 room: general
 steps:
+  - setting: {key: remember, value: true}
   - wait: 800
   - event: {kind: message_create, author: Marcus, body: "hello"}
   - wait: 300

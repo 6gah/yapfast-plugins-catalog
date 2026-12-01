@@ -17,8 +17,8 @@
     "menu"
   ],
   "icon": {
-    "glyph": "⇩",
-    "colour": "#2f8f5b"
+    "symbol": "download",
+    "colour": "#5b6b85"
   },
   "differs": [
     "The file goes where you choose in the save dialog; the original saves without asking and can open it afterwards.",
@@ -27,5 +27,14 @@
     "Export Contacts saves the list (friends and blocked people by username, in the original's shape) as a file from a button on the plugin's page, not to the clipboard from a button in the friends tab; incoming and outgoing friend requests stay empty, as Yapfast doesn't list them for plugins.",
     "Not here: Open File After Export, as a plugin can't open the file it saved."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "openFileAfterExport": {
+          "note": "impossible: files.save gives no path back to open. needs-host-API: open.file after files.save"
+        }
+      }
+    }
+  }
 }

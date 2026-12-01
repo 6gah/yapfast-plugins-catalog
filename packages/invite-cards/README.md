@@ -2,9 +2,9 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-A Discord invite link in a message shows a card under it: the server's icon, name and how many are online and members, with Join (Joined opens the server) and Copy link. An invite that has expired shows Discord's invalid card. A port of the owner's invite cards pull request (#342) for Yapfast.
+A Discord invite link in a message shows a card under it: the server's icon, name and how many are online and members, with Join (Joined opens the server) and Copy link. An invite that has expired shows Discord's invalid card. A port of Yapfast's invite cards.
 
-**Port of** [Invite cards (pull request #342)](https://github.com/yapfast/yapfast/pull/342) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
+**Port of** [Invite cards](https://github.com/yapfast/yapfast/pull/342) (Yapfast, by 6gah, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
 ## Settings
 
@@ -33,4 +33,4 @@ A Discord invite link in a message shows a card under it: the server's icon, nam
 - Invites are found in Discord's own text of the message (body_raw), so a link inside a masked link ([words](https://discord.gg/x)) gets a card too; a host that sends no body_raw falls back to the text the row shows. Links are matched as the PR's link_code does: http or https, with or without www., discord.gg/CODE and discord.com, discordapp.com, canary. and ptb. /invite/CODE, the host name in any case, codes of 1 to 64 letters, digits and hyphens. Group DM and friend invites show no card, as in the PR, because they aren't discord.gg invite codes the host looks up.
 - Each invite is looked up once a session, only for rows on screen (Yapfast asks plugins about visible rows only), as the PR does; the answers are kept in memory (up to 600 invites, a few hundred bytes each), nothing on disk.
 - Added: settings for how many cards a message shows (1 to 10), the card for an invalid invite, cards on your own messages, the line over the card, the online count, the member count, and the Copy link button (the PR has a copy button always; this one needs clipboard.write, and the button says Copied for two seconds).
-- Not ported from PR #342: the file link pills, file cards, embed fold, reply hover and image viewer changes (separate ports or core), and the PR's Settings > Messages options.
+- Not ported from the pull request: the file link pills, file cards, embed fold, reply hover and image viewer changes (separate ports or core), and the PR's Settings > Messages options.

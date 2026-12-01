@@ -38,27 +38,27 @@
     {
       "target": "sticker",
       "icon": "search",
-      "label": "Search Sticker",
+      "label": "Search sticker",
       "action": "sticker"
     },
     {
       "target": "emoji",
       "icon": "search",
-      "label": "Search Emoji",
+      "label": "Search emoji",
       "action": "emoji",
       "when": { "setting": { "setting": "custom_emojis", "is": true } }
     },
     {
       "target": "server",
       "icon": "search",
-      "label": "Search Server Icon",
+      "label": "Search server icon",
       "action": "server",
       "when": { "setting": { "setting": "server_icons", "is": true } }
     },
     {
       "target": "user",
       "icon": "search",
-      "label": "Search Avatar",
+      "label": "Search avatar",
       "action": "avatar",
       "when": { "setting": { "setting": "user_avatars", "is": true } }
     }
@@ -150,21 +150,21 @@
       "key": "user_avatars",
       "type": "bool",
       "label": "User Avatars",
-      "description": "Search Avatar on a person's menu, as ImageUtilities' switch.",
+      "description": "Search avatar on a person's menu, as ImageUtilities' switch.",
       "default": true
     },
     {
       "key": "server_icons",
       "type": "bool",
       "label": "Server Icons",
-      "description": "Search Server Icon on a server's menu.",
+      "description": "Search server icon on a server's menu.",
       "default": true
     },
     {
       "key": "custom_emojis",
       "type": "bool",
       "label": "Custom Emojis",
-      "description": "Search Emoji on a custom emoji's menu.",
+      "description": "Search emoji on a custom emoji's menu.",
       "default": true
     },
     {

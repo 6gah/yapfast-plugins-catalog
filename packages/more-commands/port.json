@@ -27,8 +27,8 @@
     "fun"
   ],
   "icon": {
-    "glyph": "/+",
-    "colour": "#f97316"
+    "symbol": "slash",
+    "colour": "#e08a3c"
   },
   "differs": [
     "Left out: systeminfo and getuptime (a plugin cannot read the computer), nekos, anime-boys, gifroulette and imgtogif (other services and pictures), friendcloud (Yapfast doesn't give plugins who you talk to most), countdown, the Unicode normalize option of transform, and uwuifying all of Discord's own text.",
@@ -36,5 +36,14 @@
     "The cat and dog pictures come from the same public services the original used; the link is sent, not the picture.",
     "/ping and /echo answer only to you, as the original's did as Clyde."
   ],
-  "status": "ported"
+  "status": "ported",
+  "import": {
+    "settings": {
+      "Equicord": {
+        "uwuEverything": {
+          "note": "impossible: rewriting every message you read needs a replace-text decoration. needs-host-API: replace-text decoration"
+        }
+      }
+    }
+  }
 }

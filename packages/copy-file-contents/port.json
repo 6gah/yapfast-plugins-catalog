@@ -18,8 +18,8 @@
     "clipboard"
   ],
   "icon": {
-    "glyph": "⎘",
-    "colour": "#2e9e7a"
+    "symbol": "clipboard-paste",
+    "colour": "#5b6b85"
   },
   "differs": [
     "Vencord's button sits on a text file's preview; Yapfast gives plugins no button on a file card, so the row is on the message's menu (for a message with a file) and asks which file when there are several.",

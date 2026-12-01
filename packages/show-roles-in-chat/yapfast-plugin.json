@@ -13,7 +13,7 @@
   "activation": { "on": ["startup", "decorate", "member.decorate", "menu", "event:room_selected", "event:member_join", "event:member_leave"] },
   "permissions": { "capabilities": ["people.read", "servers.read", "storage"] },
   "menus": [
-    { "target": "role", "icon": "eye-off", "label": "Hide or Show Role in Chat", "action": "toggle-role" }
+    { "target": "role", "icon": "eye-off", "label": "Hide or show role in chat", "action": "toggle-role" }
   ],
   "settings": [
     { "key": "bots", "type": "bool", "label": "Show Bots", "description": "Whether to show the highest role on bots.", "default": false },
@@ -23,7 +23,7 @@
     { "key": "which", "type": "select", "label": "Which roles", "default": "top",
       "options": [
         { "value": "top", "label": "Their highest role" },
-        { "value": "top_coloured", "label": "Their highest role with a colour" },
+        { "value": "top_coloured", "label": "Top role with a colour" },
         { "value": "all", "label": "Their three highest roles" }
       ] },
     { "key": "name", "type": "bool", "label": "The role's name", "default": true },

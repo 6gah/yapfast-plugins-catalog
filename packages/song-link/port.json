@@ -17,8 +17,8 @@
     "links"
   ],
   "icon": {
-    "glyph": "♫",
-    "colour": "#d14f9a"
+    "symbol": "link",
+    "colour": "#2a9da8"
   },
   "differs": [
     "The card's headphones icon is Yapfast's own headphones icon before the title, in the heading's ink.",
