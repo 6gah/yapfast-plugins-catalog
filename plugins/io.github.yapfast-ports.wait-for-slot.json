@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.wait-for-slot",
   "name": "Wait For Slot",
-  "version": "1.1.0",
-  "description": "Queue for a full voice channel: when someone leaves it and a spot is free, a notice offers you the spot. A port of Equicord's WaitForSlot.",
+  "version": "1.2.0",
+  "description": "Queue for a full voice channel: when someone leaves it and a spot is free, a notice offers you the spot, with a sound. Heads up: it downloads its notification sound from GitHub (raw.githubusercontent.com, Equicord's Equibored repository) when it starts, as the original does. A port of Equicord's WaitForSlot.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/wait-for-slot",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "3546c8a35bbd9524b6475dfd5d4ff72008c3900b66621e053afcd79c13b9ddd9",
+  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+  "sha256": "d8e971e6def449fcd48920d11856d0f424d750f4cb2a01673e3c8f56d28928e2",
   "category": "Voice",
   "tags": [
     "voice",
@@ -33,9 +33,13 @@
     "capabilities": [
       "servers.read",
       "voice.read",
-      "voice.control"
+      "voice.control",
+      "audio.play",
+      "network"
     ],
-    "network": []
+    "network": [
+      "raw.githubusercontent.com"
+    ]
   },
   "import": {
     "names": {
@@ -45,9 +49,12 @@
     },
     "settings": {
       "Equicord": {
-        "autoJoin": "auto_join",
+        "autoJoin": {
+          "note": "impossible: Yapfast lets a plugin join a call only on a click, so the notice has a Join button instead"
+        },
         "notificationSound": "notification_sound"
       }
     }
-  }
+  },
+  "changes": "plays the original's notification sound when a slot opens, with its setting"
 }

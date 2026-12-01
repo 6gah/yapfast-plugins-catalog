@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "76bc345920b3b8e79aee8bf5745d8e65d824502c",
+  "ports_sha": "ba50035bd00e0698fb9ee408e130d54eb7fd0280",
   "plugins": [
     {
       "kind": "plugin",
@@ -4123,15 +4123,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.custom-sounds",
       "name": "Custom Sounds",
-      "version": "1.0.0",
-      "description": "A soft sound pack in place of Yapfast's own sounds: new messages, mentions, joining and leaving calls, muting, deafening, streams and viewers, each synthesised for this pack. /sounds plays any of them. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
+      "version": "1.1.0",
+      "description": "Replaces Discord's sounds with ones you pick, each with its own volume. Like the original, nothing changes until you choose a sound: no sound is replaced out of the box. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/custom-sounds",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "4f536eff4cb36e649685af73cabeaa7d6390d28df83b6a094c0b572d59decc9b",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "76417084bb659ae661feefc09f05b0454d2cc01b7c724c7c8d82ed0cc3b5cf15",
       "category": "Sounds",
       "tags": [
         "sounds"
@@ -4153,27 +4153,27 @@
       "icon": "icons/io.github.yapfast-ports.custom-sounds.webp",
       "verified": true,
       "permissions": {
-        "capabilities": [
-          "sounds.replace",
-          "audio.play"
-        ],
+        "capabilities": [],
         "network": []
       },
       "import": {
         "settings": {
           "Equicord": {
             "soundpack": {
-              "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: soundpack choice"
+              "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: runtime sounds.replace"
             }
           },
           "BetterDiscord": {
-            "volumes.globalVolume": "volume",
+            "volumes.globalVolume": {
+              "note": "impossible: no sound is replaced while Yapfast can't swap a sound at run time, so there is no volume for it. needs-host-API: runtime sounds.replace"
+            },
             "toggles.playIfMuted": {
               "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
             }
           }
         }
       },
+      "changes": "replaces nothing until you pick a sound, as the original; the made-up beeps are gone",
       "port": {
         "original": [
           {
@@ -4205,25 +4205,23 @@
           "colour": "#2a9da8"
         },
         "differs": [
-          "A fixed pack: Yapfast's sounds.replace maps sound events to the package's own assets in the manifest, so you can't pick your own files or change the mapping in settings. Fork the folder and swap the WAVs to make your own pack.",
-          "Twelve of Yapfast's sound events: message, mention, join, leave, mute, unmute, deafen, undeafen, stream start and stop, viewer join and leave.",
-          "Not here, because the pack is fixed in the manifest and Yapfast offers no way to change a plugin's sounds while it runs: the original's Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
-          "The settings page lists the pack's twelve sounds under the names the original gives Discord's, each with Preview, as the original's list of sounds does.",
-          "Volume defaults to 100 like NotificationSounds' global volume."
+          "Yapfast lets a plugin replace a sound only through its manifest, fixed when the plugin is installed. Choosing a sound while the app runs (Discord's alternate sounds or a file of your own, and a volume for each) needs a runtime call to replace or clear one sound, which Yapfast doesn't have yet. Until it does the plugin replaces nothing, which is what the original does before you choose a sound.",
+          "Not here for the same reason: the Soundpack choice, the switch, Sound Source, Custom File and Volume of each sound, Import, Export, Reset All and Search, and NotificationSounds' own volume per sound and its muting while Do Not Disturb, streaming or invisible.",
+          "Yapfast's Settings > Sounds already lets you pick a file for the sounds it plays itself."
         ],
-        "notes": [
-          "The sounds are synthesised by make_sounds.py in this folder."
-        ],
+        "notes": [],
         "status": "ported",
         "import": {
           "settings": {
             "Equicord": {
               "soundpack": {
-                "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: soundpack choice"
+                "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: runtime sounds.replace"
               }
             },
             "BetterDiscord": {
-              "volumes.globalVolume": "volume",
+              "volumes.globalVolume": {
+                "note": "impossible: no sound is replaced while Yapfast can't swap a sound at run time, so there is no volume for it. needs-host-API: runtime sounds.replace"
+              },
               "toggles.playIfMuted": {
                 "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
               }
@@ -5371,15 +5369,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.exit-sounds",
       "name": "Exit Sounds",
-      "version": "1.0.0",
-      "description": "Plays a sound on this computer when you leave a voice call: one of its own five or a file you add, picked at random or in turn, with a different sound or silence for the servers and channels you choose. Yapfast already plays one leaving sound, which Settings > Sounds can swap for a file of yours, so this adds only the choice between several, the per-server and per-channel rules and the channel-switch sound. Only you hear it: unlike the original, which plays a soundboard sound into the call as you go, the people in the call hear nothing, because Yapfast doesn't let plugins use the soundboard. A port of Equicord's ExitSounds.",
+      "version": "1.1.0",
+      "description": "Plays a soundboard sound when you disconnect from voice, named by its server and sound ID as in the original, and stays quiet while you are deafened. Heads up: the original plays it into the call so everyone there hears it, which needs a Yapfast call that doesn't exist yet, so the soundboard sound stays silent until it does. Files of your own, several sounds, and per server and channel rules are added on top and play on this computer. A port of Equicord's ExitSounds.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/exit-sounds",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "71c5c1b8a509763f4efdaac54a23ac58bed349e5e16de83ee39d09c7a04f528d",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "0b7fe7783d8f536f3d8e120b8f8f4e025dcd18b28f42d463434c9e97c7d044cd",
       "category": "Sounds",
       "tags": [
         "voice",
@@ -5402,10 +5400,20 @@
           "audio.play",
           "files.open",
           "servers.read",
-          "storage"
+          "storage",
+          "voice.control"
         ],
         "network": []
       },
+      "import": {
+        "settings": {
+          "Equicord": {
+            "soundGuildId": "sound_guild",
+            "soundId": "sound_id"
+          }
+        }
+      },
+      "changes": "the soundboard sound named by server and id, as the original; the made-up sounds are gone",
       "port": {
         "original": [
           {
@@ -5428,17 +5436,22 @@
           "colour": "#2a9da8"
         },
         "differs": [
-          "Yapfast already plays a leaving sound when you leave a call (the \"Someone leaves the call\" sound in Settings > Sounds, which can be one of its six sound sets or a file of your own, with its own volume), so this port isn't a single-leaving-sound picker. It adds only what Yapfast lacks: several sounds picked at random or in turn, a different sound or silence per server and per voice channel, a sound when you switch channel, and DM calls on or off. Yapfast's sound is one slot shared with other people leaving the call, so to hear only this port's sound on your own exit, turn \"Someone leaves the call\" off in Settings > Sounds (Adjust each sound), which also silences it for others leaving.",
-          "Only you hear it. The original plays a Discord soundboard sound into the call as you disconnect, so the people still there hear it; Yapfast has no plugin call that plays a soundboard sound into a call (its soundboard isn't open to plugins), so this plays a sound on your own speakers as you leave, and nobody in the call hears anything.",
-          "The sounds are the plugin's own five or files you add (WAV, Ogg or MP3 up to 512 KB and 10 seconds, what Yapfast plays for a plugin), not soundboard sounds picked by server and ID, and there's no Set as exit sound row on soundboard sounds.",
-          "Added: several sounds at random or in turn, a sound or silence per server and per voice channel (picked from your servers and the calls you've been in), a volume, DM calls on or off, and a sound when you switch channels if you want one.",
+          "needs-host-API: voice.soundboard_play { sound_id, source_guild_id } (play a soundboard sound into the call you are in), and a pre-leave hook so it can be sent before the call closes. The original patches Discord's disconnect() to send the soundboard sound named by Server and Sound ID into the call as you leave, so everyone there hears it. Yapfast has no such call and tells a plugin about the call only after it ended, so the soundboard sound is asked for by that name and the plugin says once that it can't; nothing is made up in its place. Discord's CDN is closed to plugins (a plugin reaches Discord only through Yapfast's own calls), so the sound can't be downloaded and played on this computer either.",
+          "The original's Server and Sound ID settings and its Preview button (which plays the sound from Discord's CDN) are here as settings; Preview can't play for the same reason. There is no Set as global exit sound row on soundboard sounds, because a plugin can't add a row to the soundboard's menu.",
+          "Added, and working today: files of your own (WAV, Ogg or MP3 up to 512 KB and 10 seconds, what Yapfast plays for a plugin), several sounds at random or in turn, a sound or silence per server and per voice channel (picked from your servers and the calls you've been in), a volume for them, DM calls on or off, and a sound when you switch channels if you want one. They play on your own speakers only.",
           "Like the original it stays quiet when you leave deafened, unless you turn that off.",
-          "It plays as Yapfast notices the call ended, over Yapfast's own leaving sound (Custom Sounds or Yapfast's settings can quiet that one)."
+          "It plays as Yapfast notices the call ended, over Yapfast's own leaving sound (Yapfast's Settings > Sounds can quiet that one)."
         ],
-        "notes": [
-          "The sounds are synthesised by make_sounds.py in this folder."
-        ],
-        "status": "ported"
+        "notes": [],
+        "status": "ported",
+        "import": {
+          "settings": {
+            "Equicord": {
+              "soundGuildId": "sound_guild",
+              "soundId": "sound_id"
+            }
+          }
+        }
       }
     },
     {
@@ -7074,15 +7087,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.game-activity-toggle",
       "name": "Game Activity Toggle",
-      "version": "1.0.0",
-      "description": "A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.",
+      "version": "1.1.0",
+      "description": "A button to show or hide the game you're playing, over your account, in the voice panel or in a call's controls, as well as a row in your own menu and a key binding. It remembers its own state because Yapfast can't tell a plugin whether your game is shown. The original's Spotify switch isn't here. Heads up: the enable and disable sounds are Discord's own sound files, which Yapfast can't play for a plugin yet, so they stay silent until it can. A port of Vencord and Equicord's GameActivityToggle and BetterDiscord's GameActivityToggle.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/game-activity-toggle",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "e21be0bb94aa930fa8fa993554f3f50525283ecd4418f03cc965377f866a5ea5",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "eaca6441df9de3ca42dd8423d288b6704afa74875d0c507331ea1f945e5db693",
       "category": "Voice",
       "tags": [
         "activity",
@@ -7146,23 +7159,24 @@
             "general.playDisable": "play_disable",
             "enableSound": {
               "to": "enable_sound",
-              "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+              "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
             },
             "disableSound": {
               "to": "disable_sound",
-              "accept": "see enableSound"
+              "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
             },
             "selections.enableSound": {
               "to": "enable_sound",
-              "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+              "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
             },
             "selections.disableSound": {
               "to": "disable_sound",
-              "accept": "see selections.enableSound"
+              "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
             }
           }
         }
       },
+      "changes": "discord's own enable and disable sounds by name, as the original; the made-up sounds are gone",
       "port": {
         "original": [
           {
@@ -7214,7 +7228,7 @@
           "The Vencord/Equicord Location setting (Next to Mute/Deafen or the Toolbox) became Where the button goes: over your account (always shown, as the original's is beside mute and deafen), in the voice panel, or in a call's controls. Yapfast has no toolbox; a menu row and key bindings cover that use.",
           "BetterDiscord's Quick Toggle Item (a row in your own user popout) is a Toggle Game Activity row in your own menu; it shows only while your own menu is open on yourself.",
           "BetterDiscord's one Global Hotkey is three key bindings in Settings, Keybinds (toggle, show and hide).",
-          "BetterDiscord's enable and disable sounds are Discord's own sound files; here they are five small sounds the plugin carries (rising and falling chime, pop, bell, click), picked per direction, with a volume. Added: Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page.",
+          "needs-host-API: audio.play_builtin { sound, volume } (play one of Discord's own sounds by name). BetterDiscord's enable and disable sounds are Discord's own files (stream_started and stream_ended by default, picked from Discord's list of about 100 sounds, played at 0.4). Yapfast carries none of Discord's recordings and has no call to play them for a plugin, so this plugin asks for them by that name and says once that it can't while no build answers; nothing is bundled or made up in their place. Added: Sound volume, Say it in a notice, the Put it back as I left it switch, and the state buttons on the plugin's page. Yapfast's selects hold at most 32 options, so the pick-list has 32 of Discord's sounds (the stream, voice, message, mention and call ones) instead of all of them.",
           "BetterDiscord keeps its remembered state for three days, then reads Discord's own; with no way to read it, the remembered state is kept until you change it (Put it back as I left it, on by default, sends it again as Yapfast starts)."
         ],
         "status": "ported",
@@ -7245,19 +7259,19 @@
               "general.playDisable": "play_disable",
               "enableSound": {
                 "to": "enable_sound",
-                "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+                "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
               },
               "disableSound": {
                 "to": "disable_sound",
-                "accept": "see enableSound"
+                "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
               },
               "selections.enableSound": {
                 "to": "enable_sound",
-                "accept": "Discord's sound files aren't reachable; five small sounds the plugin carries"
+                "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
               },
               "selections.disableSound": {
                 "to": "disable_sound",
-                "accept": "see selections.enableSound"
+                "accept": "the same sound names as Discord's; they play once Yapfast can play Discord's sounds"
               }
             }
           }
@@ -9815,15 +9829,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.keyboard-sounds",
       "name": "Keyboard Sounds",
-      "version": "1.0.0",
-      "description": "Plays a small key click as you type in the message box, with a few sounds to choose from and a different one for deleting. A port of Equicord's KeyboardSounds.",
+      "version": "1.1.0",
+      "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when it starts it downloads its click sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/keyboard-sounds",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "cd5e7c616097905520225316b0a0acba8fee56b3bd2618ef030fbcffcd1404d3",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "1384ffff1007513a21e558edd11219a30b4c1cd42b87703b94ca5680f5e05a86",
       "category": "Fun",
       "tags": [
         "sound",
@@ -9843,20 +9857,23 @@
       "permissions": {
         "capabilities": [
           "drafts.read",
-          "audio.play"
+          "audio.play",
+          "network"
         ],
-        "network": []
+        "network": [
+          "raw.githubusercontent.com"
+        ]
       },
       "import": {
         "settings": {
           "Equicord": {
             "soundPack": {
-              "to": "sound",
-              "accept": "the OperaGX and osu! packs aren't shipped (their files aren't the plugin's to carry); three packs of its own"
+              "to": "sound"
             }
           }
         }
       },
+      "changes": "the original's operagx and osu! packs, downloaded from equibored; the made-up clicks are gone",
       "port": {
         "original": [
           {
@@ -9880,11 +9897,12 @@
           "colour": "#e08a3c"
         },
         "differs": [
-          "The original has the OperaGX and osu! sound packs. Those are other people\u2019s recordings, so this port carries three small clicks made for it, which are tiny synthesized sounds, not those packs.",
-          "A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report, so there is one click per report (an added letter) or one delete sound (a shorter text), not one per key. There is no sound for Enter or Space on their own.",
-          "Nothing is played for text you leave in the box without typing."
+          "A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report. So there is one click per report (an added letter) or one Backspace sound (a shorter text), not one per key: no separate sound for Caps Lock, Enter or the arrow keys (the osu! pack's), and none for Space on its own.",
+          "Nothing is played for text you leave in the box without typing. Quiet On Send (on by default) keeps the box being emptied by a send from sounding like a delete.",
+          "Added: Delete Sound, which turns the Backspace sound off so a delete uses the typing click."
         ],
         "notes": [
+          "Downloads its sounds from raw.githubusercontent.com (Equicord's Equibored repository) when it starts, as the original does; the network permission is for that host only. The OperaGX and osu! recordings are not bundled.",
           "This reads what you type in the message box (the drafts permission) to know when to click; it keeps none of it."
         ],
         "status": "ported",
@@ -9892,8 +9910,7 @@
           "settings": {
             "Equicord": {
               "soundPack": {
-                "to": "sound",
-                "accept": "the OperaGX and osu! packs aren't shipped (their files aren't the plugin's to carry); three packs of its own"
+                "to": "sound"
               }
             }
           }
@@ -12949,15 +12966,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.moyai",
       "name": "Moyai",
-      "version": "1.0.0",
-      "description": "Plays a deep boom when a \ud83d\uddff is sent in the conversation you're looking at, or reacted with it, with its volume, a pause between booms if you want one, and whether it plays while Yapfast is in the background. A port of Equicord's Moyai.",
+      "version": "1.1.0",
+      "description": "Plays a \ud83d\uddff sound effect whenever a moyai emoji is sent or reacted in your current channel, with its volume, its quality (Normal or HD), a pause between booms if you want one, and whether it plays while Yapfast is in the background. Heads up: it downloads the sound from GitHub (raw.githubusercontent.com, Equicord's Equibored repository) when it plays, as the original does. A port of Equicord's Moyai.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/moyai",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "44f33f1b465d07e3fffe405289a49b2b5a28e49178587f2f945bd3ffc37d7c2d",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "763115feed1dbd88ecebe03d39959a1fe18d26838470fc7d26d5d0a6f33beadf",
       "category": "Fun",
       "tags": [
         "sounds",
@@ -12979,15 +12996,18 @@
           "messages.read",
           "servers.read",
           "audio.play",
-          "people.read"
+          "people.read",
+          "network"
         ],
-        "network": []
+        "network": [
+          "raw.githubusercontent.com"
+        ]
       },
       "import": {
         "settings": {
           "Equicord": {
             "quality": {
-              "note": "dropped: one sound file ships with the plugin"
+              "to": "quality"
             },
             "volume": {
               "to": "volume",
@@ -12996,6 +13016,7 @@
           }
         }
       },
+      "changes": "the original's recording and its normal or hd quality, one boom per moyai; the made-up boom is gone",
       "port": {
         "original": [
           {
@@ -13019,11 +13040,11 @@
           "colour": "#e08a3c"
         },
         "differs": [
-          "The sound is a new one made for this plugin, not the original's recording.",
           "Not here: the original also plays it when a moyai voice effect is used, which Yapfast doesn't tell plugins about.",
+          "The original plays the sound from Equibored's moyai.mp3, or moyai.wav for HD. So does this, downloaded from raw.githubusercontent.com when it first plays and kept while Yapfast runs. Yapfast plays a plugin's sound up to 512 KB, and the HD recording is 759 KB, so with Quality on HD the normal recording plays instead and the plugin says so once. Yapfast plays an MP3 only in a build with Discord's media stack.",
           "Added: a pause between sounds (off by default), switches for messages, reactions, your own and bots, and a /moyai command that plays the sound.",
-          "The original's switch for playing while the window isn't focused is here, on by default as there. Its quality choice isn't: there is one sound.",
           "Its Volume is a 0 to 100 slider instead of 0 to 1.",
+          "The 300 ms gap between the booms of one message is the original's; each message counts on its own.",
           "Ignore Blocked looks at who sent the message, and for a reaction at who reacted (the original looks at the message's author, which a reaction event doesn't name here).",
           "Volume defaults to 50 like the original's 0.5."
         ],
@@ -13032,7 +13053,7 @@
           "settings": {
             "Equicord": {
               "quality": {
-                "note": "dropped: one sound file ships with the plugin"
+                "to": "quality"
               },
               "volume": {
                 "to": "volume",
@@ -13040,7 +13061,10 @@
               }
             }
           }
-        }
+        },
+        "notes": [
+          "Downloads the sound from raw.githubusercontent.com (Equicord's Equibored repository) when it plays, as the original does; the network permission is for that host only. The recordings are not bundled."
+        ]
       }
     },
     {
@@ -24714,15 +24738,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.wait-for-slot",
       "name": "Wait For Slot",
-      "version": "1.1.0",
-      "description": "Queue for a full voice channel: when someone leaves it and a spot is free, a notice offers you the spot. A port of Equicord's WaitForSlot.",
+      "version": "1.2.0",
+      "description": "Queue for a full voice channel: when someone leaves it and a spot is free, a notice offers you the spot, with a sound. Heads up: it downloads its notification sound from GitHub (raw.githubusercontent.com, Equicord's Equibored repository) when it starts, as the original does. A port of Equicord's WaitForSlot.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/wait-for-slot",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "3546c8a35bbd9524b6475dfd5d4ff72008c3900b66621e053afcd79c13b9ddd9",
+      "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+      "sha256": "d8e971e6def449fcd48920d11856d0f424d750f4cb2a01673e3c8f56d28928e2",
       "category": "Voice",
       "tags": [
         "voice",
@@ -24744,9 +24768,13 @@
         "capabilities": [
           "servers.read",
           "voice.read",
-          "voice.control"
+          "voice.control",
+          "audio.play",
+          "network"
         ],
-        "network": []
+        "network": [
+          "raw.githubusercontent.com"
+        ]
       },
       "import": {
         "names": {
@@ -24756,11 +24784,14 @@
         },
         "settings": {
           "Equicord": {
-            "autoJoin": "auto_join",
+            "autoJoin": {
+              "note": "impossible: Yapfast lets a plugin join a call only on a click, so the notice has a Join button instead"
+            },
             "notificationSound": "notification_sound"
           }
         }
       },
+      "changes": "plays the original's notification sound when a slot opens, with its setting",
       "port": {
         "original": [
           {
@@ -24789,9 +24820,12 @@
           "Checked against Yapfast's own features: Yapfast has no queue for a full voice channel, so the plugin is ported.",
           "The original knows a channel's user limit and whether it is full, shows Join queue only on a full channel you can't move people in, and when a slot opens joins by itself or shows a notice. Here the limit and who is in it come from rooms.get (host-r20): a menu row can't be hidden by a limit, so Join queue is on every voice channel, and on one that isn't full it says so instead of queueing (the Queue for any channel switch queues anyway); the notice comes when someone leaves and a spot is really free. The move-members permission isn't tested.",
           "Yapfast lets a plugin join a call only on a click, so the original's Join the channel immediately setting can't be done: the notice is a toast under the banners with a Join button, and Join asks Yapfast to join. The original also leaves the queue when the channel stops having a limit; here you leave it by choosing the row again, or it ends when the notice shows (Keep waiting after a notice keeps it).",
-          "The original prompts to queue when you try to join a full channel and plays a sound when a slot opens; Yapfast's join can't be intercepted by a plugin and a plugin has no call to play a sound on demand, so neither is ported."
+          "The original prompts to queue when you try to join a full channel; Yapfast's join can't be intercepted by a plugin, so that prompt isn't ported.",
+          "The notification sound is the original's (Equibored's notification.mp3, downloaded when the plugin starts). It plays when the notice would show, whatever the notice setting, as in the original."
         ],
-        "notes": [],
+        "notes": [
+          "Downloads its notification sound from raw.githubusercontent.com (Equicord's Equibored repository) when it starts, as the original does; the network permission is for that host only. Yapfast plays an MP3 only in a build that has Discord's media stack."
+        ],
         "status": "ported",
         "import": {
           "names": {
@@ -24801,7 +24835,9 @@
           },
           "settings": {
             "Equicord": {
-              "autoJoin": "auto_join",
+              "autoJoin": {
+                "note": "impossible: Yapfast lets a plugin join a call only on a click, so the notice has a Join button instead"
+              },
               "notificationSound": "notification_sound"
             }
           }

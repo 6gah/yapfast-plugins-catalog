@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.moyai",
   "name": "Moyai",
-  "version": "1.0.0",
-  "description": "Plays a deep boom when a \ud83d\uddff is sent in the conversation you're looking at, or reacted with it, with its volume, a pause between booms if you want one, and whether it plays while Yapfast is in the background. A port of Equicord's Moyai.",
+  "version": "1.1.0",
+  "description": "Plays a \ud83d\uddff sound effect whenever a moyai emoji is sent or reacted in your current channel, with its volume, its quality (Normal or HD), a pause between booms if you want one, and whether it plays while Yapfast is in the background. Heads up: it downloads the sound from GitHub (raw.githubusercontent.com, Equicord's Equibored repository) when it plays, as the original does. A port of Equicord's Moyai.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/moyai",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "44f33f1b465d07e3fffe405289a49b2b5a28e49178587f2f945bd3ffc37d7c2d",
+  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+  "sha256": "763115feed1dbd88ecebe03d39959a1fe18d26838470fc7d26d5d0a6f33beadf",
   "category": "Fun",
   "tags": [
     "sounds",
@@ -33,15 +33,18 @@
       "messages.read",
       "servers.read",
       "audio.play",
-      "people.read"
+      "people.read",
+      "network"
     ],
-    "network": []
+    "network": [
+      "raw.githubusercontent.com"
+    ]
   },
   "import": {
     "settings": {
       "Equicord": {
         "quality": {
-          "note": "dropped: one sound file ships with the plugin"
+          "to": "quality"
         },
         "volume": {
           "to": "volume",
@@ -49,5 +52,6 @@
         }
       }
     }
-  }
+  },
+  "changes": "the original's recording and its normal or hd quality, one boom per moyai; the made-up boom is gone"
 }

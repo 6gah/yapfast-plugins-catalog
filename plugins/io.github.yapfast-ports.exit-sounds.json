@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.exit-sounds",
   "name": "Exit Sounds",
-  "version": "1.0.0",
-  "description": "Plays a sound on this computer when you leave a voice call: one of its own five or a file you add, picked at random or in turn, with a different sound or silence for the servers and channels you choose. Yapfast already plays one leaving sound, which Settings > Sounds can swap for a file of yours, so this adds only the choice between several, the per-server and per-channel rules and the channel-switch sound. Only you hear it: unlike the original, which plays a soundboard sound into the call as you go, the people in the call hear nothing, because Yapfast doesn't let plugins use the soundboard. A port of Equicord's ExitSounds.",
+  "version": "1.1.0",
+  "description": "Plays a soundboard sound when you disconnect from voice, named by its server and sound ID as in the original, and stays quiet while you are deafened. Heads up: the original plays it into the call so everyone there hears it, which needs a Yapfast call that doesn't exist yet, so the soundboard sound stays silent until it does. Files of your own, several sounds, and per server and channel rules are added on top and play on this computer. A port of Equicord's ExitSounds.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/exit-sounds",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "71c5c1b8a509763f4efdaac54a23ac58bed349e5e16de83ee39d09c7a04f528d",
+  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+  "sha256": "0b7fe7783d8f536f3d8e120b8f8f4e025dcd18b28f42d463434c9e97c7d044cd",
   "category": "Sounds",
   "tags": [
     "voice",
@@ -34,8 +34,18 @@
       "audio.play",
       "files.open",
       "servers.read",
-      "storage"
+      "storage",
+      "voice.control"
     ],
     "network": []
-  }
+  },
+  "import": {
+    "settings": {
+      "Equicord": {
+        "soundGuildId": "sound_guild",
+        "soundId": "sound_id"
+      }
+    }
+  },
+  "changes": "the soundboard sound named by server and id, as the original; the made-up sounds are gone"
 }
