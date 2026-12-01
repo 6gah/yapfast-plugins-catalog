@@ -2,7 +2,7 @@
 """Rebuilds this catalog from the ports repo, and pins it.
 
     tools/repin.py sync --ports PATH --sha SHA [--only a,b]
-    tools/repin.py pin [--rev REV] [--repo URL] [--all]
+    tools/repin.py pin [--rev REV] [--repo URL] [--all] [--changes NAME=TEXT ...]
 
 sync copies each port's built package out of the ports repo at one commit into
 packages/<name>/: the manifest, the module, icon.webp, the pictures and sounds the
@@ -26,6 +26,12 @@ has while packages/<name> holds the same files at that commit as now, and pins a
 package whose files changed (or that is new) to the newest commit that touched its
 folder, so a plugin whose module didn't change doesn't look updatable to people who
 have it installed. --all pins every entry to REV, the old behaviour.
+
+An entry whose rev moved also gets the optional `changes` line the update review
+shows (one line, at most 200 characters): the subjects of the commits that touched
+its package since the rev it had, in lowercase, without the "Name 1.2.3:" lead.
+--changes NAME=TEXT (NAME is the package folder) writes that line by hand instead.
+An entry whose rev stayed keeps the line it had; a package nobody changed has none.
 
 --repo is where the entries say the packages are (default: this catalog's github
 address). A local clone's file:// address works for trying the catalog in an app
@@ -203,18 +209,55 @@ def package_rev(name, rev, old):
     return newest or rev
 
 
+CHANGES_AT_MOST = 200
+BULK_SUBJECT = re.compile(r"^(packages?:|pin\b|verified\.json)", re.I)
+
+
+def changes_line(name, old, at):
+    """One line on what a package changed between two pins, from the subjects of
+    the commits that touched it: "Toast Notifications 1.0.1: friend server
+    notifications start off" says "friend server notifications start off"."""
+    if not old:
+        return ""
+    try:
+        subjects = git("log", "--reverse", "--format=%s", f"{old}..{at}", "--", f"packages/{name}").splitlines()
+    except subprocess.CalledProcessError:
+        return ""
+    parts = []
+    for subject in subjects:
+        if BULK_SUBJECT.match(subject):
+            continue
+        subject = re.sub(r"^[^:]*\d+\.\d+(\.\d+)?\s*:\s*", "", subject)
+        subject = re.sub(r"\s*\((packages|ports[^)]*)\)\s*$", "", subject)
+        subject = subject.replace(" \u2014 ", ", ").replace("\u2014", ", ").strip().rstrip(".").lower()
+        if subject and subject not in parts:
+            parts.append(subject)
+    line = "; ".join(parts)
+    if len(line) > CHANGES_AT_MOST:
+        line = line[: CHANGES_AT_MOST - 1].rstrip() + "\u2026"
+    return line
+
+
 def pin(args):
     dirty = git("status", "--porcelain", "--", "packages").strip()
     if dirty:
         sys.exit("packages/ has uncommitted changes; commit them first so the pin names what the commit holds:\n" + dirty)
     rev = git("rev-parse", args.rev).strip()
     ok = verified()
-    olds = {}
+    olds, said = {}, {}
     for old in (ROOT / "plugins").glob("*.json"):
         try:
-            olds[old.stem] = json.loads(old.read_text()).get("rev", "")
+            written = json.loads(old.read_text())
         except ValueError:
-            pass
+            continue
+        olds[old.stem] = written.get("rev", "")
+        said[old.stem] = written.get("changes", "")
+    by_hand = {}
+    for given in args.changes or []:
+        name, _, text = given.partition("=")
+        if not text.strip() or not (PACKAGES / name).is_dir():
+            sys.exit(f"--changes wants PACKAGE=TEXT with a package that exists, not {given!r}")
+        by_hand[name] = " ".join(text.split())[:CHANGES_AT_MOST]
     for stale in (ROOT / "plugins").glob("*.json"):
         stale.unlink()
     for stale in (ROOT / "icons").glob("*.webp"):
@@ -229,6 +272,11 @@ def pin(args):
         at = rev if args.all else package_rev(folder.name, rev, old)
         moved += at != old
         listed, port = entry(folder, at, args.repo, folder.name in ok)
+        line = by_hand.get(folder.name) or (
+            said.get(manifest_id, "") if at == old else changes_line(folder.name, old, at)
+        )
+        if line:
+            listed["changes"] = line
         ids.append(listed["id"])
         (ROOT / "plugins" / f"{listed['id']}.json").write_text(json.dumps(listed, indent=2) + "\n")
         shutil.copy2(folder / "icon.webp", ROOT / "icons" / f"{listed['id']}.webp")
@@ -257,6 +305,7 @@ def main():
     b = sub.add_parser("pin")
     b.add_argument("--rev", default="HEAD")
     b.add_argument("--repo", default=REPO)
+    b.add_argument("--changes", action="append", metavar="NAME=TEXT", help="the changes line of one package, by hand")
     b.add_argument("--all", action="store_true", help="pin every entry to REV")
     b.set_defaults(run=pin)
     args = parser.parse_args()

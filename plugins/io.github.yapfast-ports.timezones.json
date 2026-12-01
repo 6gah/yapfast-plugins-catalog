@@ -45,5 +45,6 @@
         "databaseUrl": "database_url"
       }
     }
-  }
+  },
+  "changes": "friend picker fix"
 }

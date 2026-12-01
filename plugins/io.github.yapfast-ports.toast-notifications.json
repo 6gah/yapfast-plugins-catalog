@@ -57,5 +57,6 @@
         }
       }
     }
-  }
+  },
+  "changes": "friend server notifications start off by default"
 }

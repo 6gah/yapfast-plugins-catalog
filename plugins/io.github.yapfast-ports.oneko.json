@@ -64,5 +64,6 @@
       "storage"
     ],
     "network": []
-  }
+  },
+  "changes": "credits the sprites' artists in the description and readme"
 }

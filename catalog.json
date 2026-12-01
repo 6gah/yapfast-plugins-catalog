@@ -10715,6 +10715,7 @@
           }
         }
       },
+      "changes": "double-click reply fix",
       "port": {
         "original": [
           {
@@ -12787,6 +12788,7 @@
           }
         }
       },
+      "changes": "menu-tagged people get their own key, picked is now tagged",
       "port": {
         "original": [
           {
@@ -13854,6 +13856,7 @@
         ],
         "network": []
       },
+      "changes": "credits the sprites' artists in the description and readme",
       "port": {
         "original": [
           {
@@ -21575,6 +21578,7 @@
           }
         }
       },
+      "changes": "friend picker fix",
       "port": {
         "original": [
           {
@@ -21679,6 +21683,7 @@
           }
         }
       },
+      "changes": "friend server notifications start off by default",
       "port": {
         "original": [
           {
