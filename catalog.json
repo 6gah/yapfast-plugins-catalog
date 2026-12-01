@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "ddd16f6de4e9763aeba7221e50dc55bf1033b993",
+  "ports_sha": "a9140c83fb5a802d38c8e12016ad7700052b4774",
   "plugins": [
     {
       "kind": "plugin",
@@ -11309,15 +11309,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.message-logger",
       "name": "Message Logger",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-logger",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "080745f4971291d6bbb88768d580a72d17d280c511cf19c34cc07a31da3f31b2",
+      "rev": "ceda75a83048620f2082fcf1c3633e22a4452c09",
+      "sha256": "d19fb0c424c6300e06f18c5cd4ad478d3b2a2d7dd299737f24a1e859fa2b0bbf",
       "category": "Chat",
       "tags": [
         "messages",
@@ -11522,6 +11522,7 @@
           }
         }
       },
+      "changes": "a link's preview arriving is no longer logged or marked as an edit",
       "port": {
         "original": [
           {
@@ -11757,15 +11758,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.message-logger-enhanced",
       "name": "Message Logger Enhanced",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Keeps deleted messages on screen and remembers edits, with ghost-ping detection, a whitelist and blacklist of servers, channels and people, saved pictures, edit diffs and a log window with search filters (user:, channel:, has:, before:). Export and import read Equicord's own log file. A port of Equicord's MessageLoggerEnhanced with the MessageLogger it builds on. Message Logger does much of the same: running both logs every message twice, so use one.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-logger-enhanced",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "7673c327be7f31e1426288e9092529e5e7c13f84f286e3d1d063defefac22bc6",
+      "rev": "ceda75a83048620f2082fcf1c3633e22a4452c09",
+      "sha256": "45d55225e2d317ef0cf5f7627fb34b590aa540f23fea03c9ff1bafd683844737",
       "category": "Chat",
       "tags": [
         "messages",
@@ -11848,6 +11849,7 @@
           }
         }
       },
+      "changes": "a link's preview arriving is no longer logged or marked as an edit",
       "port": {
         "original": [
           {
