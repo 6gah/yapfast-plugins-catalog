@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.message-click-actions",
   "name": "Message Click Actions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Click and double-click a message, with the keys you choose held, to reply, edit, react, pin, delete, quote or copy its text, raw text, link or IDs. Double-click edits your message and replies to others' by default; every other click needs keys held. Yapfast's own message keys (R, E, Delete, C, F, P, Up to edit your last) already cover the keyboard half of MessageUtilities, so this adds only the clicks. A port of Vencord's and Equicord's MessageClickActions and BetterDiscord's MessageUtilities.",
   "authors": [
     "6gah"
@@ -32,7 +32,7 @@
       "key": "double_click_action",
       "type": "select",
       "label": "On double-click (your messages)",
-      "description": "Vencord and Equicord: double-click edits your own message. Reveal All Spoilers' 'double' switch uses the same double-click.",
+      "description": "Vencord and Equicord: double-click edits your own message. Reveal All Spoilers' 'double' switch uses the same double-click. Copy raw text keeps mentions as <@id>.",
       "default": "edit",
       "options": [
         {
@@ -69,7 +69,7 @@
         },
         {
           "value": "copy_raw",
-          "label": "Copy raw text (mentions as <@id>)"
+          "label": "Copy raw text"
         },
         {
           "value": "copy_link",
@@ -130,7 +130,7 @@
         },
         {
           "value": "copy_raw",
-          "label": "Copy raw text (mentions as <@id>)"
+          "label": "Copy raw text"
         },
         {
           "value": "copy_link",
@@ -232,7 +232,7 @@
         },
         {
           "value": "copy_raw",
-          "label": "Copy raw text (mentions as <@id>)"
+          "label": "Copy raw text"
         },
         {
           "value": "copy_link",
@@ -334,7 +334,7 @@
         },
         {
           "value": "copy_raw",
-          "label": "Copy raw text (mentions as <@id>)"
+          "label": "Copy raw text"
         },
         {
           "value": "copy_link",
@@ -527,7 +527,7 @@
             },
             {
               "value": "copy_raw",
-              "label": "Copy raw text (mentions as <@id>)"
+              "label": "Copy raw text"
             },
             {
               "value": "copy_link",

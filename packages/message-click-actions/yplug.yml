@@ -1,8 +1,15 @@
 # Message Click Actions (room #general): a REAL click on a message (the timeline's own click, a gesture) does what the
-# settings map it to. Plain single clicks are mapped here because the sandbox has no double-click or held keys; the
-# harness tests cover those. A plain click with a double-click rule on the same keys waits, then acts.
+# settings map it to. The first steps are what a person does on a fresh install, nothing set: a real double click
+# (two presses and releases on the message's own text, which takes the press for a selection) replies to another's
+# message. (Editing your own is the same click on your message, which the fixture keeps above the fold, so the
+# harness tests cover which rule picks it.) Held keys are not in the sandbox, so the single clicks below are mapped to plain
+# clicks; the harness tests cover the keys. A plain click with a double-click rule on the same keys waits, then acts.
 room: general
 steps:
+  - doubleclick: "THE 1V4????"
+  - assert: {no_fault: true, ui_contains: "Replying to Marcus"}
+  - send: "this goes as the reply the double click started"
+  - assert: {no_fault: true, ui_not_contains: "Replying to"}
   # nothing is mapped to a plain click by default
   - click: "THE 1V4????"
   - wait: 700
