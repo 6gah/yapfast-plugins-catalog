@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.hop-on",
   "name": "Hop On",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "When someone says something that matches your pattern in the conversation you have open, a toast offers a link to open, a game launcher by default. Yapfast only opens an address on a click, so the plugin offers it instead of opening it by itself. Heads up: it can open any address or app you name below. A port of Equicord's HopOn.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/hop-on",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "c2fbb356e8be3c2a36932d9f67fb3f590c12baeb0ae62bb0e779c7a5dfe9a1e7",
+  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "sha256": "b7b06e86ccb0db3b9096c8c8818f53d02158b80568f6073f4808f44def4007ff",
   "category": "Utility",
   "tags": [
     "notifications",
@@ -32,8 +32,10 @@
     "capabilities": [
       "messages.read",
       "open.app",
+      "people.read",
       "servers.read"
     ],
     "network": []
-  }
+  },
+  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
 }

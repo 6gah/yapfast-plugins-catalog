@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.whitelisted-emojis",
   "name": "Whitelisted Emojis",
-  "version": "1.0.0",
-  "description": "Adds the ability to disable all message emojis except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Hidden custom emoji can leave their :name: behind. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
+  "version": "1.0.1",
+  "description": "Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/whitelisted-emojis",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "be94a29ea51c5711e41b1cf2ee19f3ca5af799b8de6c83f0764600e238ddb25c",
+  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "sha256": "22ebb99a296da9e469f89009f394cd35d9bb13428fa009b30f4e5b39b610af73",
   "category": "Chat",
   "tags": [
     "emoji",
@@ -34,8 +34,10 @@
       "storage",
       "servers.read",
       "files.save",
-      "files.open"
+      "files.open",
+      "ui.modify"
     ],
     "network": []
-  }
+  },
+  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
 }

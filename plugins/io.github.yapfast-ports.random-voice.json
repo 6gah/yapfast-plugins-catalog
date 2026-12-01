@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.random-voice",
   "name": "Random Voice",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Adds a button near mute that joins a random voice channel with people in it, and a keybind. A port of Equicord's RandomVoice.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/random-voice",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "5635b93b4283105ee9f2844caa7902b2d027c3b70a39403c9a2cfb1fc22e2cb5",
+  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "sha256": "992a1d0a89ea69e15d6d2433cd768b49a0e53fced0ff531294d921119e9f0c95",
   "category": "Voice",
   "tags": [
     "voice",
@@ -72,5 +72,6 @@
         "avoidStates": "avoid_states"
       }
     }
-  }
+  },
+  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
 }

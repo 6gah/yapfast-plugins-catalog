@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "81ff2ca0fc61fbdeee3bfd0381e217f6324cd6e4",
+  "ports_sha": "76bc345920b3b8e79aee8bf5745d8e65d824502c",
   "plugins": [
     {
       "kind": "plugin",
@@ -906,15 +906,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.better-activities",
       "name": "Better Activities",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "What people are doing as a bare green icon beside their name in the member list (a gamepad for playing, music for Spotify, a globe for streaming, an eye for watching\u2026), each kind on or off (playing and listening start off, since Yapfast already draws those), people and activities left out by pick. Yapfast already shows each member's activity icon and name under their name, and every activity on their profile, so this adds only the per-kind mark and the filters. A port of Equicord's BetterActivities and BetterDiscord's ActivityIcons.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/better-activities",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "ad15c218df966c5009dfa82578f5b5724585bb8b6692db7f922600614d64db0a",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "a6c9a84cc8a74acef670ff008e0513b5baf2d387886563280d8df0035973be82",
       "category": "Social",
       "tags": [
         "activity",
@@ -989,6 +989,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -1028,7 +1029,7 @@
           "The member list's mark is a bare green Yapfast icon for the kind of activity (a gamepad, music, headphones, a globe for streaming, an eye for watching, a crown, a speech bubble) rather than the game's or app's own picture: a member list badge is a few characters, and those pictures are on Discord's servers, which a plugin can't show. It sits beside the name, next to Yapfast's own name and '+N' under it, and tells apart Spotify, other listening, streaming, watching, competing and hanging out, which Yapfast's three icons don't.",
           "The member list tells plugins one line per person, their custom status or else what they're doing, so a person with a custom status shows no mark and only their first activity is marked there.",
           "The icon size and removing Yapfast's own activity line aren't offered: the list's badge text and Yapfast's line aren't a plugin's to change. ActivityIcons' Rich Presence Icons and Platform Icons aren't either: the member list tells a plugin only the activity's line, not its pictures or platform. Equicord's Hide Tooltip has no counterpart (it hides Discord's activity lists in places Yapfast doesn't draw).",
-          "Normal, Spotify and other-listening icons start off, because Yapfast already draws its own green icon for those kinds in the line under the name and a second one beside the name would repeat it; streaming, watching, competing and hanging out start on, as Yapfast's three icons don't tell them apart.",
+          "Yapfast already draws its own green icon for playing, Spotify and other listening in the line under the name, so with these icons on (as in the original) a person shows two marks for them; the per-kind switches turn the beside-the-name one off.",
           "Added: each kind of activity (playing, Spotify, other listening, streaming, watching, competing, hanging out) on or off as ActivityIcons offers, the activity's name beside its mark, bots left out, people left out (picked from friends and the member list, or from their menu) and activities left out (picked from those seen).",
           "Removed from the first port: the profile section (carousel or list, pictures, Render GIFs) and the 'All activities' menu dialog, which drew a second copy of what Yapfast's profile already shows."
         ],
@@ -1610,15 +1611,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.better-sessions",
       "name": "Better Sessions",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Your signed-in devices with their exact last-used time, your own name for each, a NEW mark on ones you haven't seen, and a notification when a new device signs in to your account, checked at start and, if you want, every few minutes. A port of Vencord's and Equicord's BetterSessions. It only reads the list; it never signs a device out.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/better-sessions",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "15246e2fd3c809e1272f5c76f0a14940eb0d6d5ec45c7bdc37ac5f3f2450db39",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "41a092a212e2ac5ba4be9b9052c28730b1ea3d8e31d65a313084360372297308",
       "category": "Notifications",
       "tags": [
         "sessions",
@@ -1650,6 +1651,7 @@
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -1688,7 +1690,7 @@
           "needs-host-API: account.sessions `current`: the answer has no flag for the device you are using, so it isn't marked. needs-host-API: account.sessions `client_info` extras: only id_hash, last_used, os, platform and location come back, so no logo-level platform detail beyond those names.",
           "The NEW mark clears the next time the list is opened after it was shown (the original clears it when Settings closes, which Yapfast doesn't tell a plugin).",
           "The original's notification is permanent and opens Settings > Devices; ours is a desktop notification and/or a toast that opens the device list when clicked.",
-          "The original tells you about every current device the first time it runs; here the first look only learns them unless Tell me about every device the first time is on.",
+          "The original tells you about every current device the first time it runs, and so does this port; Tell me about every device the first time turns that off, so the first look only learns them.",
           "Added: notification words with $os/$platform/$location/$name, desktop notification, toast or both, a check at start that can be switched off, the exact time written as how long ago, exact, or both on hover, 12-hour or 24-hour clock, location and icons on or off, a template for unnamed devices, the mark after your names, forgetting signed-out devices, the least seconds between looks, a /sessions command, a Refresh button and one summary when more than three new devices appear at once.",
           "Polling is gentle: one request at start, then only the optional background check (default off, every 20 minutes; 3 requests an hour), a refresh at most every 10 seconds, and opening the list reuses a look newer than the gap (60 seconds by default). Renaming is kept in this plugin only; it never changes anything on Discord, and it cannot sign a device out."
         ],
@@ -2463,15 +2465,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.channel-badges",
       "name": "Channel Badges",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Adds badges to channels in the channel list based on their type: Text, Voice, Category, News, Stage, Forum, Media, threads, plus Locked, NSFW and Rules. Choose which show, what they say and their colours. A port of Equicord's ChannelBadges.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/channel-badges",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "717202343eb0b3bc8dc9d075c2fd2bb02d6a6670c118a2d32b1a202c30108263",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "11cc80e2b61ade677dc53b468f85d3d11a3582c1e55fd9ccf20a5c381902bceb",
       "category": "Servers",
       "tags": [
         "channels",
@@ -2553,6 +2555,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -2581,7 +2584,7 @@
           "Yapfast sends a plugin a channel's kind (rooms.list `kind`: text, voice, stage, announcement, forum, media, rules, thread, category, host-r20), whether it is NSFW or locked, a server's rules channel (servers.details) and who is in a voice channel, so the Text, Voice, Stage, News, Forum, Media, the thread, NSFW, Rules and Locked badges show as the original's do. Discord's Directory and private threads aren't told apart (a thread is marked as a public thread; no directory channel is listed), so those two badges are kept in settings and show nowhere. Archived threads are never listed, so the original's Archived badge has nothing to go on.",
           "Yapfast's channel list already shows an icon for a channel's kind (text, voice, announcements, rules, NSFW, locked); these badges add the words and the colour, as the original's do.",
           "Category rows take no badges (needs-host-API: ui.mark_row badges on a category's id; it takes a name only), so the Category badge is kept in settings and shows nowhere yet. A thread's row is marked like a channel's only if Yapfast lists the thread in rooms.list, which was not checked.",
-          "The original draws solid pills in fixed colours at the row's end (white words, 12 px bold, radius 20 px); here a badge is Yapfast's own channel badge in the theme's colour for its kind (accent, success, warning, danger, muted), which follows the theme; a colour setting per badge gives it a hex colour of your own, and Badges look like (solid, tinted, plain) is new. The original's fixed colours are not copied.",
+          "The original draws solid pills in fixed colours at the row's end (white words, 12 px bold, radius 20 px); here a badge is Yapfast's own channel badge. Its colour setting starts at the original's colour for that kind (a hex you can change), and 'Follow the theme's colours' (or an empty colour) takes the theme's colour for its kind instead (accent, success, warning, danger, muted). Badges look like (solid, tinted, plain) is new.",
           "Only the open server's channels are marked, and again when another server opens (Yapfast keeps at most 4096 marks), so there is no cost for the servers you are not in. Yapfast draws at most three badges on a row from one plugin, so a locked NSFW rules channel loses its last badge unless Show only one badge per channel is on.",
           "Hover words: the row's tooltip names each badge, using the original's titles for Locked, NSFW and Rules; a type badge says what its label says. A switch turns the tooltip off (the original always has it).",
           "The original's settings are all kept: a show switch, a label and a colour for each of the 15 badges, and Show only one badge per channel. Its restartNeeded is gone, since they apply as soon as they change."
@@ -4728,15 +4731,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.disable-cameras",
       "name": "Disable Cameras",
-      "version": "1.0.0",
-      "description": "Keeps your own camera off in calls: turns it off whenever it comes on, or only when you join a call. Yapfast's own Voice & Video settings can start a call with the microphone on but have nothing for the camera. It can also hide other people's cameras, which is off to start with. A port of Equicord's DisableCameras.",
+      "version": "1.0.1",
+      "description": "Hides other people's cameras in your calls, as if they had them off. It can also keep your own camera off: turn it off whenever it comes on, or only when you join a call. A port of Equicord's DisableCameras.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/disable-cameras",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "f3b6e34488b8b68040ceae28a20b738f62159871742643d0eebf8f62385616cd",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "d1a78f858b83ddb37ba7da19e5b5524fb8206efc861cdad2fbda84b7b3e174be",
       "category": "Voice",
       "tags": [
         "voice",
@@ -4769,6 +4772,7 @@
         },
         "settings": {}
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -4793,12 +4797,9 @@
           "colour": "#2fa66a"
         },
         "differs": [
-          "The original patches Discord's voice state so the camera flag is always false. Yapfast has no flag to patch, so the port watches the call (voice_state) and turns your camera off with voice.set_camera whenever it comes on. The camera can flicker on for a moment before the host turns it off.",
-          "Built in already (checked: Settings > Voice & Video in crates/yapfast-iced/src/settings/voice.rs, docs/voice.md, the call dock): the page can turn the microphone on when you join a call (line 470) and has a camera test, but nothing for the camera in a call, so this port adds that part only.",
-          "Added: a mode. Always keeps the camera off for the whole call, as the original does; Only when joining turns it off only within a number of seconds after you join (a video call's own camera), so you can turn it on afterwards.",
-          "The original also hides other people's cameras: it rewrites the raw self_video field of every voice state Discord sends (its patch matches self_video||!1 in Discord's voice-state handling, not a setting for your own camera), so the client treats everyone's camera as off. 'Hide other people's cameras too' does that with voice.hide_video and is off to start with.",
-          "When it switches your camera off it says so once per call (a toast), so a camera that goes off a second after Turn on camera does not look broken. Started in the middle of a call, Only when joining does not treat that moment as a join, so a camera already on is left alone.",
-          "Uses voice.set_camera (voice.control), which turns the camera off in the call you are in. It costs one request each time a state shows the camera on, at most one a second, and nothing otherwise."
+          "The original patches the raw voice-state records Discord sends (`/\\i\\.self_video\\|\\|!1/g` becomes `false`, in the module that holds `.identifyStartTime))`), so every person's camera counts as off on your screen. Yapfast has no voice-state record to patch; 'Hide other people's cameras' does the same with voice.hide_video and is on to start with. The original does not touch your own camera.",
+          "Added, off to start with: 'Keep my own camera off' turns your own camera off whenever it comes on, or only within a number of seconds after you join (voice.set_camera). It watches the call (voice_state), so the camera can flicker on for a moment before the host turns it off.",
+          "Checked against Yapfast's own features (Settings > Voice & Video, docs/voice.md, the call dock): nothing hides other people's cameras, so the whole plugin is ported."
         ],
         "notes": [],
         "status": "ported",
@@ -6113,15 +6114,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.file-upload",
       "name": "File Upload",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Sends files you attach to a host of your choosing instead of Discord, and puts the link in your message: Zipline, E-Z Host, Nest, Catbox, Litterbox (files that expire), 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader, WebDAV (Nextcloud, ownCloud) or your own server. Only files over a size you set, or every file. A port of Equicord's FileUpload.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/file-upload",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "d1d0b8eb2bce90a1452a57a52f1ccc1398cc53ce863d83fa540868ac54ee009a",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "1b97d46dc33c67dbbadf1daf2582304a5403b59fc21196167a3c1fe30d3df474",
       "category": "Utility",
       "tags": [
         "uploads",
@@ -6223,6 +6224,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -6250,7 +6252,7 @@
           "Zipline, E-Z Host, Nest, Catbox (with your userhash), Litterbox, 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader (multipart, binary or JSON body; its URL and ErrorMessage templates), WebDAV (Nextcloud and ownCloud share links, or the plain file) and any other server you give, with a dotted path into its JSON answer.",
           "Not Encrypting.host (it needs a random password, and a plugin has no random source) and not S3-compatible storage (it needs request signing the plugin doesn't do).",
           "filebin bin names are a hash of the time and the file, not random: someone who guesses both could find the bin.",
-          "Catbox stays the default host (Equicord's is Zipline, which needs a server of your own first). Auto Copy URL is off and Insert URL into Chat Input is on by default, so the port behaves as it did; Equicord's defaults are the other way round.",
+          "Zipline is the default host, as in Equicord, and it needs a server of your own first: until you set its address nothing uploads (pick another host to start at once). Auto Copy URL is on and Insert URL into Chat Input off, as in Equicord.",
           "No fallback hosts, no APNG to GIF, no CORS proxy, no upload timeout and no way to tell picked, pasted or dropped files apart (Bypass Discord Upload Button, Auto Upload Pasted Files): the plugin system's upload hook and http.fetch don't carry them. The Discord limit is the size you set (10 MB by default), not detected.",
           "The embed proxy is discord.nfp.is only. ShareX configs are pasted (Validate checks one), not imported from a file.",
           "Your own server's, Zipline's, WebDAV's and ShareX's hosts are allowed in a dialog the first time, since the manifest can't list them."
@@ -7386,15 +7388,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.gif-provider-switcher",
       "name": "GIF Provider Switcher",
-      "version": "1.0.0",
-      "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and puts the GIF's link in your message or sends it. It needs your own free API key for the provider you choose. Heads up: what you search for is sent to Tenor or Giphy, with your key. A port of Vencord's GifProviderSwitcher.",
+      "version": "1.0.1",
+      "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and sends the GIF you pick. It uses the original's own access to both, so it needs no key. Heads up: what you search for is sent to Tenor or Giphy. A port of Vencord's GifProviderSwitcher.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/gif-provider-switcher",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "ca3716b16a978a16b8c2292a52d9bfeced48febed3afa559e9e7ded4c4ee05c8",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "a22f46f07bf8a68f6348227e4dcb3a05a704e297ce3a02eea8f79b883fcd56e0",
       "category": "Chat",
       "tags": [
         "gifs",
@@ -7428,9 +7430,10 @@
           "media2.giphy.com",
           "media3.giphy.com",
           "media4.giphy.com",
-          "tenor.googleapis.com",
           "media.tenor.com",
-          "c.tenor.com"
+          "c.tenor.com",
+          "api.tenor.com",
+          "media1.tenor.com"
         ]
       },
       "import": {
@@ -7440,6 +7443,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -7464,10 +7468,9 @@
         },
         "differs": [
           "A plugin can't change the provider behind Yapfast's own GIF picker, so this is a GIFs tab of the picker of its own.",
-          "It needs your own API key for Tenor (v2) or Giphy, entered in settings; the original uses its own access.",
-          "Picking a GIF puts its link in your message, or sends it, as you choose; the original sends it at once.",
-          "Previews are small pictures from the provider's hosts, which the manifest lists.",
-          "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
+          "It asks Tenor's v1 API and Giphy's API with the original's own keys (Vencord's tenor.ts and giphy.ts), and Tenor's registershare when a GIF is picked, as the original does. Previews are small pictures from the providers' hosts, which the manifest lists.",
+          "A picked GIF is sent at once, as in Discord's picker; 'Add to my message' is a choice (Shift and a pick does it there). Content rating is an extra and starts at Any: the original asks for no rating.",
+          "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select (needs-host-API: a change event on the tab's field). It does not show Tenor's or Giphy's category tiles or search suggestions. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
         ],
         "notes": [
           "Your searches and your key go to the provider you choose."
@@ -8047,15 +8050,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.hop-on",
       "name": "Hop On",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "When someone says something that matches your pattern in the conversation you have open, a toast offers a link to open, a game launcher by default. Yapfast only opens an address on a click, so the plugin offers it instead of opening it by itself. Heads up: it can open any address or app you name below. A port of Equicord's HopOn.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/hop-on",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "c2fbb356e8be3c2a36932d9f67fb3f590c12baeb0ae62bb0e779c7a5dfe9a1e7",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "b7b06e86ccb0db3b9096c8c8818f53d02158b80568f6073f4808f44def4007ff",
       "category": "Utility",
       "tags": [
         "notifications",
@@ -8076,10 +8079,12 @@
         "capabilities": [
           "messages.read",
           "open.app",
+          "people.read",
           "servers.read"
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -8103,6 +8108,7 @@
         },
         "differs": [
           "The original opens the address on its own. Yapfast hands an address to the system only after a click, so a toast (who said it, what the button opens) offers an Open button instead.",
+          "Blocked people are skipped as in the original (people.blocked, read when the plugin starts and again when a message matches).",
           "The address must use a scheme the manifest lists (https, http and a few game launchers), since an app can only be opened through listed schemes.",
           "Added: an option to trigger on your own messages too."
         ],
@@ -9985,15 +9991,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.last-message-date",
       "name": "Last Message Date",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Shows when someone last wrote in this server or DM, on their profile: the date of their last message (a press opens it), the channel it was in and a snippet if you like. It asks Discord's search once when you open a full profile and keeps the answer, because Discord limits searches. A port of BetterDiscord's LastMessageDate.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/last-message-date",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "540edb3aaf0c5b7155d9f9f59b7bc85ef21fa4150bc175c60d872bcf6cf7534f",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "a22888f25566fd92b2328566bfc25fa209c542b6cb43e19ed87106af347bd450",
       "category": "Profiles",
       "tags": [
         "profiles",
@@ -10021,6 +10027,7 @@
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -10045,7 +10052,7 @@
         },
         "differs": [
           "The date defaults to Mar 13, 2024, the style of Yapfast's own Member Since line on the same profile; the other styles are a choice.",
-          "The original adds its section to the user popout and the profile modal and searches Discord as soon as either opens. Discord limits how often an account may search, so here the full profile (and the profile beside a DM) searches once when it opens, the small card waits for a Look up press unless you set it to automatic, lookups are asked one at a time, and each is kept (5 minutes, 30 minutes, 2 hours or until Yapfast closes) so opening the profile again asks nothing.",
+          "The original adds its section to the user popout and the profile modal and searches Discord as soon as either opens. Discord limits how often an account may search, so here the full profile (and the profile beside a DM) searches once when it opens, the small card searches when it opens too (a Look up press is a choice), lookups are asked one at a time, and each is kept (5 minutes, 30 minutes, 2 hours or until Yapfast closes) so opening the profile again asks nothing.",
           "The original asks the search for the newest message by the person in the server or in the DM; this does the same through Yapfast's message search (`from:` the person, newest first). In a DM it searches the open conversation; a profile opened with no server and no open DM draws nothing.",
           "needs-host-API: messages.search include_nsfw. The original asks Discord to include age-restricted channels; Yapfast's search call can't, so a person whose last message is in an age-restricted channel may show an older date or ---.",
           "The original's section is Discord's own look with a keypad icon; this one is drawn in Yapfast's own profile section style, with a calendar icon, the date as a link that shows the message (as the original's press does) and the channel name (#channel, or Direct Messages) in its tooltip, as the original's icon tooltip does.",
@@ -12136,15 +12143,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.message-translate",
       "name": "Message Translate",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-translate",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "c44a57b9f2511894ad5d4d0502e42f2c3ccef3964f877c2615f7ff8c7e79f30a",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "41880a1f62e65a0304e8dc54d7a69eb83c355722b992e77d8d8496d20710369f",
       "category": "Chat",
       "tags": [
         "language",
@@ -12208,6 +12215,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -12251,7 +12259,7 @@
           "needs-host-API: decoration.replace_text. Equicord swaps the message's own words for the translation. Yapfast cannot change a message's words, so the translation is drawn under the message, the original stays where it is, and its three \"show original\" choices become two: the translation, or the translation and then the original.",
           "The translation line is Yapfast's translate icon and a muted line, with a small \"translated from French\" line under it (the Show indicator setting). It is not Discord's italic \"(translated)\" tag.",
           "Equicord translates every message Discord draws. Here a message is translated once its row is drawn, so scrolling back through history translates what you scroll past, one request at a time.",
-          "Automatic translation is on by default, as in Equicord, with a warning on the page that every message you read is sent to the service you pick (switch it off to translate only from the menu). Direct messages and group chats are off by default, as in BetterDiscord's AutoTranslate.",
+          "Automatic translation is on by default, as in Equicord, with a warning on the page that every message you read is sent to the service you pick (switch it off to translate only from the menu). Direct messages and group chats are translated too, as in Equicord; a switch leaves them out (BetterDiscord's AutoTranslate does).",
           "Added, as BetterDiscord's AutoTranslate and DeepTranslate do: a language filter that can skip or only translate its list; skipping messages not worth translating (links, emoji, slang, repeated letters); links, mentions and code kept out of the request; a pause of a minute when the service says to slow down; a gap between requests to the keyless DeepL service; a limit of requests a minute; and picking people (and, from a channel's menu, places) whose messages are or are not translated.",
           "Equicord's three typed id lists (servers, channels, users) are pickers: servers and channels by name and icon, people by name and avatar, each as an everywhere-except or only-these list. They are also on the menus of a channel and a person.",
           "The languages to skip are a list you add to from a searchable dropdown, not typed codes. The language to translate into is a searchable dropdown; Yapfast shows 64 languages at once, so search to narrow them.",
@@ -15130,15 +15138,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.platform-indicators",
       "name": "Platform Indicators",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Shows where someone is signed in, with a small badge for each of Desktop, Mobile, Web and Console, in the member list, beside the name on their messages and on the friends page. Coloured by their status there. A port of Vencord's and Equicord's PlatformIndicators and BetterDiscord's PlatformIndicators.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/platform-indicators",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "b4c20e2ffc66d5a6c1f3c79a1fc0d053f378a20c728b0bd7ac03df9a87cfd4b8",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "c52fc2dae6545b63c16bd02d6e367b92783766c744b8653f6fcbbdf823ab24aa",
       "category": "Appearance",
       "tags": [
         "appearance",
@@ -15204,6 +15212,7 @@
           ]
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -15256,7 +15265,7 @@
         },
         "differs": [
           "PARTLY BUILT IN: Yapfast already puts a phone marker on the status dot of someone who is online only on a phone. This adds what it lacks: a badge for Desktop, Mobile, Web and Console, in the member list, on the author line and on the friends page, with a switch for each.",
-          "Yapfast has no desktop, phone or monitor icon, so a badge is words (Desktop, Mobile) with the globe for Web and the gamepad for Console where the badge style says icons. Colour follows the status as the original's icons do (online green, idle yellow); do not disturb uses the accent, because red is Yapfast's own for plugins. The badges are Yapfast's own badge faces (Tinted, Solid or Plain), not Discord's SVG icons.",
+          "Yapfast has no desktop, phone or monitor icon, so a badge is words (Desktop, Mobile) with the globe for Web and the gamepad for Console where the badge style says icons. Colour follows the status as the original's icons do (online green, idle yellow, do not disturb in Discord's red #f23f43, a colour setting you can change; 'Follow the theme for do not disturb' takes the theme's accent instead). The badges are Yapfast's own badge faces (Tinted, Solid or Plain), not Discord's SVG icons.",
           "The member list takes one badge per person from a plugin, so everything someone is on is one badge (PC Mob for desktop and mobile, in the best status they have there); the author line takes one badge per platform, up to three. VR and the original's console icon choices (Equicord, Suncord, Vencord) are not there: Discord only says desktop, mobile, web or embedded.",
           "Not drawn: Discord's DM list, the profile card's name row, avatars (BetterDiscord's Show on Avatars, in Discord Badges, Favorites) and the per-surface icon table; a DM row has no person Yapfast tells plugins about, and a plugin cannot draw on avatars or the profile name row. A friend's platforms are on the friends page instead.",
           "Where someone is signed in comes from the presences Discord already sent Yapfast, so the badge appears a moment after the row; someone offline, or whose presence hasn't arrived, shows nothing. A presence change asks again at most once every 5 seconds per person; a person's answer is trusted for 2 minutes, since a change of client alone sends no event. At most 2000 people are remembered. Your own sessions are not read from the account's session list, so you show only if Discord sends your presence back."
@@ -15590,15 +15599,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.quick-reply",
       "name": "Quick Reply",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Step through the open conversation's messages with keys to reply to them or edit your own, one keypress at a time, without the mouse. Bind the four keys in Settings > Keybinds. A port of Vencord's and Equicord's QuickReply.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/quick-reply",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "6a3e9a2b6b7478cc1b24251a7dc8b0f420ea0abdf5edf591a161d3827771c0c2",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "589f9bbc00b57601eba34d117f9cbd27c71e5c35301cf2090fc4fb7071df2dfb",
       "category": "Chat",
       "tags": [
         "shortcuts",
@@ -15645,6 +15654,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -15686,7 +15696,7 @@
           "Vencord's Ping reply by default (follow NoReplyMention / enabled / disabled) is not offered: discord.start_reply takes no mention choice (needs-host-API: discord.start_reply.mention).",
           "Going past the newest or oldest message clears the reply in Vencord; Yapfast can't clear a reply or end an edit (needs-host-API: discord.cancel_reply, discord.cancel_edit), so the choice is stay or wrap round.",
           "The plugin can't see a reply or edit you started with the mouse (needs-host-API: a reply_started / edit_started event), so stepping continues from its own last step in the room, and starts at the newest after you send or change room.",
-          "Vencord scrolls to the message only when it is off screen; Yapfast has no way to tell, so Scroll to the message scrolls every time (needs-host-API: timeline.visible), and is off by default.",
+          "Vencord scrolls to the message only when it is off screen; Yapfast has no way to tell, so Scroll to the message scrolls every time (needs-host-API: timeline.visible). It is on by default, as Vencord always scrolls.",
           "Messages of types a reply can't target (system messages) and channels you can't send in aren't filtered out: Yapfast's messages carry no type and there is no channel permission read; the host refuses the reply quietly.",
           "Added: skip bots, whether to reply to your own messages, wrap round at the ends. Skipping blocked people uses people.blocked; Discord's ignored list isn't readable (needs-host-API: people.ignored)."
         ],
@@ -15714,15 +15724,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.random-voice",
       "name": "Random Voice",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Adds a button near mute that joins a random voice channel with people in it, and a keybind. A port of Equicord's RandomVoice.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/random-voice",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "5635b93b4283105ee9f2844caa7902b2d027c3b70a39403c9a2cfb1fc22e2cb5",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "992a1d0a89ea69e15d6d2433cd768b49a0e53fced0ff531294d921119e9f0c95",
       "category": "Voice",
       "tags": [
         "voice",
@@ -15784,6 +15794,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -15812,7 +15823,7 @@
         "differs": [
           "Checked against Yapfast's own features: Yapfast has no way to join a random call (Settings > Voice only has join muted and the devices), so the whole plugin is ported.",
           "The original's button sits by mute in the user area and its right-click opens a menu. Here the button is on the account panel at the sidebar's foot (a shuffle icon), a second button beside it (the settings icon) opens that menu as a dialog (servers, state filters, user amount, join settings), and the same settings are on the plugin's page. A plugin's button can't take a right-click.",
-          "The keybind is Yapfast's own: Settings > Keybinds lists Random Voice: Join a random voice channel, bound to Ctrl+Shift+R when the plugin is first turned on (the original's is off until its switch is on, with its own key recorder), and the person changes or removes it there.",
+          "The keybind is Yapfast's own: Settings > Keybinds lists Random Voice: Join a random voice channel, with no key until the person binds one (the original's is off until its switch is on, with its own key recorder, Ctrl+Shift+R to start with).",
           "Servers: the original keeps a slash-separated string of server IDs with Select All and Reset in its menu. Here the servers are picked by name and icon with a mode (all, only the ones picked, all but the ones picked), in the page and in the dialog; the original's list is not imported.",
           "The original's Spaces left and Voice limit filters read a voice channel's user limit (rooms.list user_limit, host-r20; a channel with no limit counts as 99, as the original reckons), with the same comparisons and defaults.",
           "The original's Auto mute and Auto deafen mute or deafen this account once the call is joined (voice.set muted/deafened, host-r20); Settings > Voice's own Join muted still applies on top.",
@@ -17466,15 +17477,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.scheduled-messages",
       "name": "Scheduled Messages",
-      "version": "1.0.0",
-      "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC), in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
+      "version": "1.0.1",
+      "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time, in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/scheduled-messages",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "07f46fc8eb7652b9254cb76f228666c169d4fc50dc3771c6d17cf7781f6ca18c",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "7a7691352d9e69a11fd0a1eb6e445421d782fc09787ba39b41249b2a7181a25f",
       "category": "Chat",
       "tags": [
         "composer",
@@ -17512,6 +17523,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -17536,8 +17548,8 @@
           "colour": "#4f7be8"
         },
         "differs": [
-          "Scheduling is the calendar button beside the message box (the original's Schedule Message form: Delay in minutes or Specific Time in UTC, with its error line) or a /schedule command, with a delay, a UTC time, or a UTC date and time. /scheduled opens the Scheduled Messages list (each message with a red Remove, Clear All, Close, and the empty state); /unschedule is still the typed way to cancel one. The button is the original's calendar, but it isn't green while scheduling is on: there is no schedule mode, the form is one message. A card, and the form's \"Scheduling for\" line, name the kind of conversation (a channel or a direct message), not its name: a plugin can't read a channel's name without reading servers.",
-          "Times are UTC: a plugin can't see the machine's time zone.",
+          "Scheduling is the calendar button beside the message box (the original's Schedule Message form: Delay in minutes or Specific Time, with its error line) or a /schedule command, with a delay, a time, or a date and time. /scheduled opens the Scheduled Messages list (each message with a red Remove, Clear All, Close, and the empty state); /unschedule is still the typed way to cancel one. The button is the original's calendar, but it opens the form at once instead of turning a schedule mode on for the next message you send, so it has no green state. A card, and the form's \"Scheduling for\" line, name the kind of conversation (a channel or a direct message), not its name: a plugin can't read a channel's name without reading servers.",
+          "Times are on the computer's clock, as the original's date field is (the application's time zone, app.locale). A message is scheduled at one fixed moment, so a later change of time zone does not move it.",
           "Yapfast must be running when a message is due. One that came due while it was closed is sent on the next start if it is no later than the grace setting, and dropped otherwise.",
           "A message Discord or Yapfast refuses (a rate limit, a lost connection) is tried again 30 seconds later, up to three times, and you are told; nothing is capped on how many wait.",
           "Equicord's check interval doesn't apply: each message is sent on a timer at its time, not found by checking every few seconds. Its phantom messages (what's waiting, shown in the chat) aren't drawn: a plugin can't put a local-only message in a conversation."
@@ -19442,15 +19454,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.show-timeout-duration",
       "name": "Show Timeout Duration",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Shows how much longer someone's timeout lasts: a badge after their name on their messages that counts down (or keeps the time in its tooltip), when it ends beside them in the member list, and a line on their profile. Read from the open conversation's member list. A port of Vencord's ShowTimeoutDuration.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/show-timeout-duration",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "fb7d1474c697381160e81fc6511b7052ed4bc5020e1b7d4ae15da16c64bbc8ad",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "9f9ae94f3622ed282ee09f773fb77a292ef67881eee4e200e5a9d6eb9d998466",
       "category": "Servers",
       "tags": [
         "moderation",
@@ -19491,6 +19503,7 @@
           "Equicord": "Vencord"
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -19520,9 +19533,8 @@
           "Timeouts are read from the open conversation's member list, which is what Yapfast holds: someone who isn't in that list (a large server shows its members a part at a time) shows no badge.",
           "The member list's badge says when the timeout ends (\"until 02:13\") rather than a time left that would go stale; the list is asked again (ui.redecorate_members) whenever who is timed out, or until when, changes.",
           "A timed-out member's profile gets a line saying how long is left and when it ends, drawn for that person as the profile opens (no button, nothing on anyone else's).",
-          "The red is Discord's #ed4245 written in, because Yapfast keeps its danger tone from author badges (needs-host-API: danger tone on author badges).",
           "Added: the member list's badge, the profile line, how the time is written, its colour, and how often it counts down.",
-          "The original writes \"<time> timeout remaining\" in red beside the icon; here the badge says it in Discord's red when it fits an author badge's 24 characters (\"2h 13m timeout remaining\"), else \"27d 23h left\", and Badge colour can turn the red to yellow, the accent or muted."
+          "The original writes \"<time> timeout remaining\" in red beside the icon (Discord's --status-danger); here the badge says it in the Red badge colour setting's red (#ed4245 to start with) when it fits an author badge's 24 characters (\"2h 13m timeout remaining\"), else \"27d 23h left\", and Badge colour can turn the red to yellow, the accent or muted, which are the theme's own."
         ],
         "status": "ported",
         "import": {
@@ -20647,15 +20659,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.spotify-share-commands",
       "name": "Spotify Share Commands",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "/track shares a link to the song your linked Spotify is playing, /album and /artist share its album or artist, each with an optional message in front. A port of Vencord's SpotifyShareCommands.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/spotify-share-commands",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "d5af0215b89865cd3f836f7597fe6f98afd2f50823be1a5aab7bdbe07518e9c5",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "2f32b8d70b6010a0cf2a0d640c5e6157e398fd381a597457474eeeaa6c3ec0f4",
       "category": "Music",
       "tags": [
         "spotify",
@@ -20679,6 +20691,7 @@
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -20703,7 +20716,7 @@
         "differs": [
           "/album and /artist share a Spotify search link for the album or artist's name: Yapfast's Spotify answer carries the track's ID but not the album's or artist's.",
           "The message option is a plain text option, as in the original.",
-          "The original answers a failure (\"You're not listening to any music.\") as an ephemeral Clyde message in the chat, \"Only you can see this\"; Yapfast has no slot for one, so it is a notice banner above the chat."
+          "The original answers a failure (\"You're not listening to any music.\", \"Failed to find the track on spotify.\") as a message only you see, from Clyde, in the chat. Yapfast has no such local message (needs-host-API: a local-only message in a conversation), so the same words come up as a card in the window's corner."
         ],
         "notes": [],
         "status": "ported"
@@ -21041,15 +21054,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.sticker-blocker",
       "name": "Sticker Blocker",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Allows you to block stickers from being displayed. It hides the stickers you block, from a sticker's menu or from your servers' stickers on its page, or every sticker but the ones you allow, or every sticker from some people or in some servers. A hidden sticker leaves a picture, a line naming it and Unblock and Show buttons, as you choose. Hiding a sticker hides that message's pictures and files with it. A port of Equicord's StickerBlocker.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/sticker-blocker",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "a84dcce040e5617881403af6de4e4ec474f7974c6c104cab08adf8b95940418d",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "61a6f0953ac18c134fe527351398855f61ee75b920eafb5a26a1a0d5c6fa88dc",
       "category": "Chat",
       "tags": [
         "stickers",
@@ -21076,6 +21089,7 @@
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -21099,7 +21113,6 @@
         },
         "differs": [
           "Hiding a sticker hides that message's pictures and files too: Yapfast hides a message's media together (`hide_media`), so a message that carries a blocked sticker and a picture loses both until you press Show once or unblock it.",
-          "The picture left in the sticker's place is the plugin's own drawing; the original's cat GIF is Equicord's and isn't copied.",
           "The sticker's menu row is one Hide or show this sticker row, since a plugin's menu rows can't change their words; the expression picker's own menu has no plugin rows in Yapfast.",
           "Added: hide every sticker except the ones you always show, the stickers of people and of servers you list (from their menus or the page's pickers), a Show once button, and a page to pick blocked stickers from your servers' stickers.",
           "The blocked list is kept by the plugin and edited on its page, not as a comma-separated text setting.",
@@ -21116,15 +21129,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.streaks",
       "name": "Streaks",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Counts how many days in a row you and someone in a DM have both written, and shows it after their name in chat. A port of Equicord's Streaks, kept on this computer.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/streaks",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "a875269c9a42321e1aa5372b51e6000de2295f53502e3147b540a6027560fb49",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "0f0b0b40e27848dd0990ab803919e7261bff9155f83cc5dc5e60e57c7f8ebbd9",
       "category": "Social",
       "tags": [
         "dms",
@@ -21176,6 +21189,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -21202,7 +21216,7 @@
           "The original keeps streaks on Equicord\u2019s server, which both people sign in to with Discord, so each side sees the same streak. This port needs no account and no server: it counts the days from the messages it can see (it reads the last 100 when you open a DM and watches new ones), so it only knows days it saw, and the other person needs nothing.",
           "The badge is text after the name (\ud83d\udd25 and the count, its tooltip \u201cN day streak\u201d), in the nearest of Yapfast\u2019s tones to each tier\u2019s colour; the colours can\u2019t be set, and there is no badge in the DM list, which Yapfast draws without plugin badges.",
           "A group chat counts as a streak when you and anyone else write on the same days.",
-          "A day is a day in UTC plus the hours you set, because a plugin is not told your time zone.",
+          "A day is a day on the computer's clock (the application's time zone, app.locale): the original stores each person's time zone on its server, which this port has no account for. The count is local only: it knows the days it saw, and the other person's number can differ.",
           "Added: the smallest streak shown, and whether it shows on every message or only their latest."
         ],
         "status": "ported",
@@ -23954,15 +23968,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.voice-buttons",
       "name": "Voice Buttons",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Lists the people in your voice call over your account, each with a Message button that opens your DM with them; a People button in the voice panel opens the same list. Yapfast already shows who is muted, deafened, live or on camera (on the call's tiles and in the sidebar's list of the call), so this doesn't repeat it. Yapfast doesn't let plugins mute or deafen people, so those two buttons of the original aren't here: use the person's menu. A port of Equicord's VoiceButtons.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/voice-buttons",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "5713b15f3f9af0269052f0d095dd3825299486e7ccdc1e501bc38fbc9cb762ef",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "68f8672b8b015bed3a00ade0413cf6aa1d69aef2bd0bd3a4e359ef2f3b20acd7",
       "category": "Voice",
       "tags": [
         "voice",
@@ -24014,6 +24028,7 @@
           }
         }
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -24041,7 +24056,7 @@
           "The buttons aren't on the voice list's rows, where Yapfast has no slot for plugins: the call's people are listed over your account (and in a dialog the People button opens), each with Message.",
           "Message opens a DM your DM list already has, found by the person's name (a plugin is told a DM's name, not who it is with), so a DM you renamed or never started isn't found: a plugin can't start a new DM, and you're told to use their menu's Message instead.",
           "Your own row has no Message button (the original's opens your DM list, which a plugin can't), so Show Buttons Self's Display and Disable are the same.",
-          "The list over your account is off by default: Yapfast's sidebar already lists the people in the call and their menu has Message, so the list only repeats it; turn it on for one-click Message buttons. Yapfast's sidebar voice rows take no plugin drawing on this host, so the buttons can't sit on them yet.",
+          "The list over your account is on by default, because Yapfast's sidebar voice rows take no plugin drawing on this host, so the original's buttons on every voice row can't sit on them (needs-host-API: a slot on the sidebar's voice rows). Yapfast's sidebar already lists the people in the call and their menu has Message; turn the list off if that is enough.",
           "Only the call you're in is listed, not the people of other voice channels in the sidebar.",
           "The settings about mute and deafen (Show Mute Button, Show Deafen Button, Mute Soundboard, Disable Video, Use Server, Server Self) have nothing to act on, so they aren't offered.",
           "Yapfast already shows who is muted, deafened, sharing or on camera, on the call's tiles and beside each person in the sidebar's list of the call, so this port's rows carry only the name and Message and don't repeat it. What it adds is the Message button on each person of your call, the list over your account and the People dialog.",
@@ -24798,15 +24813,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.whitelisted-emojis",
       "name": "Whitelisted Emojis",
-      "version": "1.0.0",
-      "description": "Adds the ability to disable all message emojis except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Hidden custom emoji can leave their :name: behind. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
+      "version": "1.0.1",
+      "description": "Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/whitelisted-emojis",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "be94a29ea51c5711e41b1cf2ee19f3ca5af799b8de6c83f0764600e238ddb25c",
+      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "sha256": "22ebb99a296da9e469f89009f394cd35d9bb13428fa009b30f4e5b39b610af73",
       "category": "Chat",
       "tags": [
         "emoji",
@@ -24829,10 +24844,12 @@
           "storage",
           "servers.read",
           "files.save",
-          "files.open"
+          "files.open",
+          "ui.modify"
         ],
         "network": []
       },
+      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
       "port": {
         "original": [
           {
@@ -24855,12 +24872,12 @@
           "colour": "#4f7be8"
         },
         "differs": [
-          "It hides emoji in messages' text, as its description says. The original's code filters the composer's emoji autocomplete instead; Yapfast's autocomplete, emoji picker and reactions are its own and a plugin can't filter them.",
+          "It filters the `:` emoji suggestions as the original does (queryEmojiResults), with the host's two options: Server Emojis sets the suggestions to Unicode only and offers the whitelisted custom emoji as the plugin's own suggestions (up to 512, shown after Yapfast's, ten at most). Default Emojis cannot filter yet: Yapfast has no option that allows only some Unicode emoji in the suggestions, so it suggests all of them (needs-host-API: ui.picker_options allow-list of emoji for the suggestions). The emoji picker and reactions are not filtered, as in the original.",
           "Added: the page can also add from your servers' custom emoji (one by one or a whole server at once) and from a set of common Unicode emoji or any you type or paste.",
           "Each whitelisted emoji is a row (picture, name, a small red Remove) in a grid of three, its Unicode ones showing the emoji as their name; the original's centred tiles (name over a 32 px emoji over Remove) in a 300 px scrolling box, and its groups folding shut on a click of their header, have no match.",
           "The menu rows are on a reaction's right-click (Add to or Remove from Whitelist, one row for both as Yapfast can't show the right one for the emoji) and a server's (Add All Guild Emojis, Remove All Guild Emojis); the expression picker's own menu has no plugin rows in Yapfast.",
-          "Custom emoji match by id; the original matches by name, which is a switch here (Allow a custom emoji by its name).",
-          "Added: a hidden custom emoji can leave its :name:, your own messages can be left alone, and Unicode and custom emoji are switched apart. Skin tones count as their emoji.",
+          "Custom emoji match by id (the original matches by name), so a same-named emoji of another server is not offered.",
+          "Added: Unicode and custom emoji are switched apart, and skin tones count as their emoji. The original's message-text hiding does not exist and is not offered.",
           "Import reads a JSON file through Yapfast's open dialog and replaces the list, as the original does; the export is in the original's shape so either reads the other's."
         ],
         "status": "ported"

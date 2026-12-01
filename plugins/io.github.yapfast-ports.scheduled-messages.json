@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.scheduled-messages",
   "name": "Scheduled Messages",
-  "version": "1.0.0",
-  "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC), in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
+  "version": "1.0.1",
+  "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time, in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/scheduled-messages",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "07f46fc8eb7652b9254cb76f228666c169d4fc50dc3771c6d17cf7781f6ca18c",
+  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "sha256": "7a7691352d9e69a11fd0a1eb6e445421d782fc09787ba39b41249b2a7181a25f",
   "category": "Chat",
   "tags": [
     "composer",
@@ -48,5 +48,6 @@
         }
       }
     }
-  }
+  },
+  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
 }
