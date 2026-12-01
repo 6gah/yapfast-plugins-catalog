@@ -61,5 +61,6 @@ Adds a Spotify player above the account panel: the song's cover, title, artists 
 
 ## Notes
 
+- Like Vencord's, the player stays while the song is paused (Play, the time frozen) and goes after five minutes paused, or when Spotify shows no song. Discord drops the shared activity on a pause, so Yapfast keeps the last song and asks Spotify's player state what it is.
 - Yapfast makes the Spotify calls with the link Discord lends; the plugin never sees a token. Control needs Spotify Premium, and Spotify's refusal is shown as a toast.
 - Its own Spotify sign-in (oauth.login) isn't used: Yapfast takes the app's client ID from the manifest, so it needs an app registered by the plugin's author, and the token Discord lends already works.

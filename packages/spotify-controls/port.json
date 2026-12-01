@@ -43,6 +43,7 @@
     "Not from BD's SpotifyControls: the Activity Status toggle button (a plugin can't turn activity sharing on or off) and the separate small and big player choices (Yapfast has one player)."
   ],
   "notes": [
+    "Like Vencord's, the player stays while the song is paused (Play, the time frozen) and goes after five minutes paused, or when Spotify shows no song. Discord drops the shared activity on a pause, so Yapfast keeps the last song and asks Spotify's player state what it is.",
     "Yapfast makes the Spotify calls with the link Discord lends; the plugin never sees a token. Control needs Spotify Premium, and Spotify's refusal is shown as a toast.",
     "Its own Spotify sign-in (oauth.login) isn't used: Yapfast takes the app's client ID from the manifest, so it needs an app registered by the plugin's author, and the token Discord lends already works."
   ],

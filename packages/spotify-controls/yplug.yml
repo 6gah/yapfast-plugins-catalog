@@ -25,5 +25,10 @@ steps:
   - wait: 400
   - press: {slot: account.panel, button: previous}
   - assert: {ask_contains: "Spotify(Previous)", no_fault: true}
+  - event: {kind: spotify_state, payload: {playing: false}}
+  - wait: 600
+  - assert: {slot_contains: {account.panel: "Midnight City"}, ui_contains: "M83", no_fault: true}
+  - press: {slot: account.panel, button: toggle}
+  - assert: {ask_contains: "Spotify(Play)"}
   - disable
   - assert: {no_fault: true, no_leftovers: true}
