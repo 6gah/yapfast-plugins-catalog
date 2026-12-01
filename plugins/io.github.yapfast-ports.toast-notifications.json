@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/toast-notifications",
-  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
+  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
   "sha256": "b32009cc44252681af4074cfc30d3b903af6e258535c2306d29ad01824fd0feb",
   "category": "Notifications",
   "tags": [

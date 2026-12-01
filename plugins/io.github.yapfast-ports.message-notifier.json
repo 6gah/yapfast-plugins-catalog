@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-notifier",
-  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
+  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
   "sha256": "053138c1d8b727226a729369c9b03c8495f3bcbd6f53e582245b919e4d140d1b",
   "category": "Notifications",
   "tags": [

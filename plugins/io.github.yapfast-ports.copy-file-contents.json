@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/copy-file-contents",
-  "rev": "b81eea9dfa7d91eaa87a71269010c1d08e9ca977",
+  "rev": "4189d608f886aa3794cbc5b92b03f85694743511",
   "sha256": "94ad574fa96527103177f5b59298c0861f4eecd8d87f3b0481f6d5137b6269aa",
   "category": "Utility",
   "tags": [
