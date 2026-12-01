@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.channel-badges",
   "name": "Channel Badges",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Adds badges to channels in the channel list based on their type: Text, Voice, Category, News, Stage, Forum, Media, threads, plus Locked, NSFW and Rules. Choose which show, what they say and their colours. A port of Equicord's ChannelBadges.",
   "authors": [
     "6gah"
@@ -29,6 +29,13 @@
       "type": "bool",
       "label": "Show only one badge per channel",
       "description": "Locked, NSFW or Rules first, else the channel's type. Off: all of them (Yapfast draws three badges at most on a row).",
+      "default": false
+    },
+    {
+      "key": "follow_theme",
+      "type": "bool",
+      "label": "Follow the theme's colours",
+      "description": "Badges take the theme's colour for their kind and ignore the colours below. Off uses the colours below, the original's to start with.",
       "default": false
     },
     {
@@ -258,107 +265,136 @@
       "key": "colour_text",
       "type": "string",
       "label": "Text badge colour",
-      "description": "A hex colour such as #5865f2. Empty takes the theme's colour for it.",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it.",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#5865f2"
     },
     {
       "key": "colour_voice",
       "type": "string",
       "label": "Voice badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#3ba55d",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_category",
       "type": "string",
       "label": "Category badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#4f545c",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_announcement",
       "type": "string",
       "label": "Announcement badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#faa61a",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_announcement_thread",
       "type": "string",
       "label": "Announcement Thread badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#7289da",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_public_thread",
       "type": "string",
       "label": "Public Thread badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#7289da",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_private_thread",
       "type": "string",
       "label": "Private Thread badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#7289da",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_stage",
       "type": "string",
       "label": "Stage badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#5865f2",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_directory",
       "type": "string",
       "label": "Directory badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#faa61a",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_forum",
       "type": "string",
       "label": "Forum badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#5865f2",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_media",
       "type": "string",
       "label": "Media badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#5865f2",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_nsfw",
       "type": "string",
       "label": "NSFW badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#e91e63",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_locked",
       "type": "string",
       "label": "Locked badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#b9bbbe",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_rules",
       "type": "string",
       "label": "Rules badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#5865f2",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     },
     {
       "key": "colour_unknown",
       "type": "string",
       "label": "Unknown badge colour",
       "placeholder": "#5865f2",
-      "max_length": 7
+      "max_length": 7,
+      "default": "#747f8d",
+      "description": "A hex colour such as #5865f2: the original's colour for it to start with. Empty takes the theme's colour for it."
     }
   ],
   "limits": {

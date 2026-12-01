@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.last-message-date",
   "name": "Last Message Date",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows when someone last wrote in this server or DM, on their profile: the date of their last message (a press opens it), the channel it was in and a snippet if you like. It asks Discord's search once when you open a full profile and keeps the answer, because Discord limits searches. A port of BetterDiscord's LastMessageDate.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -14,7 +14,7 @@
   "permissions": { "capabilities": ["people.read", "messages.search", "messages.read", "servers.read", "storage"] },
   "settings": [
     { "key": "full", "type": "bool", "label": "On the full profile", "description": "Look up and show their last message when the full profile (or the profile beside a DM) opens. This is the original's User Profile Modal.", "default": true },
-    { "key": "card", "type": "select", "label": "On the small card", "description": "The original's User Popouts. Discord limits how often it can be searched, so by default the card waits for a press; Automatically searches every time a card opens, which can run into that limit.", "default": "button",
+    { "key": "card", "type": "select", "label": "On the small card", "description": "The original's User Popouts. Like the original, it searches as soon as a card opens; Discord limits how often it can be searched, so a press-to-look-up button is a choice too.", "default": "auto",
       "options": [{ "value": "off", "label": "Not shown" }, { "value": "button", "label": "A button to look it up" }, { "value": "auto", "label": "Look up automatically" }] },
     { "key": "title", "type": "string", "label": "Section title", "default": "Last sent Message", "max_length": 40 },
     { "key": "date_format", "type": "select", "label": "Date format", "default": "mdy_mon",

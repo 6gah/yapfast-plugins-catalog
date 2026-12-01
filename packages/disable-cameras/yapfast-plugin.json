@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.disable-cameras",
   "name": "Disable Cameras",
-  "version": "1.0.0",
-  "description": "Keeps your own camera off in calls: turns it off whenever it comes on, or only when you join a call. Yapfast's own Voice & Video settings can start a call with the microphone on but have nothing for the camera. It can also hide other people's cameras, which is off to start with. A port of Equicord's DisableCameras.",
+  "version": "1.0.1",
+  "description": "Hides other people's cameras in your calls, as if they had them off. It can also keep your own camera off: turn it off whenever it comes on, or only when you join a call. A port of Equicord's DisableCameras.",
   "authors": [
     "6gah"
   ],
@@ -27,10 +27,14 @@
     {
       "key": "mode",
       "type": "select",
-      "label": "When to turn the camera off",
-      "description": "Always keeps it off for the whole call. Only when joining lets you turn it on yourself afterwards.",
-      "default": "always",
+      "label": "Keep my own camera off",
+      "description": "Never leaves your camera alone, as the original does. Always turns it off whenever it comes on, for the whole call. Only when joining lets you turn it on yourself afterwards.",
+      "default": "never",
       "options": [
+        {
+          "value": "never",
+          "label": "Never, leave my camera alone"
+        },
         {
           "value": "always",
           "label": "Always, the whole call"
@@ -60,8 +64,8 @@
       "key": "hide_others",
       "type": "bool",
       "label": "Hide other people's cameras too",
-      "description": "Other people's cameras stop showing in your calls, as if they had them off. Off shows them as usual.",
-      "default": false
+      "description": "Other people's cameras stop showing in your calls, as if they had them off, which is what the original's patch does to every voice state. Off shows them as usual.",
+      "default": true
     }
   ],
   "limits": {

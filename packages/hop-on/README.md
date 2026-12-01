@@ -18,11 +18,13 @@ When someone says something that matches your pattern in the conversation you ha
 
 - `messages.read`: reads your messages
 - `open.app`: opens other apps
+- `people.read`: reads people's profiles
 - `servers.read`: reads server details
 
 ## What differs from the original
 
 - The original opens the address on its own. Yapfast hands an address to the system only after a click, so a toast (who said it, what the button opens) offers an Open button instead.
+- Blocked people are skipped as in the original (people.blocked, read when the plugin starts and again when a message matches).
 - The address must use a scheme the manifest lists (https, http and a few game launchers), since an app can only be opened through listed schemes.
 - Added: an option to trigger on your own messages too.
 

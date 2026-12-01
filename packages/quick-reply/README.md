@@ -14,7 +14,7 @@ Step through the open conversation's messages with keys to reply to them or edit
 | Skip messages from bots | Switch, off by default |
 | Reply to your own messages too | Switch, on by default |
 | At the newest or oldest message | Stay on it / Wrap round to the other end (default: Stay on it). Vencord clears the reply here; Yapfast has no call for that, so the choice is to stay put or to wrap round to the other end. |
-| Scroll to the message | Switch, off by default. Vencord scrolls only when the message is off screen; Yapfast can't tell what is on screen, so this scrolls to it every time. |
+| Scroll to the message | Switch, on by default. Vencord scrolls only when the message is off screen; Yapfast can't tell what is on screen, so this scrolls to it every time. Vencord always scrolls, so it is on to start with. |
 
 ## Keybinds
 
@@ -38,6 +38,6 @@ Step through the open conversation's messages with keys to reply to them or edit
 - Vencord's Ping reply by default (follow NoReplyMention / enabled / disabled) is not offered: discord.start_reply takes no mention choice (needs-host-API: discord.start_reply.mention).
 - Going past the newest or oldest message clears the reply in Vencord; Yapfast can't clear a reply or end an edit (needs-host-API: discord.cancel_reply, discord.cancel_edit), so the choice is stay or wrap round.
 - The plugin can't see a reply or edit you started with the mouse (needs-host-API: a reply_started / edit_started event), so stepping continues from its own last step in the room, and starts at the newest after you send or change room.
-- Vencord scrolls to the message only when it is off screen; Yapfast has no way to tell, so Scroll to the message scrolls every time (needs-host-API: timeline.visible), and is off by default.
+- Vencord scrolls to the message only when it is off screen; Yapfast has no way to tell, so Scroll to the message scrolls every time (needs-host-API: timeline.visible). It is on by default, as Vencord always scrolls.
 - Messages of types a reply can't target (system messages) and channels you can't send in aren't filtered out: Yapfast's messages carry no type and there is no channel permission read; the host refuses the reply quietly.
 - Added: skip bots, whether to reply to your own messages, wrap round at the ends. Skipping blocked people uses people.blocked; Discord's ignored list isn't readable (needs-host-API: people.ignored).

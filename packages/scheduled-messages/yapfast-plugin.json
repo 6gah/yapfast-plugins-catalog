@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.scheduled-messages",
   "name": "Scheduled Messages",
-  "version": "1.0.0",
-  "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC), in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
+  "version": "1.0.1",
+  "description": "Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time, in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/scheduled-messages",
@@ -13,7 +13,7 @@
   "activation": { "on": ["startup", "command"] },
   "permissions": { "capabilities": ["messages.send", "messages.send.background", "storage"] },
   "commands": [
-    { "name": "schedule", "description": "Send a message later", "options": [{ "name": "when", "type": "string", "required": true, "description": "10m, 1h30m, 2d, 18:30 (UTC, the next one) or 2026-12-24 09:00 (UTC)" }, { "name": "text", "type": "string", "required": true, "description": "What to send" }] },
+    { "name": "schedule", "description": "Send a message later", "options": [{ "name": "when", "type": "string", "required": true, "description": "10m, 1h30m, 2d, 18:30 (the next one) or 2026-12-24 09:00 " }, { "name": "text", "type": "string", "required": true, "description": "What to send" }] },
     { "name": "scheduled", "description": "List the messages waiting to be sent" },
     { "name": "unschedule", "description": "Cancel a scheduled message", "options": [{ "name": "number", "type": "integer", "required": true, "description": "Its number in /scheduled" }] }
   ],

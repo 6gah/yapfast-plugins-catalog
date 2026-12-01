@@ -21,7 +21,6 @@
   },
   "differs": [
     "Hiding a sticker hides that message's pictures and files too: Yapfast hides a message's media together (`hide_media`), so a message that carries a blocked sticker and a picture loses both until you press Show once or unblock it.",
-    "The picture left in the sticker's place is the plugin's own drawing; the original's cat GIF is Equicord's and isn't copied.",
     "The sticker's menu row is one Hide or show this sticker row, since a plugin's menu rows can't change their words; the expression picker's own menu has no plugin rows in Yapfast.",
     "Added: hide every sticker except the ones you always show, the stickers of people and of servers you list (from their menus or the page's pickers), a Show once button, and a page to pick blocked stickers from your servers' stickers.",
     "The blocked list is kept by the plugin and edited on its page, not as a comma-separated text setting.",

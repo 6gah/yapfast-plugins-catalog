@@ -22,10 +22,9 @@
   },
   "differs": [
     "A plugin can't change the provider behind Yapfast's own GIF picker, so this is a GIFs tab of the picker of its own.",
-    "It needs your own API key for Tenor (v2) or Giphy, entered in settings; the original uses its own access.",
-    "Picking a GIF puts its link in your message, or sends it, as you choose; the original sends it at once.",
-    "Previews are small pictures from the provider's hosts, which the manifest lists.",
-    "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
+    "It asks Tenor's v1 API and Giphy's API with the original's own keys (Vencord's tenor.ts and giphy.ts), and Tenor's registershare when a GIF is picked, as the original does. Previews are small pictures from the providers' hosts, which the manifest lists.",
+    "A picked GIF is sent at once, as in Discord's picker; 'Add to my message' is a choice (Shift and a pick does it there). Content rating is an extra and starts at Any: the original asks for no rating.",
+    "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select (needs-host-API: a change event on the tab's field). It does not show Tenor's or Giphy's category tiles or search suggestions. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
   ],
   "notes": [
     "Your searches and your key go to the provider you choose."

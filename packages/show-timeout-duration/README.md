@@ -16,6 +16,8 @@ Shows how much longer someone's timeout lasts: a badge after their name on their
 | In the member list | Switch, on by default. When the timeout ends, beside their name. |
 | On profiles | Switch, on by default. A line on the profile of a timed-out member: how long is left and when it ends. |
 | Badge colour | Red / Yellow / Accent / Muted (default: Red) |
+| Red badge colour | string, default #ed4245. The chip's colour for Red: a hex such as #ed4245, Discord's danger red as the original shows it. Empty takes the theme's accent. Yellow, Accent and Muted are the theme's own colours. |
+| Red badge words | string, default #ffffff. The words' colour on the red chip, a hex such as #ffffff. |
 | Count down every | Minute / 30 seconds / 15 seconds (default: Minute). Each time, the messages on screen are drawn again while anyone in the list is timed out. |
 
 ## Permissions
@@ -30,6 +32,5 @@ Shows how much longer someone's timeout lasts: a badge after their name on their
 - Timeouts are read from the open conversation's member list, which is what Yapfast holds: someone who isn't in that list (a large server shows its members a part at a time) shows no badge.
 - The member list's badge says when the timeout ends ("until 02:13") rather than a time left that would go stale; the list is asked again (ui.redecorate_members) whenever who is timed out, or until when, changes.
 - A timed-out member's profile gets a line saying how long is left and when it ends, drawn for that person as the profile opens (no button, nothing on anyone else's).
-- The red is Discord's #ed4245 written in, because Yapfast keeps its danger tone from author badges (needs-host-API: danger tone on author badges).
 - Added: the member list's badge, the profile line, how the time is written, its colour, and how often it counts down.
-- The original writes "<time> timeout remaining" in red beside the icon; here the badge says it in Discord's red when it fits an author badge's 24 characters ("2h 13m timeout remaining"), else "27d 23h left", and Badge colour can turn the red to yellow, the accent or muted.
+- The original writes "<time> timeout remaining" in red beside the icon (Discord's --status-danger); here the badge says it in the Red badge colour setting's red (#ed4245 to start with) when it fits an author badge's 24 characters ("2h 13m timeout remaining"), else "27d 23h left", and Badge colour can turn the red to yellow, the accent or muted, which are the theme's own.

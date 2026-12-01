@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.platform-indicators",
   "name": "Platform Indicators",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows where someone is signed in, with a small badge for each of Desktop, Mobile, Web and Console, in the member list, beside the name on their messages and on the friends page. Coloured by their status there. A port of Vencord's and Equicord's PlatformIndicators and BetterDiscord's PlatformIndicators.",
   "authors": [
     "6gah"
@@ -141,6 +141,22 @@
       "label": "Colour by status",
       "description": "Green for online, yellow for idle, red for do not disturb, as the original's icons are. Off makes them all the same tone.",
       "default": true
+    },
+    {
+      "key": "dnd_colour",
+      "type": "string",
+      "label": "Do not disturb colour",
+      "description": "A hex colour such as #f23f43: Discord's red, which the original's do not disturb icons have. Empty takes the theme's accent.",
+      "default": "#f23f43",
+      "placeholder": "#f23f43",
+      "max_length": 7
+    },
+    {
+      "key": "dnd_follow_theme",
+      "type": "bool",
+      "label": "Follow the theme for do not disturb",
+      "description": "Do not disturb's badges take the theme's accent and ignore the colour above.",
+      "default": false
     }
   ]
 }

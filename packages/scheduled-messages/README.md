@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC), in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.
+Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time, in the conversation you typed it in. Yapfast must be running when it is due. It sends as you without you being at the keyboard, which Discord can treat as automation: read the README before using it. A port of Equicord's ScheduledMessages.
 
 **Port of** [ScheduledMessages](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/scheduledMessages) (Equicord, by mmeta, prism, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
@@ -29,8 +29,8 @@ Schedule a message with /schedule: after a delay (10m, 1h30m) or at a time (UTC)
 
 ## What differs from the original
 
-- Scheduling is the calendar button beside the message box (the original's Schedule Message form: Delay in minutes or Specific Time in UTC, with its error line) or a /schedule command, with a delay, a UTC time, or a UTC date and time. /scheduled opens the Scheduled Messages list (each message with a red Remove, Clear All, Close, and the empty state); /unschedule is still the typed way to cancel one. The button is the original's calendar, but it isn't green while scheduling is on: there is no schedule mode, the form is one message. A card, and the form's "Scheduling for" line, name the kind of conversation (a channel or a direct message), not its name: a plugin can't read a channel's name without reading servers.
-- Times are UTC: a plugin can't see the machine's time zone.
+- Scheduling is the calendar button beside the message box (the original's Schedule Message form: Delay in minutes or Specific Time, with its error line) or a /schedule command, with a delay, a time, or a date and time. /scheduled opens the Scheduled Messages list (each message with a red Remove, Clear All, Close, and the empty state); /unschedule is still the typed way to cancel one. The button is the original's calendar, but it opens the form at once instead of turning a schedule mode on for the next message you send, so it has no green state. A card, and the form's "Scheduling for" line, name the kind of conversation (a channel or a direct message), not its name: a plugin can't read a channel's name without reading servers.
+- Times are on the computer's clock, as the original's date field is (the application's time zone, app.locale). A message is scheduled at one fixed moment, so a later change of time zone does not move it.
 - Yapfast must be running when a message is due. One that came due while it was closed is sent on the next start if it is no later than the grace setting, and dropped otherwise.
 - A message Discord or Yapfast refuses (a rate limit, a lost connection) is tried again 30 seconds later, up to three times, and you are told; nothing is capped on how many wait.
 - Equicord's check interval doesn't apply: each message is sent on a timer at its time, not found by checking every few seconds. Its phantom messages (what's waiting, shown in the chat) aren't drawn: a plugin can't put a local-only message in a conversation.

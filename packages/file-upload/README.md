@@ -10,7 +10,7 @@ Sends files you attach to a host of your choosing instead of Discord, and puts t
 
 | Setting | |
 | --- | --- |
-| Upload service | Zipline / E-Z Host / Nest / Catbox.moe / 0x0.st / Litterbox / GoFile / tmpfiles.org / buzzheavier.com / temp.sh / filebin.net / PixelVault / PixelDrain / ShareX Custom Uploader / WebDAV (Nextcloud/Owncloud) / My own server (default: Catbox.moe). Choose where FileUpload sends new files. |
+| Upload service | Zipline / E-Z Host / Nest / Catbox.moe / 0x0.st / Litterbox / GoFile / tmpfiles.org / buzzheavier.com / temp.sh / filebin.net / PixelVault / PixelDrain / ShareX Custom Uploader / WebDAV (Nextcloud/Owncloud) / My own server (default: Zipline). Choose where FileUpload sends new files. |
 | Service URL | string. The URL of your Zipline instance. The first time, Yapfast asks you to allow its host. |
 | Zipline token | string. Your Zipline API authorization token |
 | Folder ID | string. Folder ID for uploads (leave empty for no folder) |
@@ -38,8 +38,8 @@ Sends files you attach to a host of your choosing instead of Discord, and puts t
 | Strip query parameters | Switch, off by default. Strip query parameters from the uploaded file URL. |
 | Use embed proxy | Switch, off by default. Wrap uploaded video links with discord.nfp.is, an embed proxy service, for better Discord previews. The proxy sees every video link it wraps. |
 | Preserve original filename | Switch, on by default. Use the original filename instead of naming uploads as upload.ext. |
-| Auto copy URL | Switch, off by default. Automatically copy the uploaded file URL to clipboard. |
-| Insert URL into chat input | Switch, on by default. After upload, insert the resulting URL into the current chat input. Off, the file leaves the message and only its link is copied or shown. |
+| Auto copy URL | Switch, on by default. Automatically copy the uploaded file URL to clipboard. |
+| Insert URL into chat input | Switch, off by default. After upload, insert the resulting URL into the current chat input. Off, the file leaves the message and only its link is copied or shown. |
 | Format inserted URL | Switch, off by default. Wrap inserted URLs in angle brackets to avoid Discord preview embedding. |
 | Put the link in spoiler bars | Switch, off by default |
 | Respect Discord file size limit | Files over the size below / Every file (default: Files over the size below). Use FileUpload only for files larger than your current Discord upload limit. |
@@ -58,7 +58,7 @@ Sends files you attach to a host of your choosing instead of Discord, and puts t
 - Zipline, E-Z Host, Nest, Catbox (with your userhash), Litterbox, 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader (multipart, binary or JSON body; its URL and ErrorMessage templates), WebDAV (Nextcloud and ownCloud share links, or the plain file) and any other server you give, with a dotted path into its JSON answer.
 - Not Encrypting.host (it needs a random password, and a plugin has no random source) and not S3-compatible storage (it needs request signing the plugin doesn't do).
 - filebin bin names are a hash of the time and the file, not random: someone who guesses both could find the bin.
-- Catbox stays the default host (Equicord's is Zipline, which needs a server of your own first). Auto Copy URL is off and Insert URL into Chat Input is on by default, so the port behaves as it did; Equicord's defaults are the other way round.
+- Zipline is the default host, as in Equicord, and it needs a server of your own first: until you set its address nothing uploads (pick another host to start at once). Auto Copy URL is on and Insert URL into Chat Input off, as in Equicord.
 - No fallback hosts, no APNG to GIF, no CORS proxy, no upload timeout and no way to tell picked, pasted or dropped files apart (Bypass Discord Upload Button, Auto Upload Pasted Files): the plugin system's upload hook and http.fetch don't carry them. The Discord limit is the size you set (10 MB by default), not detected.
 - The embed proxy is discord.nfp.is only. ShareX configs are pasted (Validate checks one), not imported from a file.
 - Your own server's, Zipline's, WebDAV's and ShareX's hosts are allowed in a dialog the first time, since the manifest can't list them.

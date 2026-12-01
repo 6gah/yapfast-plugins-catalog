@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.file-upload",
   "name": "File Upload",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sends files you attach to a host of your choosing instead of Discord, and puts the link in your message: Zipline, E-Z Host, Nest, Catbox, Litterbox (files that expire), 0x0.st, GoFile, tmpfiles.org, buzzheavier, temp.sh, filebin, PixelVault, PixelDrain, a ShareX custom uploader, WebDAV (Nextcloud, ownCloud) or your own server. Only files over a size you set, or every file. A port of Equicord's FileUpload.",
   "authors": [
     "6gah"
@@ -46,7 +46,7 @@
       "type": "select",
       "label": "Upload service",
       "description": "Choose where FileUpload sends new files.",
-      "default": "catbox",
+      "default": "zipline",
       "options": [
         {
           "value": "zipline",
@@ -540,14 +540,14 @@
       "type": "bool",
       "label": "Auto copy URL",
       "description": "Automatically copy the uploaded file URL to clipboard.",
-      "default": false
+      "default": true
     },
     {
       "key": "insert",
       "type": "bool",
       "label": "Insert URL into chat input",
       "description": "After upload, insert the resulting URL into the current chat input. Off, the file leaves the message and only its link is copied or shown.",
-      "default": true
+      "default": false
     },
     {
       "key": "angle",

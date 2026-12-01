@@ -11,7 +11,7 @@ Shows when someone last wrote in this server or DM, on their profile: the date o
 | Setting | |
 | --- | --- |
 | On the full profile | Switch, on by default. Look up and show their last message when the full profile (or the profile beside a DM) opens. This is the original's User Profile Modal. |
-| On the small card | Not shown / A button to look it up / Look up automatically (default: A button to look it up). The original's User Popouts. Discord limits how often it can be searched, so by default the card waits for a press; Automatically searches every time a card opens, which can run into that limit. |
+| On the small card | Not shown / A button to look it up / Look up automatically (default: Look up automatically). The original's User Popouts. Like the original, it searches as soon as a card opens; Discord limits how often it can be searched, so a press-to-look-up button is a choice too. |
 | Section title | string, default Last sent Message |
 | Date format | Mar 13, 2024 / 13 Mar 2024 / 13 March 2024 / March 13, 2024 / 13.03.2024 / 13/03/2024 (day first) / 03/13/2024 (month first) / 2024-03-13 (default: Mar 13, 2024) |
 | Weekday before the date | Switch, off by default |
@@ -34,7 +34,7 @@ Shows when someone last wrote in this server or DM, on their profile: the date o
 ## What differs from the original
 
 - The date defaults to Mar 13, 2024, the style of Yapfast's own Member Since line on the same profile; the other styles are a choice.
-- The original adds its section to the user popout and the profile modal and searches Discord as soon as either opens. Discord limits how often an account may search, so here the full profile (and the profile beside a DM) searches once when it opens, the small card waits for a Look up press unless you set it to automatic, lookups are asked one at a time, and each is kept (5 minutes, 30 minutes, 2 hours or until Yapfast closes) so opening the profile again asks nothing.
+- The original adds its section to the user popout and the profile modal and searches Discord as soon as either opens. Discord limits how often an account may search, so here the full profile (and the profile beside a DM) searches once when it opens, the small card searches when it opens too (a Look up press is a choice), lookups are asked one at a time, and each is kept (5 minutes, 30 minutes, 2 hours or until Yapfast closes) so opening the profile again asks nothing.
 - The original asks the search for the newest message by the person in the server or in the DM; this does the same through Yapfast's message search (`from:` the person, newest first). In a DM it searches the open conversation; a profile opened with no server and no open DM draws nothing.
 - needs-host-API: messages.search include_nsfw. The original asks Discord to include age-restricted channels; Yapfast's search call can't, so a person whose last message is in an age-restricted channel may show an older date or ---.
 - The original's section is Discord's own look with a keypad icon; this one is drawn in Yapfast's own profile section style, with a calendar icon, the date as a link that shows the message (as the original's press does) and the channel name (#channel, or Direct Messages) in its tooltip, as the original's icon tooltip does.

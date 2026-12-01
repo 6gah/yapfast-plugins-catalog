@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.gif-provider-switcher",
   "name": "GIF Provider Switcher",
-  "version": "1.0.0",
-  "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and puts the GIF's link in your message or sends it. It needs your own free API key for the provider you choose. Heads up: what you search for is sent to Tenor or Giphy, with your key. A port of Vencord's GifProviderSwitcher.",
+  "version": "1.0.1",
+  "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and sends the GIF you pick. It uses the original's own access to both, so it needs no key. Heads up: what you search for is sent to Tenor or Giphy. A port of Vencord's GifProviderSwitcher.",
   "authors": [
     "6gah"
   ],
@@ -37,9 +37,10 @@
       "media2.giphy.com",
       "media3.giphy.com",
       "media4.giphy.com",
-      "tenor.googleapis.com",
       "media.tenor.com",
-      "c.tenor.com"
+      "c.tenor.com",
+      "api.tenor.com",
+      "media1.tenor.com"
     ]
   },
   "settings": [
@@ -68,7 +69,7 @@
       "key": "both",
       "type": "bool",
       "label": "Several providers",
-      "description": "Search Tenor and Giphy together and show both their GIFs, as Equicord's Providers select with both picked. Each needs its key below.",
+      "description": "Search Tenor and Giphy together and show both their GIFs, as Equicord's Providers select with both picked.",
       "default": false,
       "when": {
         "enable": {
@@ -78,36 +79,18 @@
       }
     },
     {
-      "key": "tenor_key",
-      "type": "string",
-      "label": "Tenor API key",
-      "description": "Free from the Google Cloud console (Tenor API v2).",
-      "default": "",
-      "max_length": 100,
-      "placeholder": "Paste your Tenor API key"
-    },
-    {
-      "key": "giphy_key",
-      "type": "string",
-      "label": "Giphy API key",
-      "description": "Free from developers.giphy.com.",
-      "default": "",
-      "max_length": 100,
-      "placeholder": "Paste your Giphy API key"
-    },
-    {
       "key": "when_picked",
       "type": "select",
       "label": "When you pick a GIF",
-      "default": "insert",
+      "default": "send",
       "options": [
-        {
-          "value": "insert",
-          "label": "Add to my message"
-        },
         {
           "value": "send",
           "label": "Send it at once"
+        },
+        {
+          "value": "insert",
+          "label": "Add to my message"
         }
       ]
     },
@@ -123,9 +106,13 @@
       "key": "rating",
       "type": "select",
       "label": "Content rating",
-      "description": "Giphy's rating, and Tenor's closest filter.",
-      "default": "pg-13",
+      "description": "Giphy's rating, and Tenor's closest filter. The original asks for no rating at all.",
+      "default": "any",
       "options": [
+        {
+          "value": "any",
+          "label": "Any"
+        },
         {
           "value": "g",
           "label": "G"

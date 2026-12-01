@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.streaks",
   "name": "Streaks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Counts how many days in a row you and someone in a DM have both written, and shows it after their name in chat. A port of Equicord's Streaks, kept on this computer.",
   "authors": [
     "6gah"
@@ -74,15 +74,6 @@
       "min": 1,
       "max": 365,
       "description": "In days."
-    },
-    {
-      "key": "offset",
-      "type": "integer",
-      "label": "Day Starts At",
-      "description": "Hours from UTC where your day starts and ends: a day counts from midnight in this zone.",
-      "default": 0,
-      "min": -12,
-      "max": 14
     }
   ]
 }
