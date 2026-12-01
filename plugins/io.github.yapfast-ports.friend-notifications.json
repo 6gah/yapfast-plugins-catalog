@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/friend-notifications",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "835455f0257080e5a7e86312e0f64a292ab286695fa3a66a25b2d1db95af8a56",
   "category": "Notifications",
   "tags": [

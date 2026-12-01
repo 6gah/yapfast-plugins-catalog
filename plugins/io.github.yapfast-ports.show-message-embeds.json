@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-message-embeds",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "00cbf02aa626cdb2ae624df34223f5049543ef5920511eb85a97fec3fbeffa52",
   "category": "Chat",
   "tags": [

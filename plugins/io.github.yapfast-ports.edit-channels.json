@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/edit-channels",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "77f0d1b2661bc7225d3741cf15bfb8d737bd5faf832abe80e668b14fc04235b8",
   "category": "Servers",
   "tags": [

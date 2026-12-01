@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/send-timestamps",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "c14c7e8e185a8f8997df4dc9e462ee62ca9bd796c13adc91ab840dd2d4a8bc47",
   "category": "Chat",
   "tags": [

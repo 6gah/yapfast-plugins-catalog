@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/read-all-notifications-button",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "7332c3bdb67e5c06a3e714c659d512ef6e87b46dfbb1dbb5baa2b84d4f11ad64",
   "category": "Notifications",
   "tags": [

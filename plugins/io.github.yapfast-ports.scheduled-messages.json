@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/scheduled-messages",
-  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
+  "rev": "f4a3c386a3bdcb707dac1aba8cebce8857b02b4c",
   "sha256": "07f46fc8eb7652b9254cb76f228666c169d4fc50dc3771c6d17cf7781f6ca18c",
   "category": "Chat",
   "tags": [
