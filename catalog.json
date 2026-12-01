@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "a9140c83fb5a802d38c8e12016ad7700052b4774",
+  "ports_sha": "7d1d863e0418b8768c608b176d5cd2378dc87e76",
   "plugins": [
     {
       "kind": "plugin",
@@ -20454,15 +20454,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.spotify-controls",
       "name": "Spotify Controls",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Adds a Spotify player above the account panel: the song's cover, title, artists and album, a seek bar, and shuffle, previous, play, next and repeat, as Vencord's SpotifyControls. Control needs Spotify Premium.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/spotify-controls",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "aea9d82c08a85c85add207beedfca745daa7081968c39e4f7f3b4e28880d8c15",
+      "rev": "26950789ea1028b3f1be056c7dfa6592e4bf0fea",
+      "sha256": "44bf88ef818a7a58a300a20a330991bad0db255208f8da284928d1af0a6d4ad9",
       "category": "Music",
       "tags": [
         "spotify",
@@ -20541,6 +20541,7 @@
           }
         }
       },
+      "changes": "The player stays while a song is paused (Play, the time frozen) and goes after five minutes, as Vencord's does.",
       "port": {
         "original": [
           {
@@ -20586,6 +20587,7 @@
           "Not from BD's SpotifyControls: the Activity Status toggle button (a plugin can't turn activity sharing on or off) and the separate small and big player choices (Yapfast has one player)."
         ],
         "notes": [
+          "Like Vencord's, the player stays while the song is paused (Play, the time frozen) and goes after five minutes paused, or when Spotify shows no song. Discord drops the shared activity on a pause, so Yapfast keeps the last song and asks Spotify's player state what it is.",
           "Yapfast makes the Spotify calls with the link Discord lends; the plugin never sees a token. Control needs Spotify Premium, and Spotify's refusal is shown as a toast.",
           "Its own Spotify sign-in (oauth.login) isn't used: Yapfast takes the app's client ID from the manifest, so it needs an app registered by the plugin's author, and the token Discord lends already works."
         ],
