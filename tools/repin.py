@@ -2,7 +2,7 @@
 """Rebuilds this catalog from the ports repo, and pins it.
 
     tools/repin.py sync --ports PATH --sha SHA [--only a,b]
-    tools/repin.py pin [--rev REV] [--repo URL]
+    tools/repin.py pin [--rev REV] [--repo URL] [--all]
 
 sync copies each port's built package out of the ports repo at one commit into
 packages/<name>/: the manifest, the module, icon.webp, the pictures and sounds the
@@ -20,6 +20,12 @@ that commit, so run it after the commit that holds the packages. The commit
 that holds the entries changes no package file, so the pin still holds. It
 refuses to run while packages/ has uncommitted changes, because then the pin
 would name files the commit doesn't hold.
+
+An entry's rev moves only when its package did. pin keeps the rev an entry already
+has while packages/<name> holds the same files at that commit as now, and pins a
+package whose files changed (or that is new) to the newest commit that touched its
+folder, so a plugin whose module didn't change doesn't look updatable to people who
+have it installed. --all pins every entry to REV, the old behaviour.
 
 --repo is where the entries say the packages are (default: this catalog's github
 address). A local clone's file:// address works for trying the catalog in an app
@@ -181,12 +187,34 @@ def entry(folder, rev, repo, is_verified):
     return listed, port
 
 
+def package_rev(name, rev, old):
+    """The commit one package is pinned to: the one it already has while its files
+    haven't changed since, else the newest commit at or before `rev` that touched
+    its folder (so the pin names a commit that holds exactly these files)."""
+    folder = f"packages/{name}"
+    if old:
+        try:
+            git("cat-file", "-e", f"{old}^{{commit}}")
+            if not git("diff", "--name-only", old, rev, "--", folder).strip():
+                return old
+        except subprocess.CalledProcessError:
+            pass
+    newest = git("log", "-1", "--format=%H", rev, "--", folder).strip()
+    return newest or rev
+
+
 def pin(args):
     dirty = git("status", "--porcelain", "--", "packages").strip()
     if dirty:
         sys.exit("packages/ has uncommitted changes; commit them first so the pin names what the commit holds:\n" + dirty)
     rev = git("rev-parse", args.rev).strip()
     ok = verified()
+    olds = {}
+    for old in (ROOT / "plugins").glob("*.json"):
+        try:
+            olds[old.stem] = json.loads(old.read_text()).get("rev", "")
+        except ValueError:
+            pass
     for stale in (ROOT / "plugins").glob("*.json"):
         stale.unlink()
     for stale in (ROOT / "icons").glob("*.webp"):
@@ -194,8 +222,13 @@ def pin(args):
     (ROOT / "plugins").mkdir(exist_ok=True)
     (ROOT / "icons").mkdir(exist_ok=True)
     catalog, ids = [], []
+    moved = 0
     for folder in sorted(PACKAGES.iterdir()):
-        listed, port = entry(folder, rev, args.repo, folder.name in ok)
+        manifest_id = json.loads((folder / "yapfast-plugin.json").read_text())["id"]
+        old = olds.get(manifest_id, "")
+        at = rev if args.all else package_rev(folder.name, rev, old)
+        moved += at != old
+        listed, port = entry(folder, at, args.repo, folder.name in ok)
         ids.append(listed["id"])
         (ROOT / "plugins" / f"{listed['id']}.json").write_text(json.dumps(listed, indent=2) + "\n")
         shutil.copy2(folder / "icon.webp", ROOT / "icons" / f"{listed['id']}.webp")
@@ -209,7 +242,7 @@ def pin(args):
     (ROOT / "catalog.json").write_text(
         json.dumps({"version": 1, "ports_sha": sha, "plugins": catalog}, indent=2) + "\n"
     )
-    print(f"{len(catalog)} plugins pinned at {rev}")
+    print(f"{len(catalog)} plugins pinned, {moved} with a new rev (head is {rev})")
 
 
 def main():
@@ -224,6 +257,7 @@ def main():
     b = sub.add_parser("pin")
     b.add_argument("--rev", default="HEAD")
     b.add_argument("--repo", default=REPO)
+    b.add_argument("--all", action="store_true", help="pin every entry to REV")
     b.set_defaults(run=pin)
     args = parser.parse_args()
     args.run(args)

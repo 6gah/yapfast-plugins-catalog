@@ -12,7 +12,7 @@ plugins/ID.json, icons/ID.webp and index.json are what yapfast's marketplace rea
 
 catalog.json is the same entries in one file with the credits, for people and tools.
 
-tools/repin.py rebuilds all of that from the ports repo.
+tools/repin.py rebuilds all of that from the ports repo. an entry's rev only moves when its own package changed, so a plugin you have installed doesn't show an update just because another one was updated.
 
 ## trying it in yapfast
 
