@@ -18300,19 +18300,19 @@
       "api": 1,
       "id": "io.github.yapfast-ports.show-badges-in-chat",
       "name": "Show Badges In Chat",
-      "version": "2.0.0",
-      "description": "Shows a person's badges beside their name in chat, the member list and the DM list: Discord's profile badges (Nitro, HypeSquad, Early Supporter and the rest) and the Vencord and Equicord donor and contributor badges, each kind shown or hidden and put in order. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
+      "version": "1.0.0",
+      "description": "Shows who someone is in a server beside their name in chat: OWNER, ADMIN, MOD and BOT, and their top role, as small badges. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/show-badges-in-chat",
-      "rev": "390f0ceb05c17e921d65bf68824518169327ea2b",
-      "sha256": "1bb70af8502afd46ad533c10bf6025cb17b3221d264102a5880bcd707c5612f2",
+      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "sha256": "e3a75f5dbf44c91dedfab9fb37108b2322c032e548cc59dbd9f21d02ea6d5f61",
       "category": "Appearance",
       "tags": [
         "badges",
-        "profile"
+        "roles"
       ],
       "ported_from": [
         {
@@ -18333,19 +18333,10 @@
       "permissions": {
         "capabilities": [
           "people.read",
-          "servers.read",
-          "channels.decorate",
-          "storage",
-          "network",
-          "images.web"
+          "servers.read"
         ],
-        "network": [
-          "badges.vencord.dev",
-          "badge.equicord.org",
-          "equicord.org"
-        ]
+        "network": []
       },
-      "changes": "profile badges (nitro, hypesquad, early supporter, donor and contributor) as pictures beside the name in chat, the member list and the dm list",
       "port": {
         "original": [
           {
@@ -18368,25 +18359,17 @@
         "category": "Appearance",
         "tags": [
           "badges",
-          "profile"
+          "roles"
         ],
         "icon": {
           "symbol": "star",
           "colour": "#d4559a"
         },
         "differs": [
-          "The badge pictures are drawn by Yapfast: Discord's own pictures from its CDN through Yapfast's picture store, and the Vencord and Equicord donor pictures from the hosts those lists name. This needed a small host addition (a badge may carry pictures, each with its own words on hover); a host without it refuses the badges and shows none.",
-          "Discord's profile badges come from Yapfast's own profile read (`people.badges`), the badges Discord's profile card shows, with Discord's own names on hover, one person at a time and kept for 30 days as BetterDiscord's cache is. Equicord reads the badge flags and the Nitro tier from the user object, which a plugin doesn't see; Discord's profile list is a superset, so the badges BetterDiscord shows beyond them (Active Developer, Server Booster, quests, Originally known as) are in the `Discord profile badges` kind, each with its own `where` setting as BetterDiscord's per-badge chat, member list and DM list columns are.",
-          "The layout row where badges are dragged to order and clicked to hide is a position number and a show switch for each of the six kinds (Equicord's own six, with its default positions); equal positions keep Equicord's order. Plugin settings can't draw a drag row.",
-          "BetterDiscord's three per-badge columns (chat, member list, DM list) are one `where` choice for each Discord badge, and its three header switches are `Show badges in`.",
-          "The DM list shows badges on one-to-one DMs only (a group DM has no one person), and the member list shows what the member list asks for: scrolled into view.",
-          "Not in this port, on purpose: the more-user-tags port draws staff, bot and role tags (OWNER, ADMIN, MOD, BOT, the top role), and show-roles-in-chat draws role names; the first version of this port invented those as its own badges, which the original never had and which doubled up with more-user-tags. They and their four switches are gone; the old keys are ignored.",
-          "BetterDiscord's `Reset cached Badge Data` button is a switch that turns itself off after it clears the cache."
+          "No badge pictures: the original's whole look is Discord's profile badge pictures after the name, and here they are text badges. Yapfast has no read of Discord's profile badges (Nitro, HypeSquad, early supporter) or the Equicord and Vencord donor and contributor badges, so it shows server badges (OWNER, ADMIN, MOD, BOT and the top role) as text badges after the name, at most three, in a fixed order rather than the original's drag-to-reorder row.",
+          "It knows a member once the member list has shown them, since the list's questions carry their roles, ownership and permissions."
         ],
-        "status": "ported",
-        "notes": [
-          "Equicord's contributor lists are its `Devs` and `EquicordDevs` ids as of commit 8d63e96 (src/ids.rs); a later contributor shows after the list is refreshed in a new version of this port."
-        ]
+        "status": "ported"
       }
     },
     {

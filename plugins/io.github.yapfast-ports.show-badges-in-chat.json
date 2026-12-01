@@ -3,19 +3,19 @@
   "api": 1,
   "id": "io.github.yapfast-ports.show-badges-in-chat",
   "name": "Show Badges In Chat",
-  "version": "2.0.0",
-  "description": "Shows a person's badges beside their name in chat, the member list and the DM list: Discord's profile badges (Nitro, HypeSquad, Early Supporter and the rest) and the Vencord and Equicord donor and contributor badges, each kind shown or hidden and put in order. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
+  "version": "1.0.0",
+  "description": "Shows who someone is in a server beside their name in chat: OWNER, ADMIN, MOD and BOT, and their top role, as small badges. A port of Equicord's and BetterDiscord's ShowBadgesInChat.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/show-badges-in-chat",
-  "rev": "390f0ceb05c17e921d65bf68824518169327ea2b",
-  "sha256": "1bb70af8502afd46ad533c10bf6025cb17b3221d264102a5880bcd707c5612f2",
+  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "sha256": "e3a75f5dbf44c91dedfab9fb37108b2322c032e548cc59dbd9f21d02ea6d5f61",
   "category": "Appearance",
   "tags": [
     "badges",
-    "profile"
+    "roles"
   ],
   "ported_from": [
     {
@@ -36,17 +36,8 @@
   "permissions": {
     "capabilities": [
       "people.read",
-      "servers.read",
-      "channels.decorate",
-      "storage",
-      "network",
-      "images.web"
+      "servers.read"
     ],
-    "network": [
-      "badges.vencord.dev",
-      "badge.equicord.org",
-      "equicord.org"
-    ]
-  },
-  "changes": "profile badges (nitro, hypesquad, early supporter, donor and contributor) as pictures beside the name in chat, the member list and the dm list"
+    "network": []
+  }
 }

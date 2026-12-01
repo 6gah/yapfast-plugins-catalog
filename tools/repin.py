@@ -33,6 +33,11 @@ its package since the rev it had, in lowercase, without the "Name 1.2.3:" lead.
 --changes NAME=TEXT (NAME is the package folder) writes that line by hand instead.
 An entry whose rev stayed keeps the line it had; a package nobody changed has none.
 
+tools/held.json holds plugins back: {"<plugin id>": "<rev>"}. A held plugin is listed as
+the package at that rev holds it (its version, module and files), not as packages/
+holds it now, and its rev stays there until the line is taken out of held.json. It is
+how an update waits for the Yapfast build that can run it.
+
 --repo is where the entries say the packages are (default: this catalog's github
 address). A local clone's file:// address works for trying the catalog in an app
 before it is pushed.
@@ -238,6 +243,23 @@ def changes_line(name, old, at):
     return line
 
 
+def held():
+    path = ROOT / "tools/held.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def package_at(name, rev, into):
+    """packages/<name> as the commit `rev` holds it, extracted under `into`."""
+    archive = pathlib.Path(into) / f"{name}.tar"
+    subprocess.run(
+        ["git", "-C", str(ROOT), "archive", "--format=tar", "-o", str(archive), rev, f"packages/{name}"],
+        check=True,
+    )
+    with tarfile.open(archive) as tar:
+        tar.extractall(into, filter="data")
+    return pathlib.Path(into) / "packages" / name
+
+
 def pin(args):
     dirty = git("status", "--porcelain", "--", "packages").strip()
     if dirty:
@@ -266,10 +288,22 @@ def pin(args):
     (ROOT / "icons").mkdir(exist_ok=True)
     catalog, ids = [], []
     moved = 0
+    holds = held()
+    hold_dir = pathlib.Path(tempfile.mkdtemp())
     for folder in sorted(PACKAGES.iterdir()):
         manifest_id = json.loads((folder / "yapfast-plugin.json").read_text())["id"]
         old = olds.get(manifest_id, "")
         at = rev if args.all else package_rev(folder.name, rev, old)
+        if manifest_id in holds:
+            at = holds[manifest_id]
+            moved += at != old
+            listed, port = entry(package_at(folder.name, at, hold_dir), at, args.repo, folder.name in ok)
+            ids.append(listed["id"])
+            (ROOT / "plugins" / f"{listed['id']}.json").write_text(json.dumps(listed, indent=2) + "\n")
+            shutil.copy2(hold_dir / "packages" / folder.name / "icon.webp", ROOT / "icons" / f"{listed['id']}.webp")
+            catalog.append({**listed, "port": port})
+            print(f"held {manifest_id} at {at[:9]} ({listed['version']})")
+            continue
         moved += at != old
         listed, port = entry(folder, at, args.repo, folder.name in ok)
         line = by_hand.get(folder.name) or (
@@ -290,6 +324,7 @@ def pin(args):
     (ROOT / "catalog.json").write_text(
         json.dumps({"version": 1, "ports_sha": sha, "plugins": catalog}, indent=2) + "\n"
     )
+    shutil.rmtree(hold_dir, ignore_errors=True)
     print(f"{len(catalog)} plugins pinned, {moved} with a new rev (head is {rev})")
 
 
