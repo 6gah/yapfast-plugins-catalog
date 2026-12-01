@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/fast-delete-channels",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "781da75e6a109b29a8575d89265095266579fb1a9e5f659e478ce596a5331544",
   "category": "Servers",
   "tags": [
@@ -28,7 +28,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/fast-delete-channels",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.fast-delete-channels.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "keybinds",

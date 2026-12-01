@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/voice-join-messages",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "0f9e0395138f388d0478707c33a05768257d9cc4d60cf0053df6bf89bd7a15f6",
   "category": "Voice",
   "tags": [

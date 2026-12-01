@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/typing-indicator",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "94b8fe09e1a26078513d80a370e4a11d64595cfdbfc4f0fcd113c1a577e9364c",
   "category": "Notifications",
   "tags": [
@@ -28,7 +28,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/typing-indicator",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.typing-indicator.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "messages.read",

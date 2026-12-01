@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/notification-volume",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "1dab762b9e913c1625ecf749c7d0122bbf4b509db43e488d2d547ce29396a9c1",
   "category": "Notifications",
   "tags": [
@@ -32,7 +32,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/notification-volume",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.notification-volume.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "notifications.intercept",

@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/wait-for-slot",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "3546c8a35bbd9524b6475dfd5d4ff72008c3900b66621e053afcd79c13b9ddd9",
   "category": "Voice",
   "tags": [
@@ -28,7 +28,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/wait-for-slot",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.wait-for-slot.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "servers.read",

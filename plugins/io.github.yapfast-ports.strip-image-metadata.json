@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/strip-image-metadata",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "b8443a15005b7ae4fbc2fe96e96b2b36a5456a5b0bd686b9af018281c431b967",
   "category": "Privacy",
   "tags": [
@@ -23,7 +23,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/strip-image-metadata",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.strip-image-metadata.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "uploads.intercept",

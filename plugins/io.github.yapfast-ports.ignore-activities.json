@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/ignore-activities",
-  "rev": "b1f7bc20cf7e4726b126ac5e554a4c9842c1429d",
+  "rev": "0c8ab3003e29b8228478003b0801366bdfa3427e",
   "sha256": "213aaa1b397678d18a91f6358a9591652f8981cda255f63b0f8cecb16adb8084",
   "category": "Privacy",
   "tags": [
@@ -28,7 +28,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog#path=packages/ignore-activities",
   "license": "GPL-3.0-or-later",
   "icon": "icons/io.github.yapfast-ports.ignore-activities.webp",
-  "verified": false,
+  "verified": true,
   "permissions": {
     "capabilities": [
       "presence.write",
