@@ -21,13 +21,11 @@
     "colour": "#e08a3c"
   },
   "differs": [
-    "A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report. So there is one click per report (an added letter) or one Backspace sound (a shorter text), not one per key: no separate sound for Caps Lock, Enter or the arrow keys (the osu! pack's), and none for Space on its own.",
-    "Nothing is played for text you leave in the box without typing. Quiet On Send (on by default) keeps the box being emptied by a send from sounding like a delete.",
-    "Added: Delete Sound, which turns the Backspace sound off so a delete uses the typing click."
+    "Yapfast doesn't tell a plugin when a sound has finished playing, so the random pick doesn't lean away from a sound that is still playing (the original keeps three copies of each sound and prefers one that isn't). Sounds still overlap, as the original's copies do."
   ],
   "notes": [
     "Downloads its sounds from raw.githubusercontent.com (Equicord's Equibored repository) when it starts, as the original does; the network permission is for that host only. The OperaGX and osu! recordings are not bundled.",
-    "This reads what you type in the message box (the drafts permission) to know when to click; it keeps none of it."
+    "Hears every key you press while a Yapfast window is in front (the keys.read permission), as the original's listener on the whole page does, to know which sound to play; keys pressed in other apps never reach it, it is never told the characters you type, and it keeps none of it."
   ],
   "status": "ported",
   "import": {

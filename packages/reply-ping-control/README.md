@@ -18,7 +18,7 @@ Decide which replies ping their author, person by person and server by server. Y
 ## Permissions
 
 - `messages.intercept`: can change what you send
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `messages.read`: reads your messages
 - `people.read`: reads people's profiles
 - `servers.read`: reads server details

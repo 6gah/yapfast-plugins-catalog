@@ -29,7 +29,7 @@ A ghost button at the foot of the server rail counts the direct messages you hav
 - `servers.read`: reads server details
 - `storage`: keeps its own data
 - `ui.modify`: can change Yapfast's interface
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 
 ## What differs from the original
 

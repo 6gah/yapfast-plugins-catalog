@@ -28,7 +28,7 @@ Draws a card under a message for each Steam Workshop item it links to, from the 
 
 - `messages.read`: reads your messages
 - `messages.filter`: can hide messages from you
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `images.web`: shows pictures from the sites it lists
 - `open.app`: opens other apps
 - hosts: `doggybootsy.com`, `images.steamusercontent.com`

@@ -49,7 +49,7 @@ Sends files you attach to a host of your choosing instead of Discord, and puts t
 ## Permissions
 
 - `uploads.intercept`: can read and change files you upload, or send them to another site instead
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `clipboard.write`: copy text to your clipboard when you click something in it
 - hosts: `catbox.moe`, `litterbox.catbox.moe`, `0x0.st`, `api.e-z.host`, `nest.rip`, `upload.gofile.io`, `tmpfiles.org`, `w.buzzheavier.com`, `temp.sh`, `filebin.net`, `pixelvault.co`, `pixeldrain.com`
 

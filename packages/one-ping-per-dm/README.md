@@ -17,7 +17,7 @@ After the first message of a DM you haven't read, the rest of that conversation'
 
 ## Permissions
 
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `storage`: keeps its own data
 - `servers.read`: reads server details
 - `people.read`: reads people's profiles

@@ -37,7 +37,7 @@ Hides what your notifications say, so a message never shows on a screen someone 
 
 ## Permissions
 
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `voice.read`: sees your calls
 - `servers.read`: reads server details
 - `keybinds`: offers actions you can bind to keys; it never sees your keys

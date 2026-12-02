@@ -26,7 +26,7 @@ Adds an indicator on a channel's row in the channel list while someone is typing
 - `messages.read`: reads your messages
 - `servers.read`: reads server details
 - `people.read`: reads people's profiles
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 
 ## What differs from the original
 

@@ -19,7 +19,7 @@ A tab of its own in the emoji and sticker picker with sticker and emoji packs fr
 
 ## Permissions
 
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `images.web`: shows pictures from the sites it lists
 - `messages.send`: can send messages as you
 - `messages.attach`: sends files it makes with the messages it sends, as you

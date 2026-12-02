@@ -23,7 +23,7 @@ Rename a channel, a category or a DM for your own eyes, and give it a colour. Ri
 - `servers.read`: reads server details
 - `messages.read`: reads your messages
 - `messages.filter`: can hide messages from you
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 - `ui.modify`: can change Yapfast's interface
 - `storage`: keeps its own data
 

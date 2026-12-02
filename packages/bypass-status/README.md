@@ -18,7 +18,7 @@ Lets chosen people, servers, channels and group chats still notify you while you
 
 ## Permissions
 
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `storage`: keeps its own data
 - `servers.read`: reads server details
 - `people.read`: reads people's profiles

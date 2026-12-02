@@ -21,7 +21,7 @@ Queue for a full voice channel: when someone leaves it and a spot is free, a not
 - `voice.read`: sees your calls
 - `voice.control`: changes your microphone, speakers, their volumes and noise suppression, and can join or leave calls for you
 - `audio.play`: plays sounds and speech
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `raw.githubusercontent.com`
 
 ## What differs from the original

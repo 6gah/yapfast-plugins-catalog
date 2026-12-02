@@ -26,6 +26,7 @@ Go Live at any frame rate from 1 to 120 and at any of Yapfast's resolutions, fro
 
 - `voice.read`: sees your calls
 - `voice.control`: changes your microphone, speakers, their volumes and noise suppression, and can join or leave calls for you
+- `voice.screen`: can share your screen or a window in calls without asking you each time; you're asked the first time
 - `storage`: keeps its own data
 
 ## What differs from the original
@@ -37,3 +38,4 @@ Go Live at any frame rate from 1 to 120 and at any of Yapfast's resolutions, fro
 - Changing the pick during a live share doesn't retune it on the spot (the original does, throttled a second). Yapfast starts a share only when none is running, so while you share the button reads Restart live: it stops the share and starts a new one at the new pick (on Wayland the system asks again what to share). needs-host-API: voice.set_stream_quality (retune a live share without stopping it).
 - Sharing at a high frame rate takes a fast connection and a strong computer; the port warns in its dialog and doesn't cap it.
 - The button's icon is Yapfast's sparkles: it has no screen-share icon in its plugin set.
+- Go live needs Yapfast's voice.screen permission, shown in red at install; the first share asks you once, and the answer is kept (Revoke on the plugin's page).

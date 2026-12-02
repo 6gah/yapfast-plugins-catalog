@@ -60,7 +60,7 @@
     "Show Role Color has nothing to read: a call's people carry no role colour for a plugin, so names are drawn in Yapfast's own ink. It isn't offered. needs-host-API: voice person role colour.",
     "The people are listed again over your account because Yapfast's sidebar voice rows take no plugin drawing on this host, so the times can't hang on the sidebar's own rows as Equicord's do (needs-host-API: ui.mark_row on the sidebar voice rows). The times are therefore always shown by default, since a grey clock alone adds nothing at a glance.",
     "Show Without Hover off draws a clock icon with the time as its tooltip beside each name, as Equicord's tooltip icon does.",
-    "At most 24 people are listed (the account strip takes 64 cells).",
+    "At most 20 people are listed, then \"and N more\" (Yapfast takes 64 rows and cells for the strip, three for each person; 24 was refused whole, so a call of 22 or more others showed nothing).",
     "Added: the format select has a third choice (Equicord's colon-only 30:23:00:42), the people list uses Yapfast's own list rows with the friends' avatars.",
     "Format has the original's two forms (30:23:00:42 and 30d 23h 0m 42s); an earlier version of this port had a third '30d 23:00:42' form of its own, dropped for parity (a saved 'compact' still reads as 30:23:00:42). Show seconds and Always show the time default off like Equicord's."
   ],

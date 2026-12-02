@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.random-voice",
   "name": "Random Voice",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Adds a button near mute that joins a random voice channel with people in it, and a keybind. A port of Equicord's RandomVoice.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -10,7 +10,7 @@
   "source": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/random-voice",
   "wasm": "plugin.wasm",
   "activation": {"on": ["startup", "event:voice_state"]},
-  "permissions": {"capabilities": ["keybinds", "people.read", "relationships.read", "servers.read", "voice.read", "voice.control"]},
+  "permissions": {"capabilities": ["keybinds", "people.read", "relationships.read", "servers.read", "voice.read", "voice.control", "voice.camera", "voice.screen"]},
   "keybinds": [{"action": "random", "label": "Join a random voice channel"}],
   "settings": [
     {"key": "servers_mode", "type": "select", "label": "Servers searched", "description": "Which servers the button looks in. Direct message calls are never picked.", "default": "all",

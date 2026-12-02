@@ -19,7 +19,7 @@ Shows the crowd-sourced DeArrow title and thumbnail under messages that link to 
 ## Permissions
 
 - `messages.read`: reads your messages
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - `images.web`: shows pictures from the sites it lists
 - hosts: `sponsor.ajay.app`, `dearrow-thumb.ajay.app`

@@ -17,7 +17,7 @@ Makes desktop notifications more informative: the title says who wrote, who they
 
 ## Permissions
 
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `servers.read`: reads server details
 - `storage`: keeps its own data
 

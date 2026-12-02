@@ -30,6 +30,8 @@ Starts a screenshare as soon as you join a call, or on a key of your own. Yapfas
 - `storage`: keeps its own data
 - `voice.read`: sees your calls
 - `voice.control`: changes your microphone, speakers, their volumes and noise suppression, and can join or leave calls for you
+- `voice.screen`: can share your screen or a window in calls without asking you each time; you're asked the first time
+- `voice.camera`: can turn on your camera in calls without asking you each time; you're asked the first time
 
 ## What differs from the original
 
@@ -41,3 +43,4 @@ Starts a screenshare as soon as you join a call, or on a key of your own. Yapfas
 - The original's Equicord Toolbox entry that turns the plugin on or off is a second keybind here ("Turn Instant Screenshare on or off", with a toast); the switch is also the first setting.
 - Added: Quality (resolution and frame rate for the share it starts; 0 and "the one you used last" leave them to Yapfast) and "Where a share starts" (servers and channels, only these or all except these).
 - Starts only once the call is connected, once per call until you leave it, and not for a call that was already up when the plugin started. Cost: one voice.go_live request per call you join, one voice.state read per key press, nothing else.
+- Sharing needs Yapfast's voice.screen permission (voice.camera for a camera or capture card), shown in red at install; the first share asks you once, and the answer is kept (Revoke on the plugin's page). The original runs inside Discord and asks nothing.

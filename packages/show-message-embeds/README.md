@@ -20,6 +20,7 @@ Adds a message menu row that shows the embeds of the links in a message that hav
 - `messages.read`: reads your messages
 - `messages.filter`: can hide messages from you
 - `images.web`: shows pictures from the sites it lists
+- `net.any`: can send your data to any website
 - hosts: `images-ext-1.discordapp.net`, `images-ext-2.discordapp.net`
 
 ## What differs from the original
@@ -30,3 +31,4 @@ Adds a message menu row that shows the embeds of the links in a message that hav
 - The embeds come from discord.unfurl, the call Discord's own client makes before sending a link, so a link Discord cannot unfurl shows nothing and says 'No embeds found'. YouTube, x.com and TikTok links are matched against a message's embeds as the original's normaliseUrl names them. The original also hides the Remove row for a link not in the text; here every message offers it.
 - A link Discord gave an embed (video or image) is drawn as the card with its words and its picture or thumbnail; a video is its still, not a player. Pictures are drawn only from Discord's CDN and its two image proxies (images-ext-1 and images-ext-2.discordapp.net), which the manifest lists; any other host is left out.
 - Added: 'Most links per message', 'Show pictures', 'Remove Embed row' and 'Say when it fails' (the original has no settings). A lookup is one discord.unfurl call per use of the menu row, never automatic.
+- discord.unfurl has Discord's servers open each link as you, so Yapfast checks the links' hosts as it checks the plugin's own requests. The links in a message can be on any site, so the port declares net.any, a powerful permission: it needs Settings > Plugins > Advanced > Allow powerful plugins, a red box ticked at install, and your yes the first time it looks a link up. Without it, Show Embed says the lookup was refused.

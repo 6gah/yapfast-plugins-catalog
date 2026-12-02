@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when it starts it downloads its click sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.
+Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: it hears every key you press while Yapfast is in front, and when it starts it downloads its sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.
 
 **Port of** [KeyboardSounds](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/keyboardSounds) (Equicord, by HypedDomi, Etorix, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
@@ -12,23 +12,19 @@ Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when 
 | --- | --- |
 | Volume | slider, default 100. Volume of the keyboard sounds. |
 | Sound Pack | OperaGX / osu! (default: OperaGX). Sound pack to use. |
-| Delete Sound | Switch, on by default. A different sound when you delete |
-| Quiet On Send | Switch, on by default. Stay quiet when the box is emptied by sending |
 
 ## Permissions
 
-- `drafts.read`: reads what you type before you send it, and the drafts you left
+- `keys.read`: sees which keys you press anywhere in Yapfast (not what you type into other apps)
 - `audio.play`: plays sounds and speech
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `raw.githubusercontent.com`
 
 ## What differs from the original
 
-- A plugin is told what the message box holds after you type, not which key you pressed, and a burst of fast keys is one report. So there is one click per report (an added letter) or one Backspace sound (a shorter text), not one per key: no separate sound for Caps Lock, Enter or the arrow keys (the osu! pack's), and none for Space on its own.
-- Nothing is played for text you leave in the box without typing. Quiet On Send (on by default) keeps the box being emptied by a send from sounding like a delete.
-- Added: Delete Sound, which turns the Backspace sound off so a delete uses the typing click.
+- Yapfast doesn't tell a plugin when a sound has finished playing, so the random pick doesn't lean away from a sound that is still playing (the original keeps three copies of each sound and prefers one that isn't). Sounds still overlap, as the original's copies do.
 
 ## Notes
 
 - Downloads its sounds from raw.githubusercontent.com (Equicord's Equibored repository) when it starts, as the original does; the network permission is for that host only. The OperaGX and osu! recordings are not bundled.
-- This reads what you type in the message box (the drafts permission) to know when to click; it keeps none of it.
+- Hears every key you press while a Yapfast window is in front (the keys.read permission), as the original's listener on the whole page does, to know which sound to play; keys pressed in other apps never reach it, it is never told the characters you type, and it keeps none of it.

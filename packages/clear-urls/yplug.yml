@@ -1,6 +1,10 @@
 # Clear URLs: tracking parameters from the ClearURLs rules are stripped from links you send (and edit); mentions
 # stay untouched; /clean-url shows the result without sending; "Say when a link was cleaned" is optional.
+# The rules come from ClearURLs' own list, fetched when the plugin starts as the original does; the sandbox has no
+# network, so the answer is a short list in the same format (the global rules for ga_* and srsltid).
 room: general
+net:
+  "https://raw.githubusercontent.com/ClearURLs/Rules/master/data.min.json": {status: 200, body: {providers: {globalRules: {urlPattern: ".*", completeProvider: false, rules: ["(?:%3F)?ga_[a-z_]+", "(?:%3F)?srsltid"], referralMarketing: [], rawRules: [], exceptions: [], redirections: [], forceRedirection: false}}}}
 steps:
   - send: "look https://example.com/page?ga_source=x&srsltid=y&id=7 ok"
   - assert: {wire_contains: "look https://example.com/page?id=7 ok", wire_not_contains: "srsltid"}

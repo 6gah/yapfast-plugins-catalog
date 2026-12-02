@@ -44,9 +44,10 @@ steps:
   - setting: {key: place, value: account}
   - setting: {key: show_button, value: false}
   - setting: {key: show_button, value: true}
-  # sounds on: Discord's sound is asked for by name (no "playing a sound" line while Yapfast can't play it)
+  # sounds on: Discord's sound by name (audio.play_builtin) plays as Yapfast's own, and the line says whose it is
   - setting: {key: play_disable, value: true}
   - menu: {target: user, of: Wren, row: "Toggle Game Activity"}
-  - assert: {no_fault: true}
+  - wait: 300
+  - assert: {ui_contains: "Game Activity Toggle plugin is playing a sound", no_fault: true}
   - disable
   - assert: {no_fault: true, no_leftovers: true}

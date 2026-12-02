@@ -18,7 +18,7 @@ A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with tr
 
 ## Permissions
 
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `images.web`: shows pictures from the sites it lists
 - `messages.send`: can send messages as you
 - `storage`: keeps its own data

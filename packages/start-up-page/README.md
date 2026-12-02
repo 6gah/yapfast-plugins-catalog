@@ -20,7 +20,7 @@ Choose which page Yapfast opens to when it starts: Home, a direct message or gro
 ## Permissions
 
 - `servers.read`: reads server details
-- `startup.open`: uses startup.open
+- `startup.open`: opens a conversation or page of its choice when Yapfast starts
 
 ## What differs from the original
 

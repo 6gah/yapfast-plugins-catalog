@@ -40,7 +40,7 @@ Slash commands for dice, coins, choices, a magic 8-ball, random numbers, cat and
 
 - `messages.intercept`: can change what you send
 - `messages.send`: can send messages as you
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `api.thecatapi.com`, `api.thedogapi.com`
 
 ## What differs from the original

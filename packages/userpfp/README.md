@@ -19,7 +19,7 @@ Custom avatars for people, from the shared UserPFP database and from a list of y
 ## Permissions
 
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - `open.app`: opens other apps
 - hosts: `userpfp.github.io`

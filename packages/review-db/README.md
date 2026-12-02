@@ -18,7 +18,7 @@ Review other users: see what people wrote about someone on ReviewDB, from a User
 
 ## Permissions
 
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `people.read`: reads people's profiles
 - `servers.read`: reads server details
 - `storage`: keeps its own data

@@ -21,7 +21,7 @@ Shows people's pronouns beside their names in chat, from their Discord profile (
 
 - `people.read`: reads people's profiles
 - `messages.read`: reads your messages
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `pronoundb.org`
 
 ## What differs from the original

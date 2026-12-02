@@ -18,7 +18,7 @@ Opens the channel you were in when you last closed Yapfast. A port of Vencord's 
 
 - `servers.read`: reads server details
 - `storage`: keeps its own data
-- `startup.open`: uses startup.open
+- `startup.open`: opens a conversation or page of its choice when Yapfast starts
 
 ## What differs from the original
 

@@ -30,7 +30,7 @@ Shows the accounts someone has linked to their Discord (Steam, Spotify, GitHub a
 ## Permissions
 
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - `open.app`: opens other apps
 - `clipboard.write`: copy text to your clipboard when you click something in it

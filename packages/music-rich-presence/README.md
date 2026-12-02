@@ -39,7 +39,7 @@ Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-comp
 - `activity.set`: shows an activity of its own on your profile, which everyone who sees you on Discord sees
 - `activity.read`: sees which game you're playing as you start and stop it, even when you hide it
 - `spotify.control`: sees and controls what your Spotify plays
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `images.web`: shows pictures from the sites it lists
 - `open.app`: opens other apps
 - hosts: `ws.audioscrobbler.com`, `www.last.fm`, `lastfm.freetls.fastly.net`, `api.listenbrainz.org`, `musicbrainz.org`, `coverartarchive.org`, `*.archive.org`, `i.ytimg.com`, `api-v2.soundcloud.com`

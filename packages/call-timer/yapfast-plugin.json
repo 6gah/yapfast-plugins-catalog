@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.call-timer",
   "name": "Call Timer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows how long everyone else in your voice call has been there, since you saw them join, over your account. Yapfast's own voice panel already shows how long you have been in the call. A port of Vencord's and Equicord's CallTimer and BetterDiscord's CallTimeCounter and AllCallTimeCounter.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",

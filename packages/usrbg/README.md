@@ -16,7 +16,7 @@ Shows the free custom profile banners people set through USRBG. Each person is l
 ## Permissions
 
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - hosts: `usrbg.is-hardly.online`
 

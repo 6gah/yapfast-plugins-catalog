@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.show-message-embeds",
   "name": "Show Message Embeds",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds a message menu row that shows the embeds of the links in a message that have none (a suppressed or never-unfurled link), and one that hides a message's embeds for you. A port of Equicord's ShowMessageEmbeds.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -12,7 +12,7 @@
   "limits": { "memory_pages": 48 },
   "activation": { "on": ["startup", "menu", "decorate"] },
   "permissions": {
-    "capabilities": ["messages.read", "messages.filter", "images.web"],
+    "capabilities": ["messages.read", "messages.filter", "images.web", "net.any"],
     "network": ["images-ext-1.discordapp.net", "images-ext-2.discordapp.net"]
   },
   "menus": [

@@ -51,9 +51,9 @@ Shows a person's badges beside their name in chat, the member list and the DM li
 
 - `people.read`: reads people's profiles
 - `servers.read`: reads server details
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 - `storage`: keeps its own data
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `images.web`: shows pictures from the sites it lists
 - hosts: `badges.vencord.dev`, `badge.equicord.org`, `equicord.org`
 

@@ -31,13 +31,13 @@ Plays a 🗿 sound effect whenever a moyai emoji is sent or reacted in your curr
 - `servers.read`: reads server details
 - `audio.play`: plays sounds and speech
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `raw.githubusercontent.com`
 
 ## What differs from the original
 
 - Not here: the original also plays it when a moyai voice effect is used, which Yapfast doesn't tell plugins about.
-- The original plays the sound from Equibored's moyai.mp3, or moyai.wav for HD. So does this, downloaded from raw.githubusercontent.com when it first plays and kept while Yapfast runs. Yapfast plays a plugin's sound up to 512 KB, and the HD recording is 759 KB, so with Quality on HD the normal recording plays instead and the plugin says so once. Yapfast plays an MP3 only in a build with Discord's media stack.
+- The original plays the sound from Equibored's moyai.mp3, or moyai.wav for HD. So does this, downloaded from raw.githubusercontent.com when it first plays and kept while Yapfast runs (the HD recording, 776,686 bytes, is kept by Yapfast and played from there). Yapfast plays an MP3 only in a build with Discord's media stack.
 - Added: a pause between sounds (off by default), switches for messages, reactions, your own and bots, and a /moyai command that plays the sound.
 - Its Volume is a 0 to 100 slider instead of 0 to 1.
 - The 300 ms gap between the booms of one message is the original's; each message counts on its own.

@@ -22,6 +22,7 @@ Adds a key you choose for turning your camera on and off in a call, in Settings 
 - `keybinds`: offers actions you can bind to keys; it never sees your keys
 - `voice.read`: sees your calls
 - `voice.control`: changes your microphone, speakers, their volumes and noise suppression, and can join or leave calls for you
+- `voice.camera`: can turn on your camera in calls without asking you each time; you're asked the first time
 
 ## What differs from the original
 
@@ -29,4 +30,5 @@ Adds a key you choose for turning your camera on and off in a call, in Settings 
 - The original listens for a typed key (a list of key codes) plus Ctrl, Shift and Alt settings on the whole page. Yapfast plugins never see keys: the port offers a Toggle camera action that starts on the original's Ctrl+Shift+X (bound once, the first time the plugin is on) and you change the keys in Settings > Keybinds (listed as Toggle Video Bind: Toggle camera). So the key, Ctrl, Shift and Alt settings are gone. Importing the original's settings keeps nothing for that reason.
 - The original flips Discord's video-enabled flag even outside a call. Yapfast has no such flag: the key reads the call (voice.state) and turns the camera on or off in the call you are in (voice.set_camera). Outside a call it does nothing, and by default says so in a toast (a setting turns that off).
 - Added: an optional toast saying the camera went on or off (off by default, as the original is silent).
-- Uses voice.state (voice.read) and voice.set_camera (voice.control): two requests per key press, nothing otherwise; no polling or timers.
+- Uses voice.state (voice.read) and voice.set_camera (voice.camera to turn it on, voice.control to turn it off): two requests per key press, nothing otherwise; no polling or timers.
+- Turning the camera on needs Yapfast's voice.camera permission, shown in red at install; the first time the key turns it on, Yapfast asks you once, and the answer is kept (Revoke on the plugin's page). The original runs inside Discord and asks nothing.

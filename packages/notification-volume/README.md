@@ -20,7 +20,7 @@ Set a separate volume for message notification sounds, as a share of the Notific
 
 ## Permissions
 
-- `notifications.intercept`: sees your notifications about messages and can change them, keep them back or show them through Do Not Disturb
+- `notifications.intercept`: sees your notifications about messages and can change them, add buttons to them, keep them back or show them through Do Not Disturb
 - `servers.read`: reads server details
 - `storage`: keeps its own data
 

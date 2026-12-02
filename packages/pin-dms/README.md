@@ -33,7 +33,7 @@ Pin direct messages and group chats into named, coloured categories at the top o
 
 - `servers.read`: reads server details
 - `messages.read`: reads your messages
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 - `ui.modify`: can change Yapfast's interface
 - `storage`: keeps its own data
 

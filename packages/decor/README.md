@@ -17,7 +17,7 @@ Shows the custom avatar decorations people set with Decor, the free decoration l
 ## Permissions
 
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - hosts: `decor.fieryflames.dev`
 

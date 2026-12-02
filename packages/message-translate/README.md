@@ -27,7 +27,7 @@ Translates the messages you read into your language, under each message, as they
 
 ## Permissions
 
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `messages.read`: reads your messages
 - `servers.read`: reads server details
 - `people.read`: reads people's profiles

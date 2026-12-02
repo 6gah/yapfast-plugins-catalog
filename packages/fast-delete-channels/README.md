@@ -24,7 +24,7 @@ A key shows a trash button on the channel list's rows; pressing one deletes that
 - `keybinds`: offers actions you can bind to keys; it never sees your keys
 - `servers.read`: reads server details
 - `servers.manage`: can change servers you manage
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 
 ## What differs from the original
 

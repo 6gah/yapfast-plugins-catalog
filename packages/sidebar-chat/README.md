@@ -26,7 +26,7 @@ Open a channel, thread or DM beside the conversation you are in, from its menu (
 - `servers.read`: reads server details
 - `people.read`: reads people's profiles
 - `keybinds`: offers actions you can bind to keys; it never sees your keys
-- `startup.open`: uses startup.open
+- `startup.open`: opens a conversation or page of its choice when Yapfast starts
 
 ## What differs from the original
 

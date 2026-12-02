@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.keyboard-sounds",
   "name": "Keyboard Sounds",
-  "version": "1.1.0",
-  "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when it starts it downloads its click sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
+  "version": "1.2.0",
+  "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: it hears every key you press while Yapfast is in front, and when it starts it downloads its sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
   "authors": [
     "6gah"
   ],
@@ -16,12 +16,14 @@
   },
   "activation": {
     "on": [
-      "event:composer_change"
+      "startup",
+      "event:key_down",
+      "event:key_up"
     ]
   },
   "permissions": {
     "capabilities": [
-      "drafts.read",
+      "keys.read",
       "audio.play",
       "network"
     ],
@@ -55,20 +57,6 @@
           "label": "osu!"
         }
       ]
-    },
-    {
-      "key": "delete",
-      "type": "bool",
-      "label": "Delete Sound",
-      "description": "A different sound when you delete",
-      "default": true
-    },
-    {
-      "key": "clear",
-      "type": "bool",
-      "label": "Quiet On Send",
-      "description": "Stay quiet when the box is emptied by sending",
-      "default": true
     }
   ]
 }

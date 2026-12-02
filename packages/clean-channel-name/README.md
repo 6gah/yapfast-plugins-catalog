@@ -20,7 +20,7 @@ Removes emoji and decoration from channel and category names in the sidebar, so 
 ## Permissions
 
 - `servers.read`: reads server details
-- `channels.decorate`: uses channels.decorate
+- `channels.decorate`: marks, explains or hides rows in your channel list, the people in voice channels and the room in split view, and hears rows you drag beside the conversation
 - `ui.modify`: can change Yapfast's interface
 - `storage`: keeps its own data
 

@@ -26,7 +26,7 @@ Saves your favourite GIFs to a file you choose: every one, or only the ones that
 
 - `media.read`: reads attachments and pictures
 - `files.save`: saves files where you choose
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `*.tenor.com`, `*.giphy.com`, `*.imgur.com`
 
 ## What differs from the original

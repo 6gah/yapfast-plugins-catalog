@@ -22,7 +22,7 @@ Plays animal crossing animalese for every message that arrives in the conversati
 - `messages.read`: reads your messages
 - `servers.read`: reads server details
 - `audio.play`: plays sounds and speech
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `raw.githubusercontent.com`
 
 ## What differs from the original

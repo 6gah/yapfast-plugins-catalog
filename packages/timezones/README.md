@@ -26,7 +26,7 @@ Shows the local time of users in profiles and message headers. Set someone's tim
 ## Permissions
 
 - `storage`: keeps its own data
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `people.read`: reads people's profiles
 - hosts: `timezone.creations.works`
 

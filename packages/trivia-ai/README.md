@@ -21,7 +21,7 @@ A message's menu row, Answer with AI, that sends the message (and as many before
 
 ## Permissions
 
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `messages.read`: reads your messages
 - `servers.read`: reads server details
 - `messages.send`: can send messages as you

@@ -27,7 +27,7 @@ Displays a user's public GitHub repositories in their profile: a GitHub Reposito
 ## Permissions
 
 - `people.read`: reads people's profiles
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `storage`: keeps its own data
 - `open.app`: opens other apps
 - hosts: `api.github.com`

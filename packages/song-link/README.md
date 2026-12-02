@@ -45,7 +45,7 @@ Under a Spotify, Apple Music, YouTube Music or Tidal link, shows buttons that op
 ## Permissions
 
 - `messages.read`: reads your messages
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - `open.app`: opens other apps
 - `storage`: keeps its own data
 - hosts: `api.song.link`

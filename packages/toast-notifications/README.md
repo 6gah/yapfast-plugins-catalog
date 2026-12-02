@@ -27,6 +27,7 @@ Show a pop-up toast in Yapfast for messages in your DMs, in channels you list, f
 
 ## What differs from the original
 
+- Friend server notifications start off, the owner's choice.
 - Yapfast already sends a desktop notification for DMs and mentions while Yapfast isn't in front (Settings > Notifications, crates/yapfast-iced/src/settings/pages/notifications.rs; a click opens the conversation), so this port sends no system notification and shows its toast only while you're in Yapfast ('Also while Yapfast isn't in front' shows it then too). It adds only what Yapfast lacks: the in-app toast, channels you list and friends' messages in servers.
 - Yapfast draws a plugin's toast bottom right and takes it away after a few seconds, so the original's position, timeout (with its progress bar and pause on hover) and opacity settings are not here. Several at once are flat rows with a divider between, in one toast.
 - The message is a row (avatar, name, text) rather than Discord's own message, so no timestamp, name colour, embeds or pictures; a click opens the message rather than the channel, and right-click doesn't mark it read. A server's message has the original's header line (the server's icon, “Server › #channel”), all small bold on one line rather than the channel in the muted colour.

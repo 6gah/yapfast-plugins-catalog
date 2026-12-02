@@ -30,7 +30,7 @@ Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and 
 - `messages.intercept`: can change what you send
 - `servers.read`: reads server details
 - `storage`: keeps its own data
-- `network`: uses network
+- `network`: connects to the sites it lists, and can have Discord open links to them as you
 - hosts: `raw.githubusercontent.com`
 
 ## What differs from the original
