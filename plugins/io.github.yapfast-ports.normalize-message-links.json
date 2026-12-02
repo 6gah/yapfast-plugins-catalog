@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.normalize-message-links",
   "name": "Normalize Message Links",
-  "version": "1.0.0",
-  "description": "Takes ptb. and canary. out of Discord message links you send, so they open for everyone. A port of Equicord's NormalizeMessageLinks.",
+  "version": "1.0.1",
+  "description": "Yapfast's Copy Message Link already gives a plain discord.com link, with no ptb. or canary. in it, which is all the original does (Equicord's NormalizeMessageLinks changes what Copy Message Link copies), so this port has nothing left to change. It stays so the original's name is found, and does nothing.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/normalize-message-links",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "f7aafba9d69984da9a1bf1ffeb167a5d5fffbb249c0ac470a52ef806734a6d8a",
+  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "sha256": "525178497c0b9bcc4c46b8a1b5d3155fa4504666a862f9f8cc6dd34b166ba038",
   "category": "Chat",
   "tags": [
     "links",
@@ -29,9 +29,8 @@
   "icon": "icons/io.github.yapfast-ports.normalize-message-links.webp",
   "verified": true,
   "permissions": {
-    "capabilities": [
-      "messages.intercept"
-    ],
+    "capabilities": [],
     "network": []
-  }
+  },
+  "changes": "the send-side rewrite is removed; copy message link is already discord.com"
 }

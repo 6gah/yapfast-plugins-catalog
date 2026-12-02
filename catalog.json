@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "ba50035bd00e0698fb9ee408e130d54eb7fd0280",
+  "ports_sha": "5a7315b83bcc4010cac51ec55b4bc768f343a6b8",
   "plugins": [
     {
       "kind": "plugin",
@@ -599,15 +599,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.auto-dnd-while-playing",
       "name": "Auto DND While Playing",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Switches your status (Do Not Disturb by default) while a game runs and puts it back when the game closes. Pick the status, what comes back and after how long, and which games count, by allow or block list. A port of Vencord's and Equicord's AutoDNDWhilePlaying and BetterDiscord's AutoDNDOnGame and GameZen.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/auto-dnd-while-playing",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "367b7cced22fe6db1d5289036d9a2c7f4dffdc37e541c3721e65014b8524d559",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "a3c199967d85f2542b5c5bc18e9b941012632cc961efdc66fd2d8a52512292dc",
       "category": "Activity",
       "tags": [
         "status",
@@ -663,6 +663,7 @@
           }
         }
       },
+      "changes": "set online on startup and the limit of changes in ten minutes, as betterdiscord",
       "port": {
         "original": [
           {
@@ -718,9 +719,9 @@
           "needs-host-API: game details in game_start (state, details, application id): GameZen's League of Legends rule (only 'In Game', not the lobby) needs the game's state, which the event doesn't carry, and BetterDiscord's list is by application id; here the list is by game name.",
           "Games are listed by name, as GameZen's list is, because game_start carries only a name. Instead of typing every name, the plugin's page lists the games Yapfast has seen you play with a switch each (BetterDiscord's Games List), and lets you add one by name. Whether the list means 'only these' or 'all but these' is the new Which games count setting (BetterDiscord switches games off, GameZen ignores listed ones, Vencord has no list).",
           "Games are the ones Yapfast sees, with its own detection and Discord's, and game_start comes whether or not the game is shared on your profile. The originals look at Discord's presence, so a hidden game didn't count in BetterDiscord's.",
-          "BetterDiscord's Back to Online Delay and GameZen's three-second wait are two settings, Wait before switching and Wait before switching back (the original had no wait before switching, GameZen a fixed three seconds). BetterDiscord's Set Online on Startup became Put the status back after a restart: it puts back the status this plugin replaced, rather than forcing Online.",
-          "BetterDiscord's limit of five automatic changes in ten minutes isn't here; the waits stop the flicker, and the plugin changes your status twice per game session at most. Vencord's Invisible rule is the setting Leave Invisible alone, on by default.",
-          "Added: the status to put back (the one before, or Online, Idle, Do Not Disturb, Invisible), Keep a status I changed myself, the toast switch (BetterDiscord's Show Notification) with Yapfast's own toast, and a settings page with the game list. The plugin sleeps with no game running and polls nothing; a restart while a game had switched the status is picked up after 20 seconds."
+          "BetterDiscord's Back to Online Delay and GameZen's three-second wait are two settings, Wait before switching and Wait before switching back (the original had no wait before switching, GameZen a fixed three seconds). BetterDiscord's Set Online on Startup is Set Online on Startup here, on by default, and BetterDiscord's limit of five automatic changes in ten minutes is Most automatic changes in ten minutes (5, and 0 for no limit).",
+          "Added: the status to put back (the one before, as Vencord, or Online, as BetterDiscord, Idle, Do Not Disturb, Invisible), Keep a status I changed myself, the toast switch (BetterDiscord's Show Notification) with Yapfast's own toast, and a settings page with the game list. The plugin sleeps with no game running and polls nothing; ",
+          "Set Online on Startup can only act when Yapfast can read your status: if account.me doesn't carry it, the plugin does nothing at start (BetterDiscord always reads it). needs-host-API: a documented own-status read"
         ],
         "status": "ported",
         "import": {
@@ -2866,15 +2867,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.clear-urls",
       "name": "ClearURLs",
-      "version": "1.0.0",
-      "description": "Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and the like, under Settings > Messages): ClearURLs' rules for 205 sites, referral tags, redirect links, and parameters of your own to always keep or remove, with a choice of where it works. The rule list comes inside the plugin (ClearURLs' own), so nothing is downloaded. A port of Vencord's and Equicord's ClearURLs and BetterDiscord's LinkCleaner, trimmed to what Yapfast doesn't do itself.",
+      "version": "1.0.1",
+      "description": "Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and the like, under Settings > Messages): ClearURLs' rules for 205 sites, referral tags, redirect links, and parameters of your own to always keep or remove, with a choice of where it works. The rule list is ClearURLs' own, fetched from GitHub each time the plugin starts, as Vencord's does. A port of Vencord's and Equicord's ClearURLs and BetterDiscord's LinkCleaner, trimmed to what Yapfast doesn't do itself.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/clear-urls",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "010bdf3c06b3f2930faab1148e274c53a4b5492e6318ef51435f3ada224e746e",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "03b1863e10e61e2d518e9b6134e2d4b18832fb4d1caaa9d2e84631cc5321857c",
       "category": "Chat",
       "tags": [
         "privacy",
@@ -2911,10 +2912,14 @@
         "capabilities": [
           "messages.intercept",
           "servers.read",
-          "storage"
+          "storage",
+          "network"
         ],
-        "network": []
+        "network": [
+          "raw.githubusercontent.com"
+        ]
       },
+      "changes": "fetches the rules at start from the original's address and matches anywhere in a name",
       "port": {
         "original": [
           {
@@ -2967,11 +2972,11 @@
           "colour": "#4f7be8"
         },
         "differs": [
-          "The rule list (ClearURLs' data.min.json, 205 sites, snapshot of 2026-11-29) is carried inside the plugin and not downloaded when the plugin starts, as Vencord and LinkCleaner do. It updates with the plugin.",
+          "The rule list is fetched from ClearURLs' data.min.json on GitHub when the plugin starts, as Vencord does. If it can't be fetched, nothing is cleaned until the plugin starts again (the original's start fails the same way).",
           "Yapfast already removes tracking from links you send: Settings > Messages 'Remove tracking from links you send' (on by default) takes out utm_ tags, fbclid, gclid, dclid, gbraid, wbraid, msclkid, yclid, twclid, ttclid, li_fat_id, mc_cid, mc_eid, _hsenc, _hsmi, mkt_tok and igshid on any site, si on YouTube and Spotify, igsh on Instagram, s, t and ref_src on X, and share_id and utm_name on Reddit, in new messages and edits. So this port doesn't have its own 'Clean links I send' switch, and the rules for those parameters were cut from its copy of ClearURLs' list (the generic ones, and site rules that only repeat them: YouTube gclid, Instagram igshid, onet.pl utm_, deeplearning.ai _hsenc and _hsmi). It adds only what Yapfast doesn't do: the rest of ClearURLs' list (the other generic parameters such as ga_, _ga, _gl, srsltid, spm and mc_tc, and the rules for 200 sites), referral and affiliate tags, redirect links, links in code, your own parameters to keep or remove, sites to skip, and where it works.",
           "Yapfast's own removal can't be switched off per parameter: a parameter in 'Parameters to always keep' still goes if Yapfast's own switch removes it (utm_ tags, fbclid, gclid and the others above). To keep one of those, turn that switch off in Settings > Messages and let this plugin's rules do the cleaning.",
           "The link test on the page and /clean-url show only what this plugin does; Yapfast's own removal of the parameters above isn't shown there.",
-          "A rule matches a parameter's whole name, as ClearURLs itself does. Vencord tests it anywhere in the name, which also removes harmless parameters (the rule ei would take out height); this port does not.",
+          "Match whole parameter names is a setting, off: a rule matches a parameter anywhere in its name, as Vencord does (the rule ei also takes out height). On, a rule matches only the whole name, as ClearURLs itself does.",
           "Added: Clean links in edits too (Vencord and Equicord do; LinkCleaner does not), Leave code alone, Mend broken queries (LinkCleaner's repair, on), Say when a link was cleaned, Sites to leave alone, Parameters to always keep and always remove (by name or regular expression, for one site or every site), a Where picker (everywhere except, or only in, the servers and channels you pick), a link test on the page and /clean-url.",
           "Parameters you keep are sent byte for byte as typed: the original rewrites the whole query, changing %20 to + and so on.",
           "Referral tags and redirect links are ClearURLs features neither Vencord nor LinkCleaner use; they are switches here, off by default so it behaves like them.",
@@ -2981,7 +2986,7 @@
           "needs-host-API: decoration.replace_text. The originals only clean what you send; cleaning the links in messages you read would need a plugin to replace a message's words as shown, which Yapfast can't do, so it isn't here."
         ],
         "notes": [
-          "Cleaning happens only on this device, before the message is sent: nothing about your links is looked up or sent anywhere.",
+          "Cleaning happens on this device, before the message is sent: your links are never sent anywhere. Only the public rule list is downloaded, from raw.githubusercontent.com, each time the plugin starts.",
           "Cleaning only changes your own messages; links others send you are shown as they sent them."
         ],
         "status": "ported"
@@ -9232,15 +9237,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.instant-screenshare",
       "name": "Instant Screenshare",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/instant-screenshare",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "6f51652269b63fa0a207fc004b3b359c8b8c5004569ea95314990fb222b0de45",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "6c91e6fbb7873ab4a9e50a779ff200d24a38571760b057fb7c3179d9bb5914f8",
       "category": "Voice",
       "tags": [
         "voice",
@@ -9293,6 +9298,7 @@
           }
         }
       },
+      "changes": "skips stage channels and stops a running share, as the original",
       "port": {
         "original": [
           {
@@ -9322,7 +9328,7 @@
           "The original starts Discord's own stream with a source you pick in its settings (a screen, a window, or a camera or capture card). Here 'What to share' picks screen, window or camera and 'Name to look for' picks which by part of its title or name; 'Include audio' is All, the window's program, or none. On Wayland the system's own dialog still opens each time a share starts, whatever is named. 'The one you picked last' leaves it to Yapfast's Go Live menu.",
           "Auto mute and Auto deafen are left out: Yapfast has no call for muting or deafening your account (voice.set changes volumes and devices only). Settings > Voice & Video already has \"Turn on your microphone when you join a call\" (crates/yapfast-iced/src/settings/voice.rs:470) for joining muted. needs-host-API: voice.set_mute / voice.set_deafen",
           "\"Only start with the keybind when Discord is focused\" is left out: Yapfast's keybinds can run while another window has the focus (docs/keybinds.md, the Wayland portal and X11 sections), and plugins can't read whether Yapfast has the focus. needs-host-API: window focus state",
-          "The original skips stage channels and channels where you may not stream. The port starts a share in every call and shows a toast with Discord's or the host's reason when it is refused. It skips a call where you are already sharing; the original would stop that share.",
+          "The original skips stage channels (the port does too, from rooms.list) and channels where you may not stream. Yapfast does not tell plugins your permission in a channel, so the port tries and shows a toast with Discord's or the host's reason when it is refused. needs-host-API: your permissions in a channel",
           "The original's keybind is a Discord keybind added to its Keybinds page and needs a restart; here it is a Yapfast keybind (Settings > Keybinds, \"Instant Screenshare: Start or stop a screenshare\") that works at once once the setting is on (pressed while it is off, it shows a toast saying so), and starts a share when none runs and stops it when one does.",
           "The original's Equicord Toolbox entry that turns the plugin on or off is a second keybind here (\"Turn Instant Screenshare on or off\", with a toast); the switch is also the first setting.",
           "Added: Quality (resolution and frame rate for the share it starts; 0 and \"the one you used last\" leave them to Yapfast) and \"Where a share starts\" (servers and channels, only these or all except these).",
@@ -13072,15 +13078,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.music-rich-presence",
       "name": "Music Rich Presence",
-      "version": "1.0.0",
-      "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song about every 20 seconds (three requests a minute) and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
+      "version": "1.0.1",
+      "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song every 16 seconds, as Vencord's does and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/music-rich-presence",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "bc9e9cc9f94feb8cae335205919eea59746b2e462c6f2342b8adbd9b6850a77d",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "19808865b8e734208f6d67fad3e1328af9031a34603013a8126669533f1a55ec",
       "category": "Music",
       "tags": [
         "activity",
@@ -13175,6 +13181,7 @@
           }
         }
       },
+      "changes": "clears on the first failed check, checks every 16 seconds, writes Unknown for no album",
       "port": {
         "original": [
           {
@@ -13235,15 +13242,14 @@
           "Vencord's choice of what the member list shows (artist, track or nothing) isn't here: needs-host-API: activity.set status_display_type.",
           "Hide With Spotify follows Yapfast's own Spotify (spotify_state), and Hide With Any Game follows the games Yapfast sees you play (game_start and game_stop); a plugin can't read the other activities on your presence, so another app's listening activity doesn't hide it (needs-host-API: presence.activities).",
           "Last.fm's logo and the placeholder come from Vencord's Discord application (assets lastfm-small, lastfm-large, listenbrainz-small, placeholder). BetterDiscord's own application and its Platform choice (Last.fm, YouTube, SoundCloud, Deezer as the small icon) aren't used: an activity has one application.",
-          "A failed request clears the presence after three in a row (about a minute), not at once as Vencord does, and the service is asked less often after each failure (up to every 16th check), so a network blip doesn't make the presence flicker or hammer the API.",
-          "ListenBrainz keeps the album empty when the scrobble has none, where Vencord writes \"Unknown\".",
-          "Added: how often to check (15 to 300 seconds; Vencord checks every 16 and BetterDiscord every 20), Count A Scrobble As Playing For (BetterDiscord's Deezer fix as a setting, 0 to 30 minutes), Second Line (Vencord's artist, or BetterDiscord's artist - album, or the album), Show Time Played (BetterDiscord's timestamp, off), a Now playing row at the top of the settings, and a page with the Last.fm key link.",
+          "Added: how often to check (15 to 300 seconds; Vencord checks every 16, the default, and BetterDiscord every 20), Count A Scrobble As Playing For (BetterDiscord's Deezer fix as a setting, 0 to 30 minutes), Second Line (Vencord's artist, or BetterDiscord's artist - album, or the album), Show Time Played (BetterDiscord's timestamp, off), a Now playing row at the top of the settings, and a page with the Last.fm key link.",
           "Buttons are Vencord's profile button plus BetterDiscord's song, YouTube and SoundCloud ones; an activity takes two, so the first two that apply show. The YouTube button costs one more request (the song's Last.fm page) for each new song and is off here (BetterDiscord has it on).",
           "A ListenBrainz-compatible server isn't in the manifest's host list: Yapfast asks you to allow it the first time, as it does for any host a plugin didn't name (Vencord asks to change its content security policy and restart).",
-          "Not possible: a plugin can't name a free host for requests in its manifest (needs-host-API: a network host named by a setting), so the dialog above is the way."
+          "Not possible: a plugin can't name a free host for requests in its manifest (needs-host-API: a network host named by a setting), so the dialog above is the way.",
+          "Added: Failed Checks Before The Presence Clears (1 as in Vencord) and Ask Less Often After A Failure (off as in Vencord): ways to ride out a network blip."
         ],
         "notes": [
-          "Requests: one a check, every 20 seconds by default (3 a minute), none while Spotify or a game hides the presence. A new ListenBrainz song without MusicBrainz ids costs up to a MusicBrainz search and two cover lookups, kept 15 minutes; Last.fm with the YouTube button costs one page.",
+          "Requests: one a check, every 16 seconds by default (about 4 a minute), none while Spotify or a game hides the presence. A new ListenBrainz song without MusicBrainz ids costs up to a MusicBrainz search and two cover lookups, kept 15 minutes; Last.fm with the YouTube button costs one page.",
           "It reads whether Spotify is playing (Yapfast's linked Spotify) only to hide the presence, which the install review words as seeing and controlling your Spotify."
         ],
         "status": "ported",
@@ -13415,15 +13421,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.normalize-message-links",
       "name": "Normalize Message Links",
-      "version": "1.0.0",
-      "description": "Takes ptb. and canary. out of Discord message links you send, so they open for everyone. A port of Equicord's NormalizeMessageLinks.",
+      "version": "1.0.1",
+      "description": "Yapfast's Copy Message Link already gives a plain discord.com link, with no ptb. or canary. in it, which is all the original does (Equicord's NormalizeMessageLinks changes what Copy Message Link copies), so this port has nothing left to change. It stays so the original's name is found, and does nothing.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/normalize-message-links",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "f7aafba9d69984da9a1bf1ffeb167a5d5fffbb249c0ac470a52ef806734a6d8a",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "525178497c0b9bcc4c46b8a1b5d3155fa4504666a862f9f8cc6dd34b166ba038",
       "category": "Chat",
       "tags": [
         "links",
@@ -13441,11 +13447,10 @@
       "icon": "icons/io.github.yapfast-ports.normalize-message-links.webp",
       "verified": true,
       "permissions": {
-        "capabilities": [
-          "messages.intercept"
-        ],
+        "capabilities": [],
         "network": []
       },
+      "changes": "the send-side rewrite is removed; copy message link is already discord.com",
       "port": {
         "original": [
           {
@@ -13468,8 +13473,7 @@
           "colour": "#4f7be8"
         },
         "differs": [
-          "The original changes the link that Copy Message Link puts on the clipboard. Yapfast builds that link itself, so this port fixes message links you type or paste into a message instead: any discord.com/channels link on the ptb. or canary. host is sent on discord.com.",
-          "Added: edits, and an optional switch for discordapp.com links."
+          "The original changes the host of the link Copy Message Link puts on the clipboard. Yapfast's own Copy Message Link already builds a discord.com link whatever app you are on, so there is nothing for the port to change and it does nothing. An earlier version rewrote ptb. and canary. links in messages you send, which the original never does; that is removed."
         ],
         "status": "ported"
       }
@@ -14847,15 +14851,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.pin-dms",
       "name": "Pin DMs",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Pin direct messages and group chats into named, coloured categories at the top of your DM list. Right-click a DM and choose Pin DM to pin it, move it, or start a category; each pinned DM carries its category as a badge, with an Unpin button under the pointer, and a category can fold down to its first DM. Order a category by the last message or by hand, fold the other DMs away, and manage everything on the plugin's page. A port of PinDMs (Vencord, Equicord, BetterDiscord).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/pin-dms",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "33b194cf975668171606d81612ef5581a9d1fae71d7a8302dabcac990cec435d",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "701a1f372e6fbffc7e564a6a6bfe76345cd645b166feab2b0f25d1eb7d9c3eae",
       "category": "Appearance",
       "tags": [
         "dms",
@@ -14925,6 +14929,7 @@
           ]
         }
       },
+      "changes": "what differs now says exactly why a fold keeps one row",
       "port": {
         "original": [
           {
@@ -14973,7 +14978,7 @@
         "differs": [
           "Checked, not built in: Yapfast keeps no pinned-DM categories of its own (Discord's own pinned DMs are a different, account-wide list that stays first).",
           "Each category is a section heading on the DM home (ui.mark_row section, host-r20), with its DMs under it after Discord's own pinned DMs, and the heading folds as a category's does (the window's fold keeps the open DM and unread ones). The heading is drawn in the category's colour (ui.mark_row section_colour, host-r20), and Discord's own Direct Messages heading moves under the categories as the original moves Discord's header; the colour is also a badge after each pinned DM's name (a switch, off by default), with a pin count and the unread mentions of the category on its first DM, and a tooltip (category, how many, place). Dragging is not possible: BetterDiscord's drag and drop is the Move up / Move down rows and buttons. On a host without section headings the DMs are only sorted together and the first DM of a category carries its name as a badge.",
-          "Folding a category hides all of its DMs except the first, which stays as its stand-in with a +N badge and an Open button (the open DM always shows), where the original leaves only the header. The original's 'Can collapse DM section' hides every unpinned DM the same way, and is kept (a switch, and a row in the Pin DM window), with the open DM still shown.",
+          "Folding a category hides all of its DMs except the first, which stays as its stand-in with a +N badge and an Open button (the open DM always shows), where the original leaves only the header. Checked: ui.mark_row `hidden` can hide every row of a section, but Yapfast draws a section's heading only over a DM that is shown, so hiding the last row takes the header away too; the header's own fold (a click on it) leaves only the open and unread DMs, and a plugin can't press it. needs-host-API: keep a section's heading while all its rows are hidden, or let a plugin fold a section's heading. The original's 'Can collapse DM section' hides every unpinned DM the same way, and is kept (a switch, and a row in the Pin DM window), with the open DM still shown.",
           "Yapfast's DM menus have no submenus, so the original's Pin DMs submenu (Add Category, one row per category, Unpin DM, Move Up, Move Down) is one Pin DM row that opens a window with the same choices; BetterDiscord's 'Unpin DM' is also a button under the pointer on each pinned DM. The window is the same for a person's DM and a group chat. A person's own menu (Vencord's user-context entry) has no DM row to pin, so Pin DM is in the DM's menu only.",
           "Categories are made and edited in a window with a name and a colour (any colour, as the original's picker, with Yapfast's own row of colours); they are also managed on the plugin's page (edit, move up and down, fold, delete, each DM's move and unpin, Unpin all asks first, as BetterDiscord does).",
           "Most recent message order is the app's own: a pinned DM sorts by the last message Yapfast has seen (asked once for each of the first 25 pinned DMs at start, five at a time three seconds apart, then every new message), not by Discord's private sort. BetterDiscord's 'pinned at' order is Custom with 'A new pin goes to the start'.",
@@ -15899,15 +15904,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.reaction-timestamps",
       "name": "Reaction Timestamps",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Remembers when each reaction was added while Yapfast is open and shows it: a Reaction times row on a message's menu opens a list of each person's reaction, their name, username and the time (\"ada at 29 Nov 2026, 01:02:03\"). Only reactions added while Yapfast was open have a time, as in the original. A port of Equicord's ReactionTimestamps.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/reaction-timestamps",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "673feeacb9df4d3b07e1766302d1b4137b55ccdf535322db1bb6a1a3c1574e81",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "d6b74c036dd8fcc24e0e37abefc466fb158200eb77d0e6f95bd92c942015cc50",
       "category": "Chat",
       "tags": [
         "reactions",
@@ -15941,6 +15946,7 @@
         },
         "settings": {}
       },
+      "changes": "writes the date and time as the original's medium format, by language",
       "port": {
         "original": [
           {
@@ -15968,8 +15974,8 @@
           "Checked: not built in (View Reactions lists people but says nothing of when they reacted).",
           "The original writes \"<username> at <time>\" under each name in Discord's reaction popout. Yapfast's reaction list is its own window that a plugin can't add lines to, so the times are in a dialog opened from the message's menu (Reaction times): each person's reaction under its emoji, with their name and \"username at <time>\".",
           "As in the original, only reactions added while the plugin was running have a time (Discord never says when an older one was added), a removed reaction loses its time, and the oldest are forgotten first (2000, a setting up to 20000).",
-          "Times are local (the system's offset) in 24 or 12 hours with or without date and seconds; the original shows the browser's medium date and time.",
-          "Added: a switch to keep the times on this computer after Yapfast closes (off, as the original forgets them when it stops), the date and seconds switches and the clock choice.",
+          "Times are local (the system's offset), written as the original's medium date and time are: Nov 29, 2026, 1:02:03 AM in US English, 29 Nov 2026, 01:02:03 in the other languages (the month names are English whatever the language, since Yapfast does not give plugins the system's date formatting).",
+          "Added: a switch to keep the times on this computer after Yapfast closes (off, as the original forgets them when it stops), the date and seconds switches and the clock and date order choices (both follow the language, as the original does).",
           "The names come from people.get, one call per person the first time the dialog lists them."
         ],
         "notes": [],
@@ -17796,15 +17802,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.server-info",
       "name": "Server Info",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Adds Server Info to a server's menu and its header menu: a dialog with the server's icon and banner, owner, creation and join dates, boosts and level, members, channels, roles and features. Yapfast's own server card shows only the member and channel counts. Optionally the same facts go in a server's tooltip on the rail (Yapfast shows four lines, 200 characters in all). A port of Vencord's ServerInfo and BetterDiscord's ServerDetails.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/server-info",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "d310bb7d7e2a3c26c1eeccf444ee3c988f3092c1b0b5ba66cdd0924665423226",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "90705037048e6fca44a81b87bfa84625b8f5690bca6f2d52fcdfa2380912e6fc",
       "category": "Servers",
       "tags": [
         "servers",
@@ -17887,6 +17893,7 @@
           }
         }
       },
+      "changes": "dates as discord shows them by default",
       "port": {
         "original": [
           {
@@ -17938,9 +17945,10 @@
           "needs-host-API: servers.members (a server's member ids with the account's friends, blocked and ignored): the original's Friends, Blocked Users and Ignored Users tabs listing who of them is in the server are left out.",
           "How many members are online is not sent to plugins (abi: servers.details), so there is no Online line. The member count is what Discord last said, and shows a dash for a server never opened this session.",
           "BetterDiscord's ServerDetails is a tooltip on the server tile: ours is the Rail tooltip option (off by default), which fills Yapfast's own tile tooltip with up to 4 lines and 200 characters in all, your choice of facts. Its show-only-on-Shift, tooltip delay, width and colour options are not possible (a plugin's tooltip text takes no key state, delay, width or colour; Yapfast's tooltip follows the theme). It reads each server once at start, 5 per 0.4 s, from what Yapfast already holds.",
-          "Added: a switch for every fact in the dialog, a second set for the tooltip, the date look (3 Mar 2024, Mar 3, 2024 or 2024-03-03) with an optional time of day in your computer's time zone, the icon and banner as switches. The original shows dates in Discord's own timestamp style.",
+          "Added: a switch for every fact in the dialog, a second set for the tooltip, the date look (Discord's own by default, as the original shows; or 3 Mar 2024, Mar 3, 2024, 2024-03-03) with an optional time of day in your computer's time zone, the icon and banner as switches.",
           "The created date comes from the server's id and the owner's name from Yapfast's people lookup (friends and the open member list), then the server's member profile; an owner it cannot name shows as \"Unknown user\" (the link still opens their profile), and a tooltip leaves the Owner line out until a name is known; a server whose details Yapfast cannot read says why in the dialog.",
-          "Drawn with Yapfast's own dialog rows, badges and links in the theme's colours; the original's CSS (a three-column grid, 334 px banner, 48 px icon) is not copied."
+          "Drawn with Yapfast's own dialog rows, badges and links in the theme's colours; the original's CSS (a three-column grid, 334 px banner, 48 px icon) is not copied.",
+          "Discord's own look is written here for English only (Today at, Yesterday at, Last Friday at, then 03/03/2024 or 3/3/2024 by language): Yapfast does not give plugins the system's date formatting."
         ],
         "notes": [
           "The server card already shows member and channel counts; this adds the rest."
@@ -20997,15 +21005,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.steam-workshop-embed",
       "name": "Steam Workshop Embed",
-      "version": "1.0.0",
-      "description": "Draws a card under a message for each Steam Workshop item it links to: the item's name, picture, description, game, creators, size, dates and rating. It reads each item's public Steam page (steamcommunity.com), once for each item in half an hour, and the pictures come from Steam's picture host. A port of BetterDiscord's Steam Workshop Embed.",
+      "version": "1.0.1",
+      "description": "Draws a card under a message for each Steam Workshop item it links to, from the embed the original's own service (doggybootsy.com) answers for it: its name, author, description, counts, tags and picture. A port of BetterDiscord's Steam Workshop Embed.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/steam-workshop-embed",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "4ef3df584350c809232e132c76e7fe862ef232e67d6e46318bb0a6624f75ebe3",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "6909f5f7a485584378c4827978f6fbf6d831e466bd82c6c96bb2d25ac5f1885d",
       "category": "Chat",
       "tags": [
         "steam",
@@ -21032,10 +21040,11 @@
           "open.app"
         ],
         "network": [
-          "steamcommunity.com",
+          "doggybootsy.com",
           "images.steamusercontent.com"
         ]
       },
+      "changes": "asks the original's service again and draws its embed",
       "port": {
         "original": [
           {
@@ -21059,13 +21068,13 @@
           "colour": "#4f7be8"
         },
         "differs": [
-          "The original asks its author's web service (doggybootsy.com) for an embed of each item and pushes it into the message's embeds, and its one setting is that service's address. Here the item's own public page on steamcommunity.com is read instead, so no third party hears which items you look at; the address setting is not kept, since Yapfast only talks to the hosts the manifest names (steamcommunity.com, and images.steamusercontent.com for the pictures, which you confirm when you install).",
-          "A plugin can't add to a message's own embeds in Yapfast, so the item is drawn as Yapfast's embed card under the message, for you alone. It appears a moment after the message, once the page has been read, and not at all for an item Steam doesn't answer for.",
+          "Like the original, each item is asked of the author's web service (doggybootsy.com/api/v1/plugins/SteamWorkshopEmbedder/%c) and its Discord embed is shown; the URL is a setting with the same default and %c. The address can only be on doggybootsy.com, since Yapfast lets a plugin talk only to the hosts its manifest names. needs-host-API: an address the person types as a network host.",
+          "A plugin can't add to a message's own embeds in Yapfast, so the item is drawn as Yapfast's embed card under the message, for you alone. It appears a moment after the message, once the service has answered, and not at all for an item it has no embed for.",
           "Like the original, a link in code, a link in <angle brackets> (the author's own no-preview mark) and the same item twice are skipped, and at most ten items show under a message (Most items, up to ten). The original's steam://url/CommunityFilePage/<id> support never matched anything in its code (it checks a path the address doesn't have); here a <steam://...> link does show a card, and Also steam:// links turns that off.",
-          "Added: the www.steamcommunity.com spelling and /filedetails without the trailing slash are accepted, and the card's contents (game, creators, description, picture, size, dates, rating, subscribers) and its Open on Steam's site / Open in Steam buttons are each a setting.",
           "Added: Hide Discord's own preview of the link (off by default, like the original, which shows both). It hides every link preview of a message that has a card, since a plugin can't hide just one.",
-          "Each item's page is read once and kept for 30 minutes (Keep an item's page for), as the original keeps its answer; a page Steam refuses is not asked again for a minute. At most six pages are being fetched at a time. The page is about 100 to 200 KB, read on your screen when its message is shown.",
-          "The card's picture is Steam's own preview picture at 512 px; a picture from any other host than images.steamusercontent.com is not drawn."
+          "Each item is asked once and kept for 30 minutes (Keep an item for), as the original keeps it; a failed request is tried again after a second, as the original does. At most six items are being asked at a time.",
+          "The embed's author icon is not drawn (only its name), and the footer's date is written 2026-11-28 where Discord writes it in your language's style. The title opens the item's page in your browser, after Yapfast asks, as the embed's title link does.",
+          "Added: the www.steamcommunity.com spelling and /filedetails without the trailing slash are accepted, and the card's author, counts and tags, footer, picture and description length are settings, with an Open in Steam button (steam://, off)."
         ],
         "notes": [
           "Each workshop item shown in a message you read is requested from steamcommunity.com once per half hour, which tells Steam you looked at the item."
@@ -21447,15 +21456,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.talk-in-reverse",
       "name": "Talk In Reverse",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "A composer switch that sends what you write backwards, by letter or by word, leaving code and links as written if you like. A port of Equicord's TalkInReverse.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/talk-in-reverse",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "5e93f12282de25dac4e0948d151f23b9a36fc7093b528720aae91f9039ce8b14",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "f5f363d95dde28fc3d88d2eff6e73cf5b3e2251255ca6499600c67d04e78ff07",
       "category": "Fun",
       "tags": [
         "composer",
@@ -21475,11 +21484,11 @@
       "permissions": {
         "capabilities": [
           "messages.intercept",
-          "keybinds",
-          "storage"
+          "keybinds"
         ],
         "network": []
       },
+      "changes": "the switch is no longer kept across restarts, as the original",
       "port": {
         "original": [
           {
@@ -21503,7 +21512,6 @@
         },
         "differs": [
           "Added: reversing the order of the words or each word alone as well as every letter, leaving code, links and mentions as written, a keybind, and a toast when the switch changes while the chat bar button is hidden.",
-          "The switch is remembered between sessions; the original's lasts until the app closes.",
           "The chat bar button turns green when on as a wash behind its icon (a swap-arrows glyph), not a green glyph."
         ],
         "status": "ported"
@@ -22512,15 +22520,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.unit-converter",
       "name": "Unit Converter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Converts the lengths, weights, temperatures, volumes and speeds a message mentions between metric and imperial: from a message's menu, with /convert, or as a line under every message that has any. A port of Equicord's UnitConverter.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/unit-converter",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "7f166142c9d6a62634c77446d721397865a27ce1176cd3d18358fde4cc334a2e",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "045c5b369a7a9654df63c0c2d85882c04e3ecf6c94dd757e5642ba55e314732f",
       "category": "Utility",
       "tags": [
         "menu",
@@ -22545,6 +22553,7 @@
         ],
         "network": []
       },
+      "changes": "the original's own conversion rules and its hover bar button",
       "port": {
         "original": [
           {
@@ -22567,10 +22576,10 @@
           "colour": "#5b6b85"
         },
         "differs": [
-          "Convert Units is a row in the message's menu (the original's is a hover-bar button); the conversion shows under the message in muted italics with a Dismiss, as \"10 km = 6.21 mi\" pairs rather than the message rewritten, and without the original's icon. /convert and an optional line under every message with units are added.",
-          "Lengths, weights, temperatures, volumes (US) and speeds are covered; the original's own list may differ.",
-          "A number followed by a short unit spelling counts as that unit, so \"3 in the morning\" reads as 3 inches; each kind has its own switch to turn it off (the line of kinds an earlier version kept is moved onto them once).",
-          "The original's My units (convert into imperial, its default, or into metric) is here with Both ways as well. The settings are grouped under Converting and Kinds to convert."
+          "The conversion is the original's own rules, written out again because Yapfast's patterns have no look-ahead: its units (\u00b0C and \u00b0F, cm, m, km, ft and in written as words or as 6' 2\", lb and oz, g and kg, km/h and mph), its constants, its order and its two decimals, quirks included (km/h meets the kilometres rule first and reads 62.15mi/h, \"inch\" is matched only as \"in\", and a pounds-and-ounces text writes NaNkg).",
+          "The message's own text is converted whole and shown under it with a Dismiss, as the original's accessory is; the original's small icon before it is left out. The button is the hover bar's, and its icon is Yapfast's refresh arrows.",
+          "Added: Convert every message that has units (off), a /convert command, Decimal places (2 as the original), a switch for each kind (lengths, weights, temperatures, speeds) and one to hide the hover bar button.",
+          "My units (imperial, the original's default, or metric) is the original's setting. Earlier versions' volumes, millimetres, yards, miles, m/s and Kelvin, which the original does not have, and their Both ways choice are gone."
         ],
         "status": "ported"
       }
@@ -23505,15 +23514,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.vc-narrator",
       "name": "VC Narrator",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Says out loud, in your system's voice, who joins and leaves your voice call and who mutes, deafens, starts streaming or turns their camera on, with every line's words yours to change. A port of Vencord's VcNarrator.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/vc-narrator",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "684665c00bfb4281185d9bfc1c496abb7350168b18ada88f9067331204c172d7",
+      "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+      "sha256": "2e69d318f0e2af00cf6a3418d1810a4658cf70a30693727313ae8bbaa96d9787",
       "category": "Voice",
       "tags": [
         "voice",
@@ -23554,7 +23563,7 @@
             "latinOnly": "latin",
             "muteMessage": {
               "to": "mute",
-              "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+              "accept": "{{USER}}, {{CHANNEL}}, {{DISPLAY_NAME}} and {{NICKNAME}} as in the original"
             },
             "unmuteMessage": {
               "to": "unmute",
@@ -23570,7 +23579,7 @@
             },
             "joinMessage": {
               "to": "join",
-              "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+              "accept": "{{USER}}, {{CHANNEL}}, {{DISPLAY_NAME}} and {{NICKNAME}} as in the original"
             },
             "leaveMessage": {
               "to": "leave",
@@ -23583,6 +23592,7 @@
           }
         }
       },
+      "changes": "says only your own mutes and deafens, takes the original's {{USER}} and {{CHANNEL}} placeholders",
       "port": {
         "original": [
           {
@@ -23609,8 +23619,7 @@
           "Added: lines for streaming and cameras, a name for someone Yapfast can't name, and a count when many change at once.",
           "Voice is typed by name, not picked from Language and Voice lists: Yapfast doesn't tell plugins which voices the system has.",
           "Rate goes from 50 to 200 percent of the voice's speed, as far as Yapfast's speech goes, where the original's goes from a tenth to ten times.",
-          "The placeholders are written {user} and {channel}, where the original writes {{USER}} and {{CHANNEL}}.",
-          "Mutes, unmutes, deafens and undeafens are said for everyone in the call, not only for you as in the original.",
+          "{{NICKNAME}} reads the same name as {{DISPLAY_NAME}}: Yapfast does not tell plugins your server nickname.",
           "Move Message is said when you switch channels; someone else leaving your call for another channel reads as leaving, since Yapfast tells plugins only about the call you're in.",
           "As in the original, your own lines say your name only with Say Own Name on."
         ],
@@ -23631,7 +23640,7 @@
               "latinOnly": "latin",
               "muteMessage": {
                 "to": "mute",
-                "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+                "accept": "{{USER}}, {{CHANNEL}}, {{DISPLAY_NAME}} and {{NICKNAME}} as in the original"
               },
               "unmuteMessage": {
                 "to": "unmute",
@@ -23647,7 +23656,7 @@
               },
               "joinMessage": {
                 "to": "join",
-                "accept": "written {user} here; the original's {{USER}} and {{CHANNEL}} are taken too"
+                "accept": "{{USER}}, {{CHANNEL}}, {{DISPLAY_NAME}} and {{NICKNAME}} as in the original"
               },
               "leaveMessage": {
                 "to": "leave",

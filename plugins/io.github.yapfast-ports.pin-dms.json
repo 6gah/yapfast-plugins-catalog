@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.pin-dms",
   "name": "Pin DMs",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Pin direct messages and group chats into named, coloured categories at the top of your DM list. Right-click a DM and choose Pin DM to pin it, move it, or start a category; each pinned DM carries its category as a badge, with an Unpin button under the pointer, and a category can fold down to its first DM. Order a category by the last message or by hand, fold the other DMs away, and manage everything on the plugin's page. A port of PinDMs (Vencord, Equicord, BetterDiscord).",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/pin-dms",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "33b194cf975668171606d81612ef5581a9d1fae71d7a8302dabcac990cec435d",
+  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "sha256": "701a1f372e6fbffc7e564a6a6bfe76345cd645b166feab2b0f25d1eb7d9c3eae",
   "category": "Appearance",
   "tags": [
     "dms",
@@ -80,5 +80,6 @@
         "PinDMs"
       ]
     }
-  }
+  },
+  "changes": "what differs now says exactly why a fold keeps one row"
 }
