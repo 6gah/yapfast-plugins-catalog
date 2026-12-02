@@ -1,20 +1,20 @@
-# Unit Converter (fix 76f4e45: the menu row asks messages.get in the open room): the fixture has no units, so the menu
-# row reaches the message and says "No units" (proves the room); /convert converts "5 km, 20 degrees C, 3 lb" with
-# digits=1, both ways, weights switched off (no kg line for the pounds).
+# Unit Converter: the hover bar's Convert Units button converts the message's own text and shows it under the message with a
+# Dismiss (the fixture's message may have no units, so it shows the same words); /convert does the original's rules on
+# "5 km, 20 C, 3 lb" with digits=1: 3.1mi, 68.0°F and, with weights switched off, the pounds left as they are.
 room: general
 steps:
   - wait: 300
-  - menu: {target: message, of: "text:THE 1V4", row: "Convert units"}
-  - wait: 400
-  - assert: {ui_contains: "No units to convert", no_fault: true}
-  - setting: {key: auto, value: true}
-  - setting: {key: to, value: both}
+  - hover: {of: last-other, button: ""}
+  - wait: 500
+  - assert: {ui_contains: "Dismiss", no_fault: true}
   - setting: {key: digits, value: 1}
   - setting: {key: weight, value: false}
   - wait: 300
-  - command: {name: convert, options: {text: "5 km, 20 degrees C, 3 lb"}}
+  - command: {name: convert, options: {text: "5 km, 20 C, 3 lb"}}
   - wait: 400
-  - assert: {ui_contains: "3.1 mi", ui_not_contains: "kg"}
-  - assert: {ui_contains: "20°C = 68°F"}
+  - assert: {ui_contains: "3.1mi", ui_not_contains: "kg"}
+  - assert: {ui_contains: "68.0°F"}
+  - setting: {key: button, value: false}
+  - wait: 300
   - disable
   - assert: {no_fault: true, no_leftovers: true}

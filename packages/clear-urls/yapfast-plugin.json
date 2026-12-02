@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.clear-urls",
   "name": "ClearURLs",
-  "version": "1.0.0",
-  "description": "Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and the like, under Settings > Messages): ClearURLs' rules for 205 sites, referral tags, redirect links, and parameters of your own to always keep or remove, with a choice of where it works. The rule list comes inside the plugin (ClearURLs' own), so nothing is downloaded. A port of Vencord's and Equicord's ClearURLs and BetterDiscord's LinkCleaner, trimmed to what Yapfast doesn't do itself.",
+  "version": "1.0.1",
+  "description": "Adds to the tracking removal Yapfast already does (utm_ tags, fbclid, gclid and the like, under Settings > Messages): ClearURLs' rules for 205 sites, referral tags, redirect links, and parameters of your own to always keep or remove, with a choice of where it works. The rule list is ClearURLs' own, fetched from GitHub each time the plugin starts, as Vencord's does. A port of Vencord's and Equicord's ClearURLs and BetterDiscord's LinkCleaner, trimmed to what Yapfast doesn't do itself.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/clear-urls",
@@ -11,7 +11,7 @@
   "wasm": "plugin.wasm",
   "limits": { "memory_pages": 64 },
   "activation": { "on": ["startup", "command"] },
-  "permissions": { "capabilities": ["messages.intercept", "servers.read", "storage"] },
+  "permissions": { "capabilities": ["messages.intercept", "servers.read", "storage", "network"], "network": ["raw.githubusercontent.com"] },
   "commands": [
     { "name": "clean-url", "description": "Show what ClearURLs would make of a link, without sending anything", "options": [{ "name": "url", "type": "string", "required": true }] }
   ],
@@ -19,6 +19,7 @@
     { "key": "edits", "type": "bool", "label": "Clean links in edits too", "description": "The same for a message you edit. Off, only new messages are cleaned.", "default": true },
     { "key": "skip_code", "type": "bool", "label": "Leave code alone", "description": "Links inside inline code and code blocks go as you wrote them. Off, they are cleaned too, as the originals do.", "default": true },
     { "key": "notify", "type": "bool", "label": "Say when a link was cleaned", "description": "A line at the top after a message goes out with cleaned links.", "default": false },
+    { "key": "whole_name", "type": "bool", "label": "Match whole parameter names", "description": "Off, as in Vencord: a rule matches a parameter when it is found anywhere in its name (the rule ei also takes out height). On, as ClearURLs itself does: only a parameter named exactly so.", "default": false },
     { "key": "repair", "type": "bool", "label": "Mend broken queries", "description": "LinkCleaner's repair: a second ? in a link becomes &, and youtu.be/id&t=5 becomes youtu.be/id?t=5.", "default": true },
     { "key": "referral", "type": "bool", "label": "Remove referral and affiliate tags", "description": "ClearURLs keeps these apart from tracking (Amazon's tag, a site's ref). Off, as in Vencord, they stay: they can be how a friend credits a link, or what makes it work.", "default": false },
     { "key": "redirects", "type": "bool", "label": "Open redirect links", "description": "A link that only bounces you through a site (google.com/url?q=...) is swapped for the page it leads to. Off, as in Vencord and LinkCleaner.", "default": false },

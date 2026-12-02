@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.talk-in-reverse",
   "name": "Talk In Reverse",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A composer switch that sends what you write backwards, by letter or by word, leaving code and links as written if you like. A port of Equicord's TalkInReverse.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -11,7 +11,7 @@
   "wasm": "plugin.wasm",
   "limits": { "memory_pages": 48 },
   "activation": { "on": ["startup"] },
-  "permissions": { "capabilities": ["messages.intercept", "keybinds", "storage"] },
+  "permissions": { "capabilities": ["messages.intercept", "keybinds"] },
   "keybinds": [{ "action": "toggle", "label": "Turn sending backwards on or off" }],
   "settings": [
     { "key": "mode", "type": "select", "label": "Mode", "description": "What gets reversed", "default": "letters",

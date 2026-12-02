@@ -2,8 +2,8 @@
   "api": 1,
   "id": "io.github.yapfast-ports.music-rich-presence",
   "name": "Music Rich Presence",
-  "version": "1.0.0",
-  "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song about every 20 seconds (three requests a minute) and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
+  "version": "1.0.1",
+  "description": "Shows the song you're scrobbling to Last.fm, ListenBrainz or a ListenBrainz-compatible server as an activity on your profile, with its cover, album and buttons. Looks for a new song every 16 seconds, as Vencord's does and nothing while it is hidden. A port of Vencord and Equicord's MusicRichPresence and BetterDiscord's LastFMRichPresence.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/6gah/yapfast-plugins-catalog/tree/main/packages/music-rich-presence",
@@ -98,10 +98,26 @@
       "key": "refresh_seconds",
       "type": "integer",
       "label": "Check For A New Song Every (seconds)",
-      "description": "Vencord checks every 16 seconds and BetterDiscord every 20. A song that goes on playing costs one request each time.",
-      "default": 20,
+      "description": "Vencord checks every 16 seconds (the default) and BetterDiscord every 20. A song that goes on playing costs one request each time.",
+      "default": 16,
       "min": 15,
       "max": 300
+    },
+    {
+      "key": "clear_after",
+      "type": "integer",
+      "label": "Failed Checks Before The Presence Clears",
+      "description": "Vencord clears the presence the first time the service can't be asked (1). A higher number rides out a network blip without the presence flickering.",
+      "default": 1,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "key": "back_off",
+      "type": "bool",
+      "label": "Ask Less Often After A Failure",
+      "description": "Off, as in the originals: the service is asked at every check. On, each failure in a row skips more checks (up to every 16th) so a service that is down isn't hammered.",
+      "default": false
     },
     {
       "key": "recent_minutes",

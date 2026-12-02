@@ -15,17 +15,17 @@ Says out loud, in your system's voice, who joins and leaves your voice call and 
 | Rate | slider, default 100. Narrator Speed, in percent of the voice's normal speed. |
 | Say Own Name | Switch, off by default. Say own name |
 | Latin Only | Switch, off by default. Strip non latin characters from names before saying them |
-| Join Message | string, default {user} joined. Join Message |
-| Leave Message | string, default {user} left. Leave Message |
-| Move Message | string, default {user} moved to {channel}. Move Message: when you switch to another channel. |
-| Mute Message | string, default {user} muted. Mute Message |
-| Unmute Message | string, default {user} unmuted. Unmute Message |
-| Deafen Message | string, default {user} deafened. Deafen Message |
-| Undeafen Message | string, default {user} undeafened. Undeafen Message |
-| Your join message | string, default You joined {channel}. When you join a call. |
-| Stream message | string, default {user} started streaming |
+| Join Message | string, default {{USER}} joined. Join Message |
+| Leave Message | string, default {{USER}} left. Leave Message |
+| Move Message | string, default {{USER}} moved to {{CHANNEL}}. Move Message: when you switch to another channel. |
+| Mute Message | string, default {{USER}} muted. Mute Message (only self for now) |
+| Unmute Message | string, default {{USER}} unmuted. Unmute Message (only self for now) |
+| Deafen Message | string, default {{USER}} deafened. Deafen Message (only self for now) |
+| Undeafen Message | string, default {{USER}} undeafened. Undeafen Message (only self for now) |
+| Your join message | string, default You joined {{CHANNEL}}. When you join a call. |
+| Stream message | string, default {{USER}} started streaming |
 | Camera message | string |
-| Narrate what you do yourself | Switch, off by default. Your own mutes, deafens, streams and cameras too. |
+| Narrate what you do yourself | Switch, off by default. Your own streams and cameras too. Your own mutes and deafens are always said, as in the original. |
 | Name for someone Yapfast can't name | string, default Someone |
 | Most lines at once | integer, default 3. When many people join together, say how many instead. |
 
@@ -45,7 +45,6 @@ Says out loud, in your system's voice, who joins and leaves your voice call and 
 - Added: lines for streaming and cameras, a name for someone Yapfast can't name, and a count when many change at once.
 - Voice is typed by name, not picked from Language and Voice lists: Yapfast doesn't tell plugins which voices the system has.
 - Rate goes from 50 to 200 percent of the voice's speed, as far as Yapfast's speech goes, where the original's goes from a tenth to ten times.
-- The placeholders are written {user} and {channel}, where the original writes {{USER}} and {{CHANNEL}}.
-- Mutes, unmutes, deafens and undeafens are said for everyone in the call, not only for you as in the original.
+- {{NICKNAME}} reads the same name as {{DISPLAY_NAME}}: Yapfast does not tell plugins your server nickname.
 - Move Message is said when you switch channels; someone else leaving your call for another channel reads as leaving, since Yapfast tells plugins only about the call you're in.
 - As in the original, your own lines say your name only with Say Own Name on.

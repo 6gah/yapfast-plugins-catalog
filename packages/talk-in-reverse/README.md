@@ -22,10 +22,8 @@ A composer switch that sends what you write backwards, by letter or by word, lea
 
 - `messages.intercept`: can change what you send
 - `keybinds`: offers actions you can bind to keys; it never sees your keys
-- `storage`: keeps its own data
 
 ## What differs from the original
 
 - Added: reversing the order of the words or each word alone as well as every letter, leaving code, links and mentions as written, a keybind, and a toast when the switch changes while the chat bar button is hidden.
-- The switch is remembered between sessions; the original's lasts until the app closes.
 - The chat bar button turns green when on as a wash behind its icon (a swap-arrows glyph), not a green glyph.

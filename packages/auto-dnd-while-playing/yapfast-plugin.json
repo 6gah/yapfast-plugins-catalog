@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.auto-dnd-while-playing",
   "name": "Auto DND While Playing",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Switches your status (Do Not Disturb by default) while a game runs and puts it back when the game closes. Pick the status, what comes back and after how long, and which games count, by allow or block list. A port of Vencord's and Equicord's AutoDNDWhilePlaying and BetterDiscord's AutoDNDOnGame and GameZen.",
   "authors": ["6gah"],
   "license": "GPL-3.0-or-later",
@@ -21,7 +21,8 @@
       "options": [{ "value": "previous", "label": "The one I had before" }, { "value": "online", "label": "Online" }, { "value": "idle", "label": "Idle" }, { "value": "dnd", "label": "Do Not Disturb" }, { "value": "invisible", "label": "Invisible" }] },
     { "key": "stop_delay", "type": "integer", "label": "Wait before switching back, in seconds", "description": "How long after the last game closes your status stays as it is, so a game that restarts doesn't flip it twice. 0 switches back at once.", "default": 10, "min": 0, "max": 600, "step": 1 },
     { "key": "keep_manual", "type": "bool", "label": "Keep a status I changed myself", "description": "If you picked another status while the game ran, it isn't put back over yours.", "default": true },
-    { "key": "startup_restore", "type": "bool", "label": "Put the status back after a restart", "description": "If Yapfast was closed while a game had switched your status, put it back when it starts and no game is running.", "default": true },
+    { "key": "startup_online", "type": "bool", "label": "Set Online on Startup", "description": "Change your status to online when Yapfast starts if you're not already online (BetterDiscord's setting, on there). It also puts a status back that a game switched before Yapfast closed.", "default": true },
+    { "key": "change_limit", "type": "integer", "label": "Most automatic changes in ten minutes", "description": "BetterDiscord stops after 5 games switch your status in ten minutes. At the limit every automatic change is skipped, the change back too, until the ten minutes are up. 0 has no limit.","default": 5, "min": 0, "max": 1000, "step": 1 },
     { "key": "games_mode", "type": "select", "label": "Which games count", "description": "The list is on the plugin's page, under this setting.", "default": "all",
       "options": [{ "value": "all", "label": "Every game" }, { "value": "block", "label": "All except listed" }, { "value": "allow", "label": "Only the games on the list" }] },
     { "key": "toast", "type": "bool", "label": "Say when it changes your status", "description": "A line at the top when a game switches your status and when it goes back.", "default": true }

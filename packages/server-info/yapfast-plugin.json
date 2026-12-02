@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.server-info",
   "name": "Server Info",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds Server Info to a server's menu and its header menu: a dialog with the server's icon and banner, owner, creation and join dates, boosts and level, members, channels, roles and features. Yapfast's own server card shows only the member and channel counts. Optionally the same facts go in a server's tooltip on the rail (Yapfast shows four lines, 200 characters in all). A port of Vencord's ServerInfo and BetterDiscord's ServerDetails.",
   "authors": [
     "6gah"
@@ -108,8 +108,13 @@
       "key": "date_format",
       "type": "select",
       "label": "Dates look like",
-      "default": "dmy",
+      "description": "As Discord shows them is what the original does: Today at 2:05 PM, Yesterday, Last Friday, then 03/03/2024.",
+      "default": "discord",
       "options": [
+        {
+          "value": "discord",
+          "label": "As Discord shows them"
+        },
         {
           "value": "dmy",
           "label": "3 Mar 2024"

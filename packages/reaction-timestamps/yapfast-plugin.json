@@ -2,7 +2,7 @@
   "api": 1,
   "id": "io.github.yapfast-ports.reaction-timestamps",
   "name": "Reaction Timestamps",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Remembers when each reaction was added while Yapfast is open and shows it: a Reaction times row on a message's menu opens a list of each person's reaction, their name, username and the time (\"ada at 29 Nov 2026, 01:02:03\"). Only reactions added while Yapfast was open have a time, as in the original. A port of Equicord's ReactionTimestamps.",
   "authors": [
     "6gah"
@@ -44,8 +44,13 @@
       "key": "clock",
       "type": "select",
       "label": "Clock",
-      "default": "24",
+      "description": "Follow the language is what the original does: 12 hours in US English, 24 hours elsewhere.",
+      "default": "auto",
       "options": [
+        {
+          "value": "auto",
+          "label": "Follow the language"
+        },
         {
           "value": "24",
           "label": "24 hours"
@@ -53,6 +58,27 @@
         {
           "value": "12",
           "label": "12 hours"
+        }
+      ]
+    },
+    {
+      "key": "date_order",
+      "type": "select",
+      "label": "Date order",
+      "description": "Follow the language is what the original does: Nov 29, 2026 in US English, 29 Nov 2026 elsewhere.",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Follow the language"
+        },
+        {
+          "value": "mdy",
+          "label": "Nov 29, 2026"
+        },
+        {
+          "value": "dmy",
+          "label": "29 Nov 2026"
         }
       ]
     },
