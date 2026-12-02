@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/pin-dms",
-  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "701a1f372e6fbffc7e564a6a6bfe76345cd645b166feab2b0f25d1eb7d9c3eae",
   "category": "Appearance",
   "tags": [
@@ -80,6 +80,5 @@
         "PinDMs"
       ]
     }
-  },
-  "changes": "what differs now says exactly why a fold keeps one row"
+  }
 }

@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/wait-for-slot",
-  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "d8e971e6def449fcd48920d11856d0f424d750f4cb2a01673e3c8f56d28928e2",
   "category": "Voice",
   "tags": [
@@ -55,6 +55,5 @@
         "notificationSound": "notification_sound"
       }
     }
-  },
-  "changes": "plays the original's notification sound when a slot opens, with its setting"
+  }
 }

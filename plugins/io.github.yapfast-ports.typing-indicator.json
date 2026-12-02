@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/typing-indicator",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "94b8fe09e1a26078513d80a370e4a11d64595cfdbfc4f0fcd113c1a577e9364c",
   "category": "Notifications",
   "tags": [

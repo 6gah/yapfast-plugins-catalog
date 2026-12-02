@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/clear-urls",
-  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "03b1863e10e61e2d518e9b6134e2d4b18832fb4d1caaa9d2e84631cc5321857c",
   "category": "Chat",
   "tags": [
@@ -54,6 +54,5 @@
     "network": [
       "raw.githubusercontent.com"
     ]
-  },
-  "changes": "fetches the rules at start from the original's address and matches anywhere in a name"
+  }
 }

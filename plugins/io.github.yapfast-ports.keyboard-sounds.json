@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.keyboard-sounds",
   "name": "Keyboard Sounds",
-  "version": "1.1.0",
-  "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: when it starts it downloads its click sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
+  "version": "1.2.0",
+  "description": "Adds OperaGX or osu! sound effects when typing on your keyboard. Heads up: it hears every key you press while Yapfast is in front, and when it starts it downloads its sounds from GitHub (raw.githubusercontent.com, Equicord's Equibored repository), as the original does. A port of Equicord's KeyboardSounds.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/keyboard-sounds",
-  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
-  "sha256": "1384ffff1007513a21e558edd11219a30b4c1cd42b87703b94ca5680f5e05a86",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+  "sha256": "b013f5bf1a4e2c02b6b46332d0bb9bb38f408974ada959518c065c4fd6b93abd",
   "category": "Fun",
   "tags": [
     "sound",
@@ -30,7 +30,7 @@
   "verified": true,
   "permissions": {
     "capabilities": [
-      "drafts.read",
+      "keys.read",
       "audio.play",
       "network"
     ],
@@ -47,5 +47,5 @@
       }
     }
   },
-  "changes": "the original's operagx and osu! packs, downloaded from equibored; the made-up clicks are gone"
+  "changes": "keys are heard like the original's document listener, and each sound is loaded once"
 }

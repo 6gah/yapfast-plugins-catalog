@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/animalese",
-  "rev": "ffad71d28e1da49fef2f824465b00120982a10e9",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "6b447ac9bf576599a1333c098ebeaa59ce2c5a84552721a3095a6e3c6623eff0",
   "category": "Sounds",
   "tags": [
@@ -49,6 +49,5 @@
         }
       }
     }
-  },
-  "changes": "equicord's own samples, made and played as the original does"
+  }
 }

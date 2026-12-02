@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/gif-provider-switcher",
-  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "a22f46f07bf8a68f6348227e4dcb3a05a704e297ce3a02eea8f79b883fcd56e0",
   "category": "Chat",
   "tags": [
@@ -57,6 +57,5 @@
         "provider": "provider"
       }
     }
-  },
-  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
+  }
 }

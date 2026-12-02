@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/unit-converter",
-  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "045c5b369a7a9654df63c0c2d85882c04e3ecf6c94dd757e5642ba55e314732f",
   "category": "Utility",
   "tags": [
@@ -35,6 +35,5 @@
       "storage"
     ],
     "network": []
-  },
-  "changes": "the original's own conversion rules and its hover bar button"
+  }
 }

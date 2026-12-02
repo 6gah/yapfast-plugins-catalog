@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.random-voice",
   "name": "Random Voice",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Adds a button near mute that joins a random voice channel with people in it, and a keybind. A port of Equicord's RandomVoice.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/random-voice",
-  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
-  "sha256": "992a1d0a89ea69e15d6d2433cd768b49a0e53fced0ff531294d921119e9f0c95",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+  "sha256": "884bb082e929526650b3fd05d0bda6a24e4eb9bd06023182601bc33a04a8e912",
   "category": "Voice",
   "tags": [
     "voice",
@@ -36,7 +36,9 @@
       "relationships.read",
       "servers.read",
       "voice.read",
-      "voice.control"
+      "voice.control",
+      "voice.camera",
+      "voice.screen"
     ],
     "network": []
   },
@@ -73,5 +75,5 @@
       }
     }
   },
-  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
+  "changes": "asks for the camera and screen permissions, shown at install"
 }

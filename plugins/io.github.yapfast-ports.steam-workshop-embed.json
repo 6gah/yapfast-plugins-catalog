@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/steam-workshop-embed",
-  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "6909f5f7a485584378c4827978f6fbf6d831e466bd82c6c96bb2d25ac5f1885d",
   "category": "Chat",
   "tags": [
@@ -41,6 +41,5 @@
       "doggybootsy.com",
       "images.steamusercontent.com"
     ]
-  },
-  "changes": "asks the original's service again and draws its embed"
+  }
 }

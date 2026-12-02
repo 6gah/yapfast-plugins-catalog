@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/channel-badges",
-  "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "11cc80e2b61ade677dc53b468f85d3d11a3582c1e55fd9ccf20a5c381902bceb",
   "category": "Servers",
   "tags": [
@@ -92,6 +92,5 @@
         "unknownBadgeColor": "colour_unknown"
       }
     }
-  },
-  "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459"
+  }
 }

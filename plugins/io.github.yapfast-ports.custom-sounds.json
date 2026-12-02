@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.custom-sounds",
   "name": "Custom Sounds",
-  "version": "1.1.0",
-  "description": "Replaces Discord's sounds with ones you pick, each with its own volume. Like the original, nothing changes until you choose a sound: no sound is replaced out of the box. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
+  "version": "1.2.0",
+  "description": "Replaces Discord's sounds with ones you pick, each with its own volume: switch a sound on, keep it at its own sound with a volume of its own, or upload a file of yours for it. Like the original, nothing changes until you switch one on. Import and Export read and write the original's settings file. A port of Equicord's CustomSounds and BetterDiscord's NotificationSounds.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/custom-sounds",
-  "rev": "b2e42bbc574be1c2f882f70bb202799a1d35a5b3",
-  "sha256": "76417084bb659ae661feefc09f05b0454d2cc01b7c724c7c8d82ed0cc3b5cf15",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+  "sha256": "363963bda4ca1387d3c3a031a72ca75b20de826c28511c06380ac677f34cf198",
   "category": "Sounds",
   "tags": [
     "sounds"
@@ -33,19 +33,25 @@
   "icon": "icons/io.github.yapfast-ports.custom-sounds.webp",
   "verified": true,
   "permissions": {
-    "capabilities": [],
+    "capabilities": [
+      "sounds.replace",
+      "audio.play",
+      "files.open",
+      "files.save",
+      "storage"
+    ],
     "network": []
   },
   "import": {
     "settings": {
       "Equicord": {
         "soundpack": {
-          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast plays its own sounds. needs-host-API: runtime sounds.replace"
+          "note": "impossible: Discord's soundpacks aren't reachable; Yapfast's Settings > Sounds picks its own sound set"
         }
       },
       "BetterDiscord": {
         "volumes.globalVolume": {
-          "note": "impossible: no sound is replaced while Yapfast can't swap a sound at run time, so there is no volume for it. needs-host-API: runtime sounds.replace"
+          "note": "impossible: NotificationSounds' global volume has no counterpart; each sound has its own volume here, as in CustomSounds"
         },
         "toggles.playIfMuted": {
           "note": "impossible: a muted channel's notification never reaches the plugin. needs-host-API: notification_pre_show for muted rooms"
@@ -53,5 +59,5 @@
       }
     }
   },
-  "changes": "replaces nothing until you pick a sound, as the original; the made-up beeps are gone"
+  "changes": "applies the original's overrides while it runs, through the host's sound replacing"
 }

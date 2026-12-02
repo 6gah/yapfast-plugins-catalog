@@ -10,7 +10,7 @@
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/music-rich-presence",
-  "rev": "f18c3c51deca58789465c7a228155c8d37470694",
+  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
   "sha256": "19808865b8e734208f6d67fad3e1328af9031a34603013a8126669533f1a55ec",
   "category": "Music",
   "tags": [
@@ -105,6 +105,5 @@
         }
       }
     }
-  },
-  "changes": "clears on the first failed check, checks every 16 seconds, writes Unknown for no album"
+  }
 }
