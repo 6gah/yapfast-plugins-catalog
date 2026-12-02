@@ -16,4 +16,4 @@ betterinvites: not ported. it does what the invite cards plugin does (my pull re
 
 ## never
 
-anything that reads or sends the account token, rewrites network traffic, or fakes nitro.
+anything that reads or sends the account token, rewrites network traffic, or sends fake nitro (the receiving side, Fake Nitro, which only shows what others send, is listed).
