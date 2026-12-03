@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "ports_sha": "68e9fb5900536e1b4fd4402f70f43f8aa8b58caf",
+  "ports_sha": "0ea67e08e4906a4bd7d550fb69b74a6d8a76cbc8",
   "plugins": [
     {
       "kind": "plugin",
       "api": 1,
       "id": "io.github.yapfast-ports.always-trust",
       "name": "Always Trust",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "A link whose words aren't its address opens at once, without the \"Leaving Yapfast\" question about where it goes. Yapfast has no dangerous-download popup and shows no extra step when deleting a server, so the original's other two switches have nothing to remove here. A port of Vencord's and Equicord's AlwaysTrust.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/always-trust",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "3217fbba5b37aff287829ef7238c42cd64a51f5b27fb083c67ad8bebfea70281",
+      "rev": "c18e23c7ef724865dd496f62b885f3a87494dcc9",
+      "sha256": "86216cb8b31918ee5222dbf19263ed9e8abf5ded4bc77b156bf936b318404a43",
       "category": "Utility",
       "tags": [
         "utility",
@@ -62,6 +62,7 @@
           ]
         }
       },
+      "changes": "the settings page loads again: its description was over Yapfast's 256 characters",
       "port": {
         "original": [
           {
