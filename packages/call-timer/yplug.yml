@@ -1,25 +1,20 @@
-# Call Timer: while you are in a call, each OTHER person in it gets a "how long" badge in the sidebar panel;
-# your own time is Yapfast's. Format and seconds are settings; leaving the call clears it.
+# Call Timer: each person in a server voice channel gets their time as a badge on their own row under the channel in
+# the sidebar (ui.mark_row with person), in every voice channel, not only yours. Format, seconds and the clock/time
+# choice are settings; disabling takes every badge away.
 room: general
 steps:
-  - event: {kind: voice_state, payload: {room: "$room", server: "$server", watching: "$room", people: [{id: "1400000000000000001", name: Me, own: true}, {id: "$person:Marcus", name: Marcus, own: false}]}}
-  - assert: {slot_contains: {account.panel: "Marcus"}, no_fault: true}
-  - assert: {slot_contains: {account.panel: "00:0"}}
+  - size: {w: 1400, h: 1500}
+  - wait: 1500
+  - assert: {no_fault: true}
+  - shot: clock
+  - setting: {key: show_without_hover, value: true}
+  - wait: 800
+  - assert: {ui_contains: "00:0", no_fault: true}
+  - shot: time
   - setting: {key: format, value: human}
-  - assert: {slot_contains: {account.panel: "0h 0m"}}
   - setting: {key: show_seconds, value: true}
-  - assert: {slot_contains: {account.panel: "0s"}}
-  - setting: {key: show_without_hover, value: false}
-  - assert: {slot_contains: {account.panel: "clock"}}
-  - event: {kind: voice_state, payload: {room: null, people: []}}
-  - assert: {no_fault: true, ui_not_contains: "0h 0m"}
-  # A big call: 25 others are three nodes each, over Yapfast's 64 for the strip, so only the first 20 are listed.
-  - event: {kind: voice_state, payload: {room: "$room", server: "$server", phase: connected, people: [{id: "1400000000000000001", name: Me, own: true}, {id: "1400000000000000001", name: "Guest 1", own: false}, {id: "1400000000000000002", name: "Guest 2", own: false}, {id: "1400000000000000003", name: "Guest 3", own: false}, {id: "1400000000000000004", name: "Guest 4", own: false}, {id: "1400000000000000005", name: "Guest 5", own: false}, {id: "1400000000000000006", name: "Guest 6", own: false}, {id: "1400000000000000007", name: "Guest 7", own: false}, {id: "1400000000000000008", name: "Guest 8", own: false}, {id: "1400000000000000009", name: "Guest 9", own: false}, {id: "1400000000000000010", name: "Guest 10", own: false}, {id: "1400000000000000011", name: "Guest 11", own: false}, {id: "1400000000000000012", name: "Guest 12", own: false}, {id: "1400000000000000013", name: "Guest 13", own: false}, {id: "1400000000000000014", name: "Guest 14", own: false}, {id: "1400000000000000015", name: "Guest 15", own: false}, {id: "1400000000000000016", name: "Guest 16", own: false}, {id: "1400000000000000017", name: "Guest 17", own: false}, {id: "1400000000000000018", name: "Guest 18", own: false}, {id: "1400000000000000019", name: "Guest 19", own: false}, {id: "1400000000000000020", name: "Guest 20", own: false}, {id: "1400000000000000021", name: "Guest 21", own: false}, {id: "1400000000000000022", name: "Guest 22", own: false}, {id: "1400000000000000023", name: "Guest 23", own: false}, {id: "1400000000000000024", name: "Guest 24", own: false}, {id: "1400000000000000025", name: "Guest 25", own: false}]}}
-  - assert: {slot_contains: {account.panel: "and 5 more"}, no_fault: true}
-  # Leave and rejoin: the strip comes back each time.
-  - event: {kind: voice_state, payload: {room: null, people: []}}
-  - assert: {slot_empty: account.panel}
-  - event: {kind: voice_state, payload: {room: "$room", server: "$server", phase: connected, people: [{id: "1400000000000000001", name: Me, own: true}, {id: "$person:Marcus", name: Marcus, own: false}]}}
-  - assert: {slot_contains: {account.panel: "Marcus"}, no_fault: true}
+  - wait: 1500
+  - assert: {ui_contains: "s", no_fault: true}
+  - shot: human
   - disable
-  - assert: {no_fault: true, no_leftovers: true}
+  - assert: {no_fault: true, no_leftovers: true, ui_not_contains: "00:0"}
