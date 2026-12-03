@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.call-timer",
   "name": "Call Timer",
-  "version": "1.0.1",
-  "description": "Shows how long everyone else in your voice call has been there, since you saw them join, over your account. Yapfast's own voice panel already shows how long you have been in the call. A port of Vencord's and Equicord's CallTimer and BetterDiscord's CallTimeCounter and AllCallTimeCounter.",
+  "version": "1.1.0",
+  "description": "Shows how long each person has been in a voice channel as a badge on their own row under the channel in the sidebar, in every voice channel of your servers. Yapfast's own voice panel already shows how long you have been in the call. A port of BetterDiscord's AllCallTimeCounter and CallTimeCounter and of Vencord's and Equicord's CallTimer.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/call-timer",
-  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
-  "sha256": "fa84ca78c600f6c01576bc7510465eff334d58dfb175dc655ae1781604917556",
+  "rev": "d67764eea1fa5391f6042de7c8ec889b49956415",
+  "sha256": "51f4ad8752c3a98c2a55db4fae6f33d508fa18e5d623b9beb2218f3fb8a2e650",
   "category": "Voice",
   "tags": [
     "calls",
@@ -46,7 +46,8 @@
   "permissions": {
     "capabilities": [
       "voice.read",
-      "people.read"
+      "servers.read",
+      "channels.decorate"
     ],
     "network": []
   },
@@ -64,7 +65,7 @@
           }
         },
         "allCallTimers": {
-          "note": "impossible: no slot on the sidebar's voice user list, so only the people in your own call are timed; needs-host-API: voice.member slot"
+          "note": "built in: everyone in the sidebar's voice channels is timed (a badge on their row)"
         },
         "showWithoutHover": "show_without_hover",
         "trackSelf": {
@@ -72,7 +73,7 @@
         },
         "showSeconds": "show_seconds",
         "watchLargeGuilds": {
-          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+          "note": "not needed: Yapfast tells the plugin of every voice channel the sidebar lists"
         },
         "showRoleColor": {
           "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
@@ -98,7 +99,7 @@
           "accept": "Equicord's default (off) wins over AllCallTimeCounter's"
         },
         "watchLargeGuilds": {
-          "note": "impossible: a plugin only sees the call it is in (voice_state); needs-host-API: voice states of every server channel"
+          "note": "not needed: Yapfast tells the plugin of every voice channel the sidebar lists"
         },
         "showRoleColor": {
           "note": "impossible: ui.list_row has no name colour and voice_state carries no role colour; needs-host-API: ui text colour + role colour on voice_state people"
@@ -106,5 +107,5 @@
       }
     }
   },
-  "changes": "lists at most 20 people then and N more, since a longer list was refused whole"
+  "changes": "each person's time is a badge beside their name in the voice channel, as AllCallTimeCounter shows it, instead of a second list over the account panel"
 }
