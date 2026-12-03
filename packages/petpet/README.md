@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, and reads messages to find the picture. A port of Vencord's petpet and Equicord's PetPet.
+Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, reads messages to find the picture, and sends the GIF itself when it is done, which can be more than five seconds after you ask. A port of Vencord's petpet and Equicord's PetPet.
 
 **Port of** [petpet](https://github.com/Vendicated/Vencord/tree/main/src/plugins/petpet) (Vencord, by Ven, u32, GPL-3.0-or-later); [PetPet](https://github.com/Equicord/Equicord/tree/main/src/plugins/petpet) (Equicord, by Ven, u32, GPL-3.0-or-later); [petpet frames (pet0.gif to pet9.gif)](https://github.com/VenPlugs/petpet) (VenPlugs/petpet, a powercord plugin, by Vendicated, Apache-2.0); [the petpet generator the frames come from](https://benisland.neocities.org/petpet/) (Benisland's petpet, by Benisland, not stated). Re-implemented from the original's behaviour; no code of it is used.
 
@@ -39,6 +39,7 @@ Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture lin
 ## Permissions
 
 - `messages.send`: can send messages as you
+- `messages.send.background`: sends messages automatically, without you doing anything. Automated sending can get your Discord account banned.
 - `messages.attach`: sends files it makes with the messages it sends, as you
 - `messages.read`: reads your messages
 - `media.read`: reads attachments and pictures
@@ -49,6 +50,7 @@ Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture lin
 
 ## What differs from the original
 
+- Making the GIF takes seconds (about 4 s at 128 px) and Yapfast counts a send as yours only five seconds after your command, so the plugin declares messages.send.background to send it when it is done, which the install review warns about; if a send is still refused, a toast that stays until clicked sends it.
 - needs-host-API: command option of type attachment. /petpet's `image` option (a file picked in the command box) can't exist, so a picture in a message has its own menu row, Petpet this picture, and `last` takes the newest picture in the chat.
 - needs-host-API: composer.attach (stage a file in the message box). Vencord opens its upload prompt with the GIF so you can add words and send; Yapfast sends it at once, with the words from the Words sent with it setting, or saves it as a file (What to do with it).
 - needs-host-API: media.get at a requested size. Vencord asks Discord for a 2048 px avatar; Yapfast hands over only the picture it already holds (often about 128 px), so a big GIF of an avatar is soft. A link or a picture in a message is read at its full size.
