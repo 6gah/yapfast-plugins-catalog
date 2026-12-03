@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "0ea67e08e4906a4bd7d550fb69b74a6d8a76cbc8",
+  "ports_sha": "c5199ec8515ce8358bfc7c60a6d038d730cf01a3",
   "plugins": [
     {
       "kind": "plugin",
@@ -8436,15 +8436,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.gif-provider-switcher",
       "name": "GIF Provider Switcher",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "A GIFs tab in the emoji and sticker picker that searches Tenor or Giphy, with trending GIFs when the search is empty, and sends the GIF you pick. It uses the original's own access to both, so it needs no key. Heads up: what you search for is sent to Tenor or Giphy. A port of Vencord's GifProviderSwitcher.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/gif-provider-switcher",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
-      "sha256": "a22f46f07bf8a68f6348227e4dcb3a05a704e297ce3a02eea8f79b883fcd56e0",
+      "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+      "sha256": "20e6e1c4e9bcce811188660f4f040e1e86b2e5df27a62c68f711fe621ad8515e",
       "category": "Chat",
       "tags": [
         "gifs",
@@ -8491,6 +8491,7 @@
           }
         }
       },
+      "changes": "results show their pictures: the tab loads the small still previews the original uses",
       "port": {
         "original": [
           {
@@ -8515,7 +8516,7 @@
         },
         "differs": [
           "A plugin can't change the provider behind Yapfast's own GIF picker, so this is a GIFs tab of the picker of its own.",
-          "It asks Tenor's v1 API and Giphy's API with the original's own keys (Vencord's tenor.ts and giphy.ts), and Tenor's registershare when a GIF is picked, as the original does. Previews are small pictures from the providers' hosts, which the manifest lists.",
+          "It asks Tenor's v1 API and Giphy's API with the original's own keys (Vencord's tenor.ts and giphy.ts), and Tenor's registershare when a GIF is picked, as the original does. Previews are the still pictures the providers send with each GIF (as the original's `preview`), from the providers' hosts, which the manifest lists: the tab draws a picture's first frame only, and a still is a few KB where an animated rendition can pass the 752 KiB a plugin's picture may be.",
           "A picked GIF is sent at once, as in Discord's picker; 'Add to my message' is a choice (Shift and a pick does it there). Content rating is an extra and starts at Any: the original asks for no rating.",
           "Discord's picker searches as you type; this tab searches on Enter or its search button, beside the field and Vencord's Provider select (needs-host-API: a change event on the tab's field). It does not show Tenor's or Giphy's category tiles or search suggestions. Klipy (Discord's own provider) is in the select: picked, the tab points to Yapfast's own GIF tab, as Vencord leaves Discord's picker alone. Several providers (Equicord's multi-select) is a switch that searches Tenor and Giphy together."
         ],
@@ -12376,15 +12377,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.message-logger",
       "name": "Message Logger",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-logger",
-      "rev": "ceda75a83048620f2082fcf1c3633e22a4452c09",
-      "sha256": "d19fb0c424c6300e06f18c5cd4ad478d3b2a2d7dd299737f24a1e859fa2b0bbf",
+      "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+      "sha256": "a00554f9e2a5ce0fb2394ef2eb2069da2d209f5d06c96a8838ad531270880aa6",
       "category": "Chat",
       "tags": [
         "messages",
@@ -12589,7 +12590,7 @@
           }
         }
       },
-      "changes": "a link's preview arriving is no longer logged or marked as an edit",
+      "changes": "clear one message's history from its menu and a whole channel's log, as the original; cleared deleted messages no longer stay as empty rows",
       "port": {
         "original": [
           {
@@ -12637,6 +12638,7 @@
           "colour": "#4f7be8"
         },
         "differs": [
+          "Clear message history (Vencord's Clear Message History, on every message's menu) and Clear message log (Vencord's Clear Message Log, on a channel, thread or conversation menu) are here, in sentence case. Vencord shows the first only on a message with history, and its Toggle Deleted Highlight and Clear history popover button are not here: a menu row can't depend on a message's history, and a plugin has no popover button. Vencord also puts Clear Message Log on a person's menu; Yapfast's person menu names no conversation. Yapfast keeps a deleted row on screen itself and gives a plugin no call to drop it, so clearing hides the row (the plugin answers hide for it) rather than removing it from the view; it stays hidden across restarts until the plugin's record of 2000 deleted messages passes it.",
           "Settings follow Vencord MessageLogger's rows, words and order (Delete Style, Log Deletes, Collapse Deleted, Log Edits, Log Deleted Attachments, Inline Edits, Ignore Bots, Ignore Self, then Equicord's Ignore Self Edits), then sections: What is logged (Enhanced's and MessageLoggerV2's ignore rows and the lists), Saved logs (Enhanced's), Deleted look, Notifications, and Enhanced's Open Logs, Export Logs, Import Logs and Clear Logs.",
           "Vencord's Ignore Users, Channels and Guilds (typed ids) and Enhanced's whitelist are lists picked by name, with server icons and avatars, from the sidebar's conversations and the people seen, or from a right-click menu's Log or stop logging this (one row that flips it, with a toast saying which way); either everything except the lists, or only them.",
           "Delete Style is Red text or Red overlay as in Vencord; strikethrough, faded and a deleted tag can be added on top.",
@@ -15412,15 +15414,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.petpet",
       "name": "PetPet",
-      "version": "1.0.0",
-      "description": "Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, and reads messages to find the picture. A port of Vencord's petpet and Equicord's PetPet.",
+      "version": "1.1.0",
+      "description": "Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, reads messages to find the picture, and sends the GIF itself when it is done, which can be more than five seconds after you ask. A port of Vencord's petpet and Equicord's PetPet.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/petpet",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-      "sha256": "960838ec307098c7c3a0c65f9df96f8ad3d6acaa5c2e160a429a68f29888e042",
+      "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+      "sha256": "590fb6c9a1e18578ce83e3b7d6e5899f47432ecdb9915ac30564521822c032c4",
       "category": "Fun",
       "tags": [
         "gif",
@@ -15456,6 +15458,7 @@
       "permissions": {
         "capabilities": [
           "messages.send",
+          "messages.send.background",
           "messages.attach",
           "messages.read",
           "media.read",
@@ -15466,6 +15469,7 @@
         ],
         "network": []
       },
+      "changes": "a slow GIF still sends (asks to send in the background); the click-to-send fallback stays until used",
       "port": {
         "original": [
           {
@@ -15526,6 +15530,7 @@
           }
         },
         "differs": [
+          "Making the GIF takes seconds (about 4 s at 128 px) and Yapfast counts a send as yours only five seconds after your command, so the plugin declares messages.send.background to send it when it is done, which the install review warns about; if a send is still refused, a toast that stays until clicked sends it.",
           "needs-host-API: command option of type attachment. /petpet's `image` option (a file picked in the command box) can't exist, so a picture in a message has its own menu row, Petpet this picture, and `last` takes the newest picture in the chat.",
           "needs-host-API: composer.attach (stage a file in the message box). Vencord opens its upload prompt with the GIF so you can add words and send; Yapfast sends it at once, with the words from the Words sent with it setting, or saves it as a file (What to do with it).",
           "needs-host-API: media.get at a requested size. Vencord asks Discord for a 2048 px avatar; Yapfast hands over only the picture it already holds (often about 128 px), so a big GIF of an avatar is soft. A link or a picture in a message is read at its full size.",

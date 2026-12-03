@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.petpet",
   "name": "PetPet",
-  "version": "1.0.0",
-  "description": "Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, and reads messages to find the picture. A port of Vencord's petpet and Equicord's PetPet.",
+  "version": "1.1.0",
+  "description": "Pet anyone: /petpet makes the head-pat GIF from a person's avatar, a picture link or the last picture in the chat, and sends it. Pick the size, speed, squish, shape and background, or right-click a picture or a person. Heads up: it fetches links you give it from any website, reads messages to find the picture, and sends the GIF itself when it is done, which can be more than five seconds after you ask. A port of Vencord's petpet and Equicord's PetPet.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/petpet",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
-  "sha256": "960838ec307098c7c3a0c65f9df96f8ad3d6acaa5c2e160a429a68f29888e042",
+  "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+  "sha256": "590fb6c9a1e18578ce83e3b7d6e5899f47432ecdb9915ac30564521822c032c4",
   "category": "Fun",
   "tags": [
     "gif",
@@ -47,6 +47,7 @@
   "permissions": {
     "capabilities": [
       "messages.send",
+      "messages.send.background",
       "messages.attach",
       "messages.read",
       "media.read",
@@ -56,5 +57,6 @@
       "net.any"
     ],
     "network": []
-  }
+  },
+  "changes": "a slow GIF still sends (asks to send in the background); the click-to-send fallback stays until used"
 }

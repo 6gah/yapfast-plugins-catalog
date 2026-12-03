@@ -3,15 +3,15 @@
   "api": 1,
   "id": "io.github.yapfast-ports.message-logger",
   "name": "Message Logger",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-logger",
-  "rev": "ceda75a83048620f2082fcf1c3633e22a4452c09",
-  "sha256": "d19fb0c424c6300e06f18c5cd4ad478d3b2a2d7dd299737f24a1e859fa2b0bbf",
+  "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+  "sha256": "a00554f9e2a5ce0fb2394ef2eb2069da2d209f5d06c96a8838ad531270880aa6",
   "category": "Chat",
   "tags": [
     "messages",
@@ -216,5 +216,5 @@
       }
     }
   },
-  "changes": "a link's preview arriving is no longer logged or marked as an edit"
+  "changes": "clear one message's history from its menu and a whole channel's log, as the original; cleared deleted messages no longer stay as empty rows"
 }
