@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "49b585322965dfe2cde301a61160f049450cab42",
+  "ports_sha": "3ff8a76614f9a10971dfd4eb7c2afd9588cace7c",
   "plugins": [
     {
       "kind": "plugin",
@@ -11121,15 +11121,15 @@
       "api": 1,
       "id": "io.github.yapfast-ports.limitless-screenshare",
       "name": "Limitless Screenshare",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Go Live at any frame rate from 1 to 120 and at any of Yapfast's resolutions, from one dialog in the voice panel: pick a resolution, type a frame rate or press one of your presets, then Go live. Yapfast's own share menu stops at 60 fps; this adds the rest. Sharing at a high rate needs a fast connection and a strong computer. A port of Equicord's LimitlessScreenshare.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/limitless-screenshare",
-      "rev": "af89ebad6d160cc9af5323d6a6f9aacb82c3db56",
-      "sha256": "2a7df29e817f5c2eda5f340bd3b77024c77aa347ec32073cb1c03d14fd9e69c4",
+      "rev": "4a3c274b5ff6aca29dd8cc0caf21a103dc197e0e",
+      "sha256": "d0db59ad79f8925cad4fa8256209fd6d80816acc546d61c37b348d3c255a0e2b",
       "category": "Voice",
       "tags": [
         "voice",
@@ -11173,7 +11173,7 @@
           }
         }
       },
-      "changes": "the frame rate field shows the number you typed; above 60 fps needs the next Yapfast test build",
+      "changes": "limitless screenshare 1.0.3 synced from the ports repo at 3ff8a766",
       "port": {
         "original": [
           {
