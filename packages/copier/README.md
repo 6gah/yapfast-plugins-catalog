@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-A Copy… row on the menus of messages, people, conversations, servers and roles that opens a list of what Yapfast's own menus don't copy: mentions, names, a message's text as a quote, profile and canary/ptb links, role IDs, custom formats. Yapfast already copies a message's text, link and ID, a server's and channel's link and ID, and a person's ID. A port of BetterDiscord's Copier.
+A Copy… row on the menus of messages, people, conversations, servers and roles that opens a list of what Yapfast's own menus don't copy: mentions, names, a message's text as a quote, profile and canary/ptb links, role IDs, custom formats. Yapfast already copies a message's text, link and ID, a server's and channel's link and ID, and a person's ID. A port of BetterDiscord's Copier. Similar: Export Messages (saves messages to a file), Copy User Mention.
 
 **Port of** [Copier](https://betterdiscord.app/plugin/Copier) (BetterDiscord, by Strencher, domi.btnr, see the original). Re-implemented from the original's behaviour; no code of it is used.
 

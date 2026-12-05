@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.
+Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis. Similar: Picker: Emoji.
 
 **Port of** [WhitelistedEmojis](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/whitelistedEmojis) (Equicord, by creations, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

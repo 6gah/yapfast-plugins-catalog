@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Blocks messages containing specific user-defined keywords, as if the user sending them was blocked. Words can be plain or regular expressions, and the Regex Helper on the plugin's page tests them against a sample. Heads up: a message that is hidden here can still be read by anyone in the conversation, and a pattern that matches too much hides too much. A port of Equicord's BlockKeywords and BetterDiscord's ChatFilter.
+Blocks messages containing specific user-defined keywords, as if the user sending them was blocked. Words can be plain or regular expressions, and the Regex Helper on the plugin's page tests them against a sample. Heads up: a message that is hidden here can still be read by anyone in the conversation, and a pattern that matches too much hides too much. A port of Equicord's BlockKeywords and BetterDiscord's ChatFilter. Similar: Content Warning (covers the words instead of hiding the message).
 
 **Port of** [BlockKeywords](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/blockKeywords) (Equicord, by catcraft, secp192k1, GPL-3.0-or-later); [ChatFilter](https://betterdiscord.app/plugin/ChatFilter) (BetterDiscord, by DevilBro, see the original). Re-implemented from the original's behaviour; no code of it is used.
 

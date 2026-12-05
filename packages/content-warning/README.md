@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Allows you to specify certain trigger words that will be covered by default. Clicking on the covered content will reveal it. Words can be plain words or regular expressions, whole words or inside them, with or without matching case. It can cover the whole message instead, cover its pictures too, and say under the text that something was covered. Works everywhere except the servers and channels you pick, or only in those. A port of Equicord's ContentWarning.
+Allows you to specify certain trigger words that will be covered by default. Clicking on the covered content will reveal it. Words can be plain words or regular expressions, whole words or inside them, with or without matching case. It can cover the whole message instead, cover its pictures too, and say under the text that something was covered. Works everywhere except the servers and channels you pick, or only in those. A port of Equicord's ContentWarning. Similar: Block Keywords (hides the message instead of covering the words).
 
 **Port of** [ContentWarning](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/contentWarning) (Equicord, by camila314, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

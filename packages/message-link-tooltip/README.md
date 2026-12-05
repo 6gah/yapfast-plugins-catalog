@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip.
+Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip. Similar: Message Link Embeds.
 
 **Port of** [MessageLinkTooltip](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLinkTooltip) (Equicord, by Kyuuhachi, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

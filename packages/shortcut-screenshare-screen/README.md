@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Start and stop a screenshare of a screen, a camera or the game you are playing from keyboard shortcuts, switch between them, and turn the share's sound on and off, while you are in a call. A port of ShortcutScreenshareScreen for BetterDiscord.
+Start and stop a screenshare of a screen, a camera or the game you are playing from keyboard shortcuts, switch between them, and turn the share's sound on and off, while you are in a call. A port of ShortcutScreenshareScreen for BetterDiscord. Similar: Instant Screenshare.
 
 **Port of** [ShortcutScreenshareScreen](https://github.com/nicola02nb/BetterDiscord-Stuff/blob/e1a7fe7fe99567b5b74e60d3decc8f31eb2a9704/Plugins/ShortcutScreenshareScreen/ShortcutScreenshareScreen.plugin.js) (BetterDiscord, by nicola02nb, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou.
+Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou. Similar: Implicit Relationships.
 
 **Port of** [IRememberYou](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/iRememberYou) (Equicord, by zoodogood, keircn, tt, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

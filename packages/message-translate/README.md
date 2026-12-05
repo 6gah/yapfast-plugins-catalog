@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate.
+Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate. Similar: Translate (translates one message or your draft, on request).
 
 **Port of** [MessageTranslate](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageTranslate) (Equicord, by creations, GPL-3.0-or-later); [AutoTranslate](https://betterdiscord.app/plugin/AutoTranslate) (BetterDiscord, by Snues, see the original); [DeepTranslate](https://betterdiscord.app/plugin/DeepTranslate) (BetterDiscord, by kaan, see the original). Re-implemented from the original's behaviour; no code of it is used.
 

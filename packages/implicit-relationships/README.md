@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Shows your implicit relationships: people you've frecently interacted with and don't have a relationship with, from a button at the foot of the server rail or /implicit. A port of Vencord's ImplicitRelationships.
+Shows your implicit relationships: people you've frecently interacted with and don't have a relationship with, from a button at the foot of the server rail or /implicit. A port of Vencord's ImplicitRelationships. Similar: I Remember You.
 
 **Port of** [ImplicitRelationships](https://github.com/Vendicated/Vencord/tree/main/src/plugins/implicitRelationships) (Vencord, by Dolfies, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

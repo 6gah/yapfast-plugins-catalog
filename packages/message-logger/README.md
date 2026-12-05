@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.
+Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2. Similar: Message Logger Enhanced (running both logs every message twice, so use one).
 
 **Port of** [MessageLogger](https://github.com/Vendicated/Vencord/tree/main/src/plugins/messageLogger) (Vencord, by rushii, Ven, AutumnVN, Nickyux, Kyuuhachi, sadan, f3tch, GPL-3.0-or-later); [MessageLoggerEnhanced](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/messageLoggerEnhanced) (Equicord, by Aria, keircn, GPL-3.0-or-later); [MessageLoggerV2](https://github.com/1Lighty/BetterDiscordPlugins/tree/master/Plugins/MessageLoggerV2) (BetterDiscord, by Lighty, MIT). Re-implemented from the original's behaviour; no code of it is used.
 

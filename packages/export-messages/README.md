@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages.
+A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages. Similar: Copier (copies message details to the clipboard).
 
 **Port of** [ExportMessages](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/exportMessages) (Equicord, by veygax, dat_insanity, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 

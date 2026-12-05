@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator.
+Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator. Similar: Message Translate (translates every message you read, without a click).
 
 **Port of** [Translate](https://github.com/Vendicated/Vencord/tree/main/src/plugins/translate) (Vencord, by Ven, AshtonMemer, koish1, GPL-3.0-or-later); [Translator](https://betterdiscord.app/plugin/Translator) (BetterDiscord, by DevilBro, see the original). Re-implemented from the original's behaviour; no code of it is used.
 

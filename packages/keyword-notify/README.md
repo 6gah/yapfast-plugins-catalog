@@ -2,7 +2,7 @@
 
 > **Early development:** this ported plugin is very early, wasnt fully quality checked, and its looks and settings will be overhauled.
 
-Sends a notification if a given message matches certain keywords or regexes. Matches show as a toast you click to open the message, and /keyword-log lists them. A port of Equicord's KeywordNotify.
+Sends a notification if a given message matches certain keywords or regexes. Matches show as a toast you click to open the message, and /keyword-log lists them. A port of Equicord's KeywordNotify. Similar: Hop On, Message Notifier.
 
 **Port of** [KeywordNotify](https://github.com/Equicord/Equicord/tree/main/src/equicordplugins/keywordNotify) (Equicord, by camila314, x3rt, benjas333, GPL-3.0-or-later). Re-implemented from the original's behaviour; no code of it is used.
 
