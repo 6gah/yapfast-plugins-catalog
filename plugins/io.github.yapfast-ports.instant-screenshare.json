@@ -4,13 +4,13 @@
   "id": "io.github.yapfast-ports.instant-screenshare",
   "name": "Instant Screenshare",
   "version": "1.0.2",
-  "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare.",
+  "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare. Similar: Shortcut Screenshare Screen.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/instant-screenshare",
-  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+  "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
   "sha256": "bbd188ab6bacc4649f5f934f3efd08bb19b64ab0d50063e6b6c33b72e8930925",
   "category": "Voice",
   "tags": [
@@ -66,5 +66,5 @@
       }
     }
   },
-  "changes": "asks for the screen permission, shown at install"
+  "changes": "similar plugins notes synced from the ports repo at ffe5ef0a"
 }

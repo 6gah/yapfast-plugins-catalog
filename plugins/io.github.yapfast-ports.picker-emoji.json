@@ -4,13 +4,13 @@
   "id": "io.github.yapfast-ports.picker-emoji",
   "name": "Picker: Emoji",
   "version": "1.0.0",
-  "description": "Keeps the emoji picker and the : suggestions to what you can use: hides emoji your account can't use where you are, can leave other servers' emoji out of the : suggestions, and puts your favourite emoji first there. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of BetterDiscord's HideDisabledEmojis and Vencord's NoServerEmojis and FavoriteEmojiFirst (and Equicord's copies).",
+  "description": "Keeps the emoji picker and the : suggestions to what you can use: hides emoji your account can't use where you are, can leave other servers' emoji out of the : suggestions, and puts your favourite emoji first there. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of BetterDiscord's HideDisabledEmojis and Vencord's NoServerEmojis and FavoriteEmojiFirst (and Equicord's copies). Similar: Whitelisted Emojis.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/picker-emoji",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
   "sha256": "3ad158713f945e37a358faf31054c47b801a514e285de1a51733d475c3addb49",
   "category": "Media",
   "tags": [
@@ -67,5 +67,6 @@
       },
       "Equicord": "Vencord"
     }
-  }
+  },
+  "changes": "similar plugins notes synced from the ports repo at ffe5ef0a"
 }

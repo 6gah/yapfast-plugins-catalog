@@ -4,13 +4,13 @@
   "id": "io.github.yapfast-ports.i-remember-you",
   "name": "I Remember You",
   "version": "1.0.0",
-  "description": "Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou.",
+  "description": "Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou. Similar: Implicit Relationships.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/i-remember-you",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
   "sha256": "21d3dd622b4a7c9bab321fb399f431d04469421a6ef4ef8838d8024fe907b1cf",
   "category": "Social",
   "tags": [
@@ -37,5 +37,6 @@
       "clipboard.write"
     ],
     "network": []
-  }
+  },
+  "changes": "similar plugins notes synced from the ports repo at ffe5ef0a"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "ports_sha": "3ff8a76614f9a10971dfd4eb7c2afd9588cace7c",
+  "ports_sha": "ffe5ef0a93fb79f96b46cd040cfb841d605a2845",
   "plugins": [
     {
       "kind": "plugin",
@@ -1987,13 +1987,13 @@
       "id": "io.github.yapfast-ports.block-keywords",
       "name": "Block Keywords",
       "version": "1.0.0",
-      "description": "Blocks messages containing specific user-defined keywords, as if the user sending them was blocked. Words can be plain or regular expressions, and the Regex Helper on the plugin's page tests them against a sample. Heads up: a message that is hidden here can still be read by anyone in the conversation, and a pattern that matches too much hides too much. A port of Equicord's BlockKeywords and BetterDiscord's ChatFilter.",
+      "description": "Blocks messages containing specific user-defined keywords, as if the user sending them was blocked. Words can be plain or regular expressions, and the Regex Helper on the plugin's page tests them against a sample. Heads up: a message that is hidden here can still be read by anyone in the conversation, and a pattern that matches too much hides too much. A port of Equicord's BlockKeywords and BetterDiscord's ChatFilter. Similar: Content Warning (covers the words instead of hiding the message).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/block-keywords",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "0566f96a767d4955a0210ce47255726519e6c00af1876b51e0b48fb8674602ae",
       "category": "Chat",
       "tags": [
@@ -2050,6 +2050,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -3918,13 +3919,13 @@
       "id": "io.github.yapfast-ports.content-warning",
       "name": "Content Warning",
       "version": "1.0.0",
-      "description": "Allows you to specify certain trigger words that will be covered by default. Clicking on the covered content will reveal it. Words can be plain words or regular expressions, whole words or inside them, with or without matching case. It can cover the whole message instead, cover its pictures too, and say under the text that something was covered. Works everywhere except the servers and channels you pick, or only in those. A port of Equicord's ContentWarning.",
+      "description": "Allows you to specify certain trigger words that will be covered by default. Clicking on the covered content will reveal it. Words can be plain words or regular expressions, whole words or inside them, with or without matching case. It can cover the whole message instead, cover its pictures too, and say under the text that something was covered. Works everywhere except the servers and channels you pick, or only in those. A port of Equicord's ContentWarning. Similar: Block Keywords (hides the message instead of covering the words).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/content-warning",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "cecb475eca2bcdae74e6d2f971552d7cdfdbd71419900442fa7cdfb33211b1c2",
       "category": "Safety",
       "tags": [
@@ -3961,6 +3962,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -4009,13 +4011,13 @@
       "id": "io.github.yapfast-ports.copier",
       "name": "Copier",
       "version": "1.0.0",
-      "description": "A Copy\u2026 row on the menus of messages, people, conversations, servers and roles that opens a list of what Yapfast's own menus don't copy: mentions, names, a message's text as a quote, profile and canary/ptb links, role IDs, custom formats. Yapfast already copies a message's text, link and ID, a server's and channel's link and ID, and a person's ID. A port of BetterDiscord's Copier.",
+      "description": "A Copy\u2026 row on the menus of messages, people, conversations, servers and roles that opens a list of what Yapfast's own menus don't copy: mentions, names, a message's text as a quote, profile and canary/ptb links, role IDs, custom formats. Yapfast already copies a message's text, link and ID, a server's and channel's link and ID, and a person's ID. A port of BetterDiscord's Copier. Similar: Export Messages (saves messages to a file), Copy User Mention.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/copier",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "08f9e155b7742ef71c7488d37590a1ae2bea61a68fd2bd51ce1caba9055fc697",
       "category": "Utility",
       "tags": [
@@ -4086,6 +4088,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -4462,13 +4465,13 @@
       "id": "io.github.yapfast-ports.copy-user-mention",
       "name": "Copy User Mention",
       "version": "1.0.0",
-      "description": "A row in a person's menu that copies their mention, <@id>, to your clipboard. Yapfast's own Mention row already puts the mention in your composer. A port of Equicord's CopyUserMention.",
+      "description": "A row in a person's menu that copies their mention, <@id>, to your clipboard. Yapfast's own Mention row already puts the mention in your composer. A port of Equicord's CopyUserMention. Similar: Copier, which also copies mentions.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/copy-user-mention",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "16e835afcc267876543bb9faa2cdbb3138c3ad32f6799897e890de599f20ab73",
       "category": "Utility",
       "tags": [
@@ -4492,6 +4495,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -6210,13 +6214,13 @@
       "id": "io.github.yapfast-ports.export-messages",
       "name": "Export Messages",
       "version": "1.0.0",
-      "description": "A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages.",
+      "description": "A message's menu row that saves the message to a file you choose, and /export-messages that saves the last messages of the conversation on screen, as plain text, Markdown or JSON. A port of Equicord's ExportMessages. Similar: Copier (copies message details to the clipboard).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/export-messages",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "25599722008a8350b0ec9c8049edc3e165ef93dad700ad8c528e8c97d16c3059",
       "category": "Utility",
       "tags": [
@@ -6252,6 +6256,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -9099,13 +9104,13 @@
       "id": "io.github.yapfast-ports.hop-on",
       "name": "Hop On",
       "version": "1.0.1",
-      "description": "When someone says something that matches your pattern in the conversation you have open, a toast offers a link to open, a game launcher by default. Yapfast only opens an address on a click, so the plugin offers it instead of opening it by itself. Heads up: it can open any address or app you name below. A port of Equicord's HopOn.",
+      "description": "When someone says something that matches your pattern in the conversation you have open, a toast offers a link to open, a game launcher by default. Yapfast only opens an address on a click, so the plugin offers it instead of opening it by itself. Heads up: it can open any address or app you name below. A port of Equicord's HopOn. Similar: Keyword Notify, Message Notifier.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/hop-on",
-      "rev": "d2a4361c12c4c7516ebc9754ce466730396aa1c6",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "b7b06e86ccb0db3b9096c8c8818f53d02158b80568f6073f4808f44def4007ff",
       "category": "Utility",
       "tags": [
@@ -9132,7 +9137,7 @@
         ],
         "network": []
       },
-      "changes": "fidelity batch: 19 ports synced from the ports repo at 76bc3459",
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -9240,13 +9245,13 @@
       "id": "io.github.yapfast-ports.i-remember-you",
       "name": "I Remember You",
       "version": "1.0.0",
-      "description": "Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou.",
+      "description": "Locally saves everyone you've been communicating with (including servers), in case of loss: who wrote to you, where, how often and when you last saw them. Search it on the plugin's page, export it to a file, or clear it. Everything stays on this computer. A port of Equicord's IRememberYou. Similar: Implicit Relationships.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/i-remember-you",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "21d3dd622b4a7c9bab321fb399f431d04469421a6ef4ef8838d8024fe907b1cf",
       "category": "Social",
       "tags": [
@@ -9274,6 +9279,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -10033,13 +10039,13 @@
       "id": "io.github.yapfast-ports.implicit-relationships",
       "name": "Implicit Relationships",
       "version": "1.0.0",
-      "description": "Shows your implicit relationships: people you've frecently interacted with and don't have a relationship with, from a button at the foot of the server rail or /implicit. A port of Vencord's ImplicitRelationships.",
+      "description": "Shows your implicit relationships: people you've frecently interacted with and don't have a relationship with, from a button at the foot of the server rail or /implicit. A port of Vencord's ImplicitRelationships. Similar: I Remember You.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/implicit-relationships",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "d0034b5313bf951215177d8536c9527eefd103c2cd772963cde23b4dd518e356",
       "category": "Social",
       "tags": [
@@ -10064,6 +10070,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -10267,13 +10274,13 @@
       "id": "io.github.yapfast-ports.instant-screenshare",
       "name": "Instant Screenshare",
       "version": "1.0.2",
-      "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare.",
+      "description": "Starts a screenshare as soon as you join a call, or on a key of your own. Yapfast has no screen-picker setting to give it, so it shares what you picked last (on Wayland the system asks each time). A port of Equicord's InstantScreenshare. Similar: Shortcut Screenshare Screen.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/instant-screenshare",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "bbd188ab6bacc4649f5f934f3efd08bb19b64ab0d50063e6b6c33b72e8930925",
       "category": "Voice",
       "tags": [
@@ -10329,7 +10336,7 @@
           }
         }
       },
-      "changes": "asks for the screen permission, shown at install",
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -10959,13 +10966,13 @@
       "id": "io.github.yapfast-ports.keyword-notify",
       "name": "Keyword Notify",
       "version": "1.0.0",
-      "description": "Sends a notification if a given message matches certain keywords or regexes. Matches show as a toast you click to open the message, and /keyword-log lists them. A port of Equicord's KeywordNotify.",
+      "description": "Sends a notification if a given message matches certain keywords or regexes. Matches show as a toast you click to open the message, and /keyword-log lists them. A port of Equicord's KeywordNotify. Similar: Hop On, Message Notifier.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/keyword-notify",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "2940e949e936851710ae4380b034269326c964d3c1afcd0b8398a014f8ae9e4d",
       "category": "Notifications",
       "tags": [
@@ -11000,6 +11007,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -12176,13 +12184,13 @@
       "id": "io.github.yapfast-ports.message-link-embeds",
       "name": "Message Link Embeds",
       "version": "1.0.0",
-      "description": "Under a message that links to another Discord message, shows who wrote the linked one and what it says, with a button to jump to it. A port of Vencord's MessageLinkEmbeds.",
+      "description": "Under a message that links to another Discord message, shows who wrote the linked one and what it says, with a button to jump to it. A port of Vencord's MessageLinkEmbeds. Similar: Message Link Tooltip.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-link-embeds",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "53a59107a590c66d55c4c1a3592da4b0e1be89393bfb2ffdfcb8eb5c010a2e4f",
       "category": "Chat",
       "tags": [
@@ -12224,6 +12232,7 @@
           "Equicord": "Vencord"
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -12279,13 +12288,13 @@
       "id": "io.github.yapfast-ports.message-link-tooltip",
       "name": "Message Link Tooltip",
       "version": "1.0.0",
-      "description": "Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip.",
+      "description": "Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip. Similar: Message Link Embeds.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-link-tooltip",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "2bbfc662c9e547ca3939592be67b3e51dcc055ff2e13530a0d17f4f55cfb9bb4",
       "category": "Chat",
       "tags": [
@@ -12326,6 +12335,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -12378,13 +12388,13 @@
       "id": "io.github.yapfast-ports.message-logger",
       "name": "Message Logger",
       "version": "1.1.0",
-      "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2.",
+      "description": "Keeps deleted messages on screen in the look you choose, remembers edits, and keeps deleted pictures. Log everything except a blocklist, or only an allowlist, of servers, channels, DMs and people, picked by name or from their menu. /logger opens a searchable, exportable log. A port of Vencord's MessageLogger, Equicord's MessageLoggerEnhanced and BetterDiscord's MessageLoggerV2. Similar: Message Logger Enhanced (running both logs every message twice, so use one).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-logger",
-      "rev": "15931619c7d3107539f3a41caaba48c540b55a33",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "a00554f9e2a5ce0fb2394ef2eb2069da2d209f5d06c96a8838ad531270880aa6",
       "category": "Chat",
       "tags": [
@@ -12590,7 +12600,7 @@
           }
         }
       },
-      "changes": "clear one message's history from its menu and a whole channel's log, as the original; cleared deleted messages no longer stay as empty rows",
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -13035,13 +13045,13 @@
       "id": "io.github.yapfast-ports.message-notifier",
       "name": "Message Notifier",
       "version": "1.0.0",
-      "description": "Get toasts for when chosen users send a message, anywhere Yapfast sees it except the channel on screen; click one to jump there. Choose people by ID or from their menu. A port of Equicord's MessageNotifier.",
+      "description": "Get toasts for when chosen users send a message, anywhere Yapfast sees it except the channel on screen; click one to jump there. Choose people by ID or from their menu. A port of Equicord's MessageNotifier. Similar: Keyword Notify, Hop On, Toast Notifications. This one goes by who wrote; Keyword Notify goes by words and Hop On by a pattern that opens a link.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-notifier",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "2ccb6be16e65b83c386c21bb6637c1c6a323a1881b357af79392b45df25e2d42",
       "category": "Notifications",
       "tags": [
@@ -13069,6 +13079,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -13201,13 +13212,13 @@
       "id": "io.github.yapfast-ports.message-translate",
       "name": "Message Translate",
       "version": "1.0.1",
-      "description": "Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate.",
+      "description": "Translates the messages you read into your language, under each message, as they appear. Off until you turn it on: every message it translates is sent to the translation service. Pick the service, the language, who and where. A port of Equicord's MessageTranslate, with BetterDiscord's AutoTranslate and DeepTranslate. Similar: Translate (translates one message or your draft, on request).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/message-translate",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "41880a1f62e65a0304e8dc54d7a69eb83c355722b992e77d8d8496d20710369f",
       "category": "Chat",
       "tags": [
@@ -13272,6 +13283,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -14604,13 +14616,13 @@
       "id": "io.github.yapfast-ports.notification-volume",
       "name": "Notification Volume",
       "version": "1.0.0",
-      "description": "Set a separate volume for message notification sounds, as a share of the Notifications loudness set in Settings > Sounds, so they stop startling you. One slider for all of them, or a different one for direct messages, mentions and server messages, and only in the servers, channels and DMs you pick. A port of Vencord's and Equicord's NotificationVolume.",
+      "description": "Set a separate volume for message notification sounds, as a share of the Notifications loudness set in Settings > Sounds, so they stop startling you. One slider for all of them, or a different one for direct messages, mentions and server messages, and only in the servers, channels and DMs you pick. A port of Vencord's and Equicord's NotificationVolume. Yapfast has part of this built in (Settings > Sounds: Event volume, and Adjust each sound with A message and A mention); this port adds a separate volume for direct messages, mentions and server messages, and limits it to the servers, channels and DMs you pick.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/notification-volume",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "1dab762b9e913c1625ecf749c7d0122bbf4b509db43e488d2d547ce29396a9c1",
       "category": "Notifications",
       "tags": [
@@ -14659,6 +14671,7 @@
           ]
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -15556,13 +15569,13 @@
       "id": "io.github.yapfast-ports.picker-emoji",
       "name": "Picker: Emoji",
       "version": "1.0.0",
-      "description": "Keeps the emoji picker and the : suggestions to what you can use: hides emoji your account can't use where you are, can leave other servers' emoji out of the : suggestions, and puts your favourite emoji first there. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of BetterDiscord's HideDisabledEmojis and Vencord's NoServerEmojis and FavoriteEmojiFirst (and Equicord's copies).",
+      "description": "Keeps the emoji picker and the : suggestions to what you can use: hides emoji your account can't use where you are, can leave other servers' emoji out of the : suggestions, and puts your favourite emoji first there. Each of the three has its own switch. Another plugin that also sets one of these wins that one. A port of BetterDiscord's HideDisabledEmojis and Vencord's NoServerEmojis and FavoriteEmojiFirst (and Equicord's copies). Similar: Whitelisted Emojis.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/picker-emoji",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "3ad158713f945e37a358faf31054c47b801a514e285de1a51733d475c3addb49",
       "category": "Media",
       "tags": [
@@ -15620,6 +15633,7 @@
           "Equicord": "Vencord"
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -16130,13 +16144,13 @@
       "id": "io.github.yapfast-ports.ping-notifications",
       "name": "Ping Notifications",
       "version": "1.0.0",
-      "description": "The original's card in Yapfast for DMs and mentions while you're in the app (the author's avatar, who wrote where, and the message), with mentions, channels, roles and emoji as readable words. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this draws no system notification. A port of Equicord's PingNotifications.",
+      "description": "The original's card in Yapfast for DMs and mentions while you're in the app (the author's avatar, who wrote where, and the message), with mentions, channels, roles and emoji as readable words. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this draws no system notification. A port of Equicord's PingNotifications. Similar: Toast Notifications.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/ping-notifications",
-      "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "3b5a350183e05ac15f9051fc2d837a697c355a4ce8f974f8516331c4c0f6784e",
       "category": "Notifications",
       "tags": [
@@ -16162,6 +16176,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -19389,13 +19404,13 @@
       "id": "io.github.yapfast-ports.shortcut-screenshare-screen",
       "name": "Shortcut Screenshare Screen",
       "version": "1.0.0",
-      "description": "Start and stop a screenshare of a screen, a camera or the game you are playing from keyboard shortcuts, switch between them, and turn the share's sound on and off, while you are in a call. A port of ShortcutScreenshareScreen for BetterDiscord.",
+      "description": "Start and stop a screenshare of a screen, a camera or the game you are playing from keyboard shortcuts, switch between them, and turn the share's sound on and off, while you are in a call. A port of ShortcutScreenshareScreen for BetterDiscord. Similar: Instant Screenshare.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/shortcut-screenshare-screen",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "81089fa523811f25e624f5bc8ddf78821a92b9ef2138409b1a3739617df9dca6",
       "category": "Voice",
       "tags": [
@@ -19465,7 +19480,7 @@
           }
         }
       },
-      "changes": "new: BetterDiscord's Shortcut Screenshare Screen, keys that start, stop and switch a screenshare (needs test 9)",
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -21639,13 +21654,13 @@
       "id": "io.github.yapfast-ports.split-view",
       "name": "Split View",
       "version": "1.1.1",
-      "description": "Opens a channel, thread or DM beside the open one, with its own messages, composer and width: from its menu, with Ctrl+click or a middle click on its row, by dragging its row onto the conversation's right half, or from a message notification's Open in split view. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split's head swaps sides, Ctrl+Tab moves typing between the two sides and Ctrl+W closes it while it shows, a dot marks it when someone writes there while you type elsewhere, and it stays beside other rooms, the friends list and a call, and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin).",
+      "description": "Opens a channel, thread or DM beside the open one, with its own messages, composer and width: from its menu, with Ctrl+click or a middle click on its row, by dragging its row onto the conversation's right half, or from a message notification's Open in split view. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split's head swaps sides, Ctrl+Tab moves typing between the two sides and Ctrl+W closes it while it shows, a dot marks it when someone writes there while you type elsewhere, and it stays beside other rooms, the friends list and a call, and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin). Similar: Sidebar Chat.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/split-view",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "47c18d5d6e6b86d768f9650c4780d9a22175a43d98b903bd3fdc2d8c3431b032",
       "category": "Chat",
       "tags": [
@@ -21681,7 +21696,7 @@
         ],
         "network": []
       },
-      "changes": "built on the host's pane calls; learns the open room and keeps it after a swap",
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -23012,13 +23027,13 @@
       "id": "io.github.yapfast-ports.toast-notifications",
       "name": "Toast Notifications",
       "version": "1.0.1",
-      "description": "Show a pop-up toast in Yapfast for messages in your DMs, in channels you list, from friends in servers and that mention you: the server and channel over the message, and a click opens it. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this adds only the in-app toast. A port of Equicord's ToastNotifications.",
+      "description": "Show a pop-up toast in Yapfast for messages in your DMs, in channels you list, from friends in servers and that mention you: the server and channel over the message, and a click opens it. Yapfast already sends a desktop notification for DMs and mentions while you're away, so this adds only the in-app toast. A port of Equicord's ToastNotifications. Similar: Message Notifier, Ping Notifications.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/toast-notifications",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "c42941011a7e2ca71753e2d5a425576752653d81ed7cd595ac70d2e690ea6a5b",
       "category": "Notifications",
       "tags": [
@@ -23066,6 +23081,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -23333,13 +23349,13 @@
       "id": "io.github.yapfast-ports.translate",
       "name": "Translate",
       "version": "1.0.0",
-      "description": "Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator.",
+      "description": "Translate any message from its menu, and your own draft before you send it, with Google Translate or DeepL. The translation shows in a dialog and under the message. Pick the languages, the service and how it's shown. A port of Vencord's Translate and BetterDiscord's Translator. Similar: Message Translate (translates every message you read, without a click).",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/translate",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "6cb306ed7779b0c5df8e7977b5fca85e81ee59cbe4717cb0e2df8e6cd54da5b5",
       "category": "Chat",
       "tags": [
@@ -23440,6 +23456,7 @@
           }
         }
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {
@@ -26187,13 +26204,13 @@
       "id": "io.github.yapfast-ports.whitelisted-emojis",
       "name": "Whitelisted Emojis",
       "version": "1.0.1",
-      "description": "Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis.",
+      "description": "Adds the ability to disable all emojis in the :emoji suggestions except for a whitelisted set: custom emoji picked from your servers' (one by one or a whole server at once) and Unicode emoji picked from a set or typed in. Right-click a reaction or a server to add or remove its emoji; export and import the list. A port of Equicord's WhitelistedEmojis. Similar: Picker: Emoji.",
       "authors": [
         "6gah"
       ],
       "repo": "https://github.com/6gah/yapfast-plugins-catalog",
       "path": "packages/whitelisted-emojis",
-      "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+      "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
       "sha256": "22ebb99a296da9e469f89009f394cd35d9bb13428fa009b30f4e5b39b610af73",
       "category": "Chat",
       "tags": [
@@ -26222,6 +26239,7 @@
         ],
         "network": []
       },
+      "changes": "similar plugins notes synced from the ports repo at ffe5ef0a",
       "port": {
         "original": [
           {

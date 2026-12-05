@@ -4,13 +4,13 @@
   "id": "io.github.yapfast-ports.message-link-tooltip",
   "name": "Message Link Tooltip",
   "version": "1.0.0",
-  "description": "Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip.",
+  "description": "Rest the pointer on a link to a Discord message and a line shows what that message says: who wrote it, where, when and its files, if you like. A linked message from a conversation that isn't open is read from Discord, as Discord's own client reads it. A port of Equicord's MessageLinkTooltip. Similar: Message Link Embeds.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/message-link-tooltip",
-  "rev": "864b5dd067a3e2169c6a1472962a87baa54531c5",
+  "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
   "sha256": "2bbfc662c9e547ca3939592be67b3e51dcc055ff2e13530a0d17f4f55cfb9bb4",
   "category": "Chat",
   "tags": [
@@ -50,5 +50,6 @@
         }
       }
     }
-  }
+  },
+  "changes": "similar plugins notes synced from the ports repo at ffe5ef0a"
 }

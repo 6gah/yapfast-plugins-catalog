@@ -4,13 +4,13 @@
   "id": "io.github.yapfast-ports.split-view",
   "name": "Split View",
   "version": "1.1.1",
-  "description": "Opens a channel, thread or DM beside the open one, with its own messages, composer and width: from its menu, with Ctrl+click or a middle click on its row, by dragging its row onto the conversation's right half, or from a message notification's Open in split view. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split's head swaps sides, Ctrl+Tab moves typing between the two sides and Ctrl+W closes it while it shows, a dot marks it when someone writes there while you type elsewhere, and it stays beside other rooms, the friends list and a call, and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin).",
+  "description": "Opens a channel, thread or DM beside the open one, with its own messages, composer and width: from its menu, with Ctrl+click or a middle click on its row, by dragging its row onto the conversation's right half, or from a message notification's Open in split view. Ctrl+clicking the open room moves it to the split and the conversation goes back to the room before it. The split's head swaps sides, Ctrl+Tab moves typing between the two sides and Ctrl+W closes it while it shows, a dot marks it when someone writes there while you type elsewhere, and it stays beside other rooms, the friends list and a call, and comes back on the next start. A port of Yapfast's own Split view (not a Vencord plugin). Similar: Sidebar Chat.",
   "authors": [
     "6gah"
   ],
   "repo": "https://github.com/6gah/yapfast-plugins-catalog",
   "path": "packages/split-view",
-  "rev": "23d030ebdecf0d6e290f316fcd5e804df38832a0",
+  "rev": "3cb25a6817700b0f281135097349bbdb0960fa2b",
   "sha256": "47c18d5d6e6b86d768f9650c4780d9a22175a43d98b903bd3fdc2d8c3431b032",
   "category": "Chat",
   "tags": [
@@ -46,5 +46,5 @@
     ],
     "network": []
   },
-  "changes": "built on the host's pane calls; learns the open room and keeps it after a swap"
+  "changes": "similar plugins notes synced from the ports repo at ffe5ef0a"
 }
